@@ -98,13 +98,54 @@ Explicitly excluded. Documented to prevent scope creep.
 
 ## Traceability
 
-Populated during roadmap creation (next step).
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| THEME-01 | Phase 1 | Pending |
+| THEME-02 | Phase 1 | Pending |
+| THEME-03 | Phase 1 | Pending |
+| THEME-04 | Phase 1 | Pending |
+| THEME-05 | Phase 1 | Pending |
+| THEME-06 | Phase 1 | Pending |
+| FONT-01 | Phase 1 | Pending |
+| FONT-02 | Phase 1 | Pending |
+| FONT-03 | Phase 1 | Pending |
+| FONT-04 | Phase 1 | Pending |
+| FONT-05 | Phase 1 | Pending |
+| FONT-06 | Phase 1 | Pending |
+| ATOM-01 | Phase 1 | Pending |
+| ATOM-02 | Phase 1 | Pending |
+| ATOM-03 | Phase 1 | Pending |
+| ATOM-04 | Phase 1 | Pending |
+| ATOM-05 | Phase 1 | Pending |
+| ATOM-06 | Phase 1 | Pending |
+| ATOM-07 | Phase 1 | Pending |
+| ATOM-08 | Phase 1 | Pending |
+| ATOM-09 | Phase 1 | Pending |
+| ATOM-10 | Phase 1 | Pending |
+| MOL-01 | Phase 2 | Pending |
+| MOL-02 | Phase 2 | Pending |
+| HOME-01 | Phase 2 | Pending |
+| HOME-02 | Phase 2 | Pending |
+| HOME-03 | Phase 2 | Pending |
+| HOME-04 | Phase 2 | Pending |
+| HOME-05 | Phase 2 | Pending |
+| MOL-03 | Phase 3 | Pending |
+| MOL-04 | Phase 3 | Pending |
+| HOME-06 | Phase 3 | Pending |
+| HOME-07 | Phase 3 | Pending |
+| HOME-08 | Phase 3 | Pending |
+| HOME-09 | Phase 3 | Pending |
+| I18N-01 | Phase 4 | Pending |
+| I18N-02 | Phase 4 | Pending |
+| I18N-03 | Phase 4 | Pending |
+| I18N-04 | Phase 4 | Pending |
+| I18N-05 | Phase 4 | Pending |
 
 **Coverage:**
-- v1 requirements: 30 total
-- Mapped to phases: 0 (pending roadmap)
-- Unmapped: 30 ⚠️ (expected at this stage)
+- v1 requirements: 40 total (corrected — original draft of this section undercounted at 30; recount against the checklist above confirms 40: THEME×6, FONT×6, ATOM×10, MOL×4, HOME×9, I18N×5)
+- Mapped to phases: 40/40 ✓
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-08-03*
-*Last updated: 2026-08-03 after initial definition*
+*Last updated: 2026-08-03 after roadmap creation (traceability populated, requirement count corrected from 30 to 40)*
