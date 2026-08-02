@@ -55,6 +55,7 @@ export const telanganaTheme = defineTheme({
     '--color-background-surface': ['#FFFFFF', '#FFFFFF'],  // guideline color-surface (card/page surface)
     '--color-background-body': ['#F7F6F3', '#F7F6F3'],     // guideline color-surface (warm off-white page body)
     '--size-element-lg': ['44px', '44px'],                 // ATOM-09 — see Accessibility Contract, Astryx's native lg (36px) undershoots the WCAG minimum
+    '--font-weight-label': ['400', '400'],                 // 🧪 backstop — collapses Label onto the 2-weight budget (Typography section); token name follows Astryx's `--font-weight-{role}` pattern but is NOT yet CLI-verified for a per-role override slot — confirm via `astryx docs typography` at implementation, and if this exact key doesn't exist, override via `components: { Label: { fontWeight: 400 } }` instead
   },
   // components: {} — reserved for the Badge "New"/gold-tag mapping, see Color section
 });
@@ -102,18 +103,16 @@ Exceptions: `Card`'s `padding` prop takes step values `0 | 0.5 | 1 | 1.5 | 2 | 3
 
 ## Typography
 
-Geometric scale `base=16, ratio=1.2` → `round(16 × 1.2^step)`:
+Geometric scale `base=16, ratio=1.2` → `round(16 × 1.2^step)`. **Locked to 3 sizes (16 / 28 / 48px) and exactly 2 weights (400 / 600) for Phase 1 — this is the full declared contract, not a sample of a larger one.** Astryx's underlying scale can generate intermediate steps (e.g. 23px `--text-heading-2-*`, 40px `--text-display-2-*`), but neither is used anywhere in the atom preview (ATOM-10) or the Component Contract below, so neither is locked here. A later phase that genuinely needs an intermediate heading/display step (e.g. a homepage hero that wants something between 28 and 48px) must declare it explicitly in its own UI-SPEC — it does not inherit silently from this one.
 
-| Role | Astryx token(s) | Size | Weight | Line Height (EN default) |
-|------|------------------|------|--------|---------------------------|
-| Body | `--text-body-*` (base) | **16px** | 400 (normal) | 1.5 (Astryx-computed small-text default — matches guideline EN exactly, no override needed) |
-| Label | `--text-label-*` (base) | 16px | 500 (medium) — **EN/HI/TE only**, see per-script note below | 1.4286 (Astryx-computed) |
-| Heading (h1/section title) | `--text-heading-1-*` (2xl, step+3) | **28px** | 600 (semibold) | 1.3333 (Astryx-computed) — within guideline's 24–32px band |
-| Heading (h2) | `--text-heading-2-*` (xl, step+2) | 23px | 600 (semibold) | 1.4 (Astryx-computed) |
-| Display (hero) | `--text-display-1-*` (5xl, step+6) | **48px** | 400 (normal — Astryx's own display default, already inside our 2-weight budget) | 1.2381 (Astryx-computed) — within guideline's 40–56px band |
-| Display (secondary) | `--text-display-2-*` (4xl, step+5) | 40px | 400 (normal) | 1.2571 (Astryx-computed) |
+| Role | Astryx token(s) | Size | Weight | Line Height (EN default) | Used for |
+|------|------------------|------|--------|---------------------------|----------|
+| Body | `--text-body-*` (base) | **16px** | 400 (normal) | 1.5 (Astryx-computed — matches guideline EN exactly, no override needed) | Running body copy, atom descriptions/captions on the preview page |
+| Label | `--text-label-*` (base) | **16px** | 400 (normal) — **overridden from Astryx's native 500 default**, see weight-budget note below | 1.4286 (Astryx-computed) | Form/inline labels; visually differentiated from Body by proximity/position to its control, not by weight |
+| Heading | `--text-heading-1-*` (2xl, step+3) | **28px** | 600 (semibold) | 1.3333 (Astryx-computed) — within guideline's 24–32px band | The 6 atom-group section titles on the preview page (Button, TextInput, Card, Icon, Badge, Link) — see Layout & Visual Hierarchy below |
+| Display | `--text-display-1-*` (5xl, step+6) | **48px** | 400 (normal — Astryx's own display default) | 1.2381 (Astryx-computed) — within guideline's 40–56px band | The atom preview page's single page title (the one thing on the page bigger than a section heading); forward-referenced for Phase 2/3 hero copy |
 
-**Locked weight budget: two core weights — 400 (normal) and 600 (semibold).** `--font-weight-medium` (500) is Astryx's native default for `--text-label-*`; it is safe to keep as-is for EN/HI/TE (Hind and Hind Guntur both ship a Medium static weight per guideline G.4) but **must not be relied on in Urdu contexts** — Noto Nastaliq Urdu/Noto Sans Arabic don't reliably provide an intermediate weight. `[lang="ur"]` label styling falls back to 400 (normal) and leans on size/spacing for hierarchy instead, per guideline G.4.
+**Locked weight budget: exactly two weights — 400 (normal) and 600 (semibold).** Astryx's native default for `--text-label-*` is 500 (medium); this contract explicitly overrides it to 400 (see the `--font-weight-label` entry in the `defineTheme` `tokens` block above), so Label renders at the same weight as Body on **every** script, including Urdu — there is no medium weight anywhere in this contract to fall back from, so the previous per-script Urdu caveat no longer applies. Hind and Hind Guntur's Medium static weight (guideline G.4) is simply unused in Phase 1; a later phase may re-introduce a 500 role with its own justification and its own 2-weight accounting.
 
 ### Per-script font-family & line-height mechanism (FONT-01 through FONT-06, verified)
 
@@ -146,7 +145,7 @@ Adapted from the template's generic dominant/secondary/accent split to this proj
 |------|-------|-------|--------------------|
 | Dominant (~60%) | `#FFFFFF` / `#F7F6F3` | Page body background, card/surface fill | Ink text on either: **16.7:1** / **15.5:1** (AAA) |
 | Secondary (~30%) | `#F7F6F3` + `--color-border` (Astryx default) | Card fill vs. page, section alternation, 1px dividers — this project has no colored sidebar/nav, so "secondary" here is tonal separation, not a second hue | n/a (non-text) |
-| Accent (10%) | `#1B5E3C` (green) | Button primary fill, active/hover Link color, focus rings, primary icon color (`Icon color="accent"`), section eyebrow labels | White text on green: **7.74:1** (AA+AAA). Green text/icon on white/off-white: **7.74:1 / 7.16:1** (AA+AAA) |
+| Accent (10%) | `#1B5E3C` (green) | Button primary fill, active/hover Link color, focus rings, primary icon color (`Icon color="accent"`), section eyebrow labels *(forward reference for Phase 2/3 content-page sections, e.g. a "CITIZENS"/"BUSINESS" eyebrow above a homepage section — not used on the atom preview page itself; see Layout & Visual Hierarchy below, which deliberately keeps the preview's 6 section titles unaccented)* | White text on green: **7.74:1** (AA+AAA). Green text/icon on white/off-white: **7.74:1 / 7.16:1** (AA+AAA) |
 | Second accent, sparing | `#C68A2E` (gold) | **Reserved for, and only for:** Badge "New"/category-tag treatment (via the `yellow` categorical slot remap below); Phase 1 has no other gold touchpoint — numbers-band and Kakatiya-motif gold uses are Phase 3 scope | **Ink-on-gold-fill: 5.63:1 (AA-pass).** Gold text directly on white/off-white: **2.97:1 — FAILS AA even at the 3:1 large-text/UI threshold. Never use gold as a text color on a light surface.** Gold text on the dark footer (`#12241C`, Phase 3 scope): 5.46:1 (AA-pass, for forward reference only) |
 | Ink (body text) | `#1A1F1C` | All body/heading text on light surfaces | 16.7:1 / 15.5:1 (AAA) |
 | Destructive | Astryx native `--color-error` (`#E3193B`), `Button variant="destructive"` | Themed but unused in Phase 1 scope (no destructive action exists yet in the atom preview) | Astryx's own default, not overridden — verify at first real use |
@@ -184,6 +183,24 @@ Real prop/variant names below are copied from `npx astryx component <Name>` outp
 | **Focus states** (ATOM-08) | Visible keyboard focus | Native — Astryx's `--shadow-inset-*` focus-ring tokens apply automatically to Button/TextInput/Link on `:focus-visible`; no custom work needed, but **must be visually confirmed on the preview page**, not assumed from docs |
 | **Touch targets** (ATOM-09) | 44×44px minimum | **Astryx's native size scale falls short**: `--size-element-sm/md/lg` = 28px/32px/36px — none reach 44px. Locked fix: override `--size-element-lg` to `44px` (see theme block above) and use `size="lg"` on every primary interactive Button/TextInput/IconButton instance in the preview. `sm`/`md` stay at native size for dense, non-primary contexts only — if used there, expand the *hit area* (invisible padding via `xstyle`), not the visual size, to still reach 44×44px |
 | **Atom preview page** (ATOM-10) | All 6 atoms, all variants, EN/TE/HI + Urdu/RTL | One route rendering every variant above twice: once under the default theme + `locale="en"` (or `"te"`/`"hi"` toggle), once under `locale="ur" dir="rtl"` with the `:lang(ur)` font/line-height CSS layer active |
+
+---
+
+## Layout & Visual Hierarchy — Atom Preview Page
+
+The atom preview page has one job — let a reviewer scan all 6 atoms' variants quickly — so hierarchy is deliberately shallow (2 levels), not a content page:
+
+- **Focal point:** the page title (Display, 48px/400, e.g. "Design System Foundation — Atom Library") sits alone at the top, full-width, `spacing-12` (48px) of breathing room below it before the first section starts. It is the only Display-sized text on the page, so it is unambiguously the anchor a reviewer's eye lands on first.
+- **Reading order — fixed, top-to-bottom, matches the Component Contract table order and the ATOM-01…06 numbering (no grid, no multi-column scan path):**
+  1. Button (ATOM-01)
+  2. TextInput (ATOM-02)
+  3. Card (ATOM-03)
+  4. Icon (ATOM-04)
+  5. Badge (ATOM-05)
+  6. Link (ATOM-06)
+- **Section anchors:** each of the 6 groups opens with a Heading (28px/600) section title identical in style to every other section — intentional; no group is visually privileged over another, since the page's purpose is neutral comparison, not editorial emphasis. Each section title sits directly above a `1px` `--color-border` hairline (`Card` with `elevation="none"`'s existing border token, reused here as a plain `<hr>`-equivalent divider, not a new token) spanning the content width, then `spacing-6` (24px) of gap before the variant examples begin. The hairline — not size or weight variation — is what separates one atom group from the next as the reviewer scrolls; `spacing-8` (32px) of vertical gap separates one section's last example from the next section's title (already locked in the Spacing Scale table's `xl` row).
+- **Within a section:** variant examples lay out left-to-right, wrapping, each with its own short Body-styled caption (e.g. "primary", "secondary", "ghost") directly beneath it at `spacing-1` (4px) — captions are secondary to the example itself, never competing for attention with it.
+- **Nothing on this page uses accent color as a decorative anchor.** Accent (`#1B5E3C`) appears only inside the live component examples themselves (a primary Button's fill, a focused TextInput's ring) — never as page chrome (no accent-colored section titles, no accent underline on the page title) — so a reviewer isn't misled into treating page furniture as an interactive element.
 
 ---
 
