@@ -1,11 +1,12 @@
 ---
 phase: 2
 slug: homepage-identity-capability-routing
-status: draft
+status: approved
 shadcn_initialized: false
 preset: none
 created: 2026-08-03
 superseded_previous: true
+reviewed_at: 2026-08-03
 ---
 
 # Phase 2 — UI Design Contract (v2 — Navbar System Supersession)
@@ -239,6 +240,8 @@ A second `TopNav` instance, stacked directly beneath Header inside the same `top
 
 ### 5. Hero — video background + scrim + headline + search + outcome tiles + CTA pills (HOME-03, HOME-11)
 
+**Primary focal point (homepage): the hero section** — full-bleed video background, headline, and CTA pills. Everything above it (ticker, header, nav row) is chrome the eye passes through en route to this anchor; everything below (outcome tiles, pathway cards, leadership strip) is supporting evidence, not competing for first-glance attention.
+
 **Homepage only.** Not an Astryx component — plain HTML5 `<video>`, StyleX-composed scrim, and Astryx atoms layered on top.
 
 ```tsx
@@ -389,11 +392,11 @@ No third-party Astryx template/block registries declared. This project does not 
 
 ## Checker Sign-Off
 
-- [ ] Dimension 1 Copywriting: PASS
-- [ ] Dimension 2 Visuals: PASS
-- [ ] Dimension 3 Color: PASS
-- [ ] Dimension 4 Typography: PASS
-- [ ] Dimension 5 Spacing: PASS
-- [ ] Dimension 6 Registry Safety: PASS
+- [x] Dimension 1 Copywriting: PASS
+- [x] Dimension 2 Visuals: PASS (non-blocking flag on explicit focal-point declaration, fixed post-review — see Hero section)
+- [x] Dimension 3 Color: PASS
+- [x] Dimension 4 Typography: PASS
+- [x] Dimension 5 Spacing: PASS
+- [x] Dimension 6 Registry Safety: PASS
 
-**Approval:** pending — this version supersedes the 2026-08-03 approved version and requires fresh checker review before HOME-01/02/03/10/11/12 and MOL-05 can be planned/executed against it.
+**Approval:** approved 2026-08-03 — supersedes the earlier 2026-08-03 utility-bar-based version in full.
