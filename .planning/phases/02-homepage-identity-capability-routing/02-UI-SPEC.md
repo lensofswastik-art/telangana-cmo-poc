@@ -1,10 +1,11 @@
 ---
 phase: 2
 slug: homepage-identity-capability-routing
-status: draft
+status: approved
 shadcn_initialized: false
 preset: none
 created: 2026-08-03
+reviewed_at: 2026-08-03
 ---
 
 # Phase 2 — UI Design Contract
@@ -106,7 +107,7 @@ All pathway-card icons render in `--color-accent` (green) — same color across 
 
 | Element | Requirement | Astryx composition |
 |---|---|---|
-| **Utility Bar** (HOME-01, part of MOL-01) | Search · language switcher slot · accessibility · emergency numbers, slim, persistent | `<Section variant="transparent" paddingBlock={2} dividers={['bottom']}>` containing an `HStack justify="space-between" align="center"`: left = Search `Link` (icon `search` + "Search" label, `onClick` scroll+focuses the hero `SearchInput` via its `id`, no second search implementation); center-right = the 4-item `EN · TE · HI · UR` text toggle (`HStack gap={2}` of plain text `Link`s — visually present, current language shown with `--color-accent` + underline; **functionally inert until Phase 4** (I18N-01…05) — do not build switching logic now, this phase only renders the correct visual state for `locale="en"`); right = Accessibility `IconButton` (`icon={<Accessibility/>}`, `label="Accessibility statement"`, `href="/accessibility"`) + Emergency `Link` (`icon={<Phone/>}` + "Emergency: 100", `href="tel:100"`) |
+| **Utility Bar** (HOME-01, part of MOL-01) | Search · language switcher slot · accessibility · emergency numbers, slim, persistent | `<Section variant="transparent" paddingBlock={2} dividers={['bottom']}>` containing an `HStack justify="space-between" align="center"`: left = Search `Link` (icon `search` + "Find Services" label, `onClick` scroll+focuses the hero `SearchInput` via its `id`, no second search implementation); center-right = the 4-item `EN · TE · HI · UR` text toggle (`HStack gap={2}` of plain text `Link`s — visually present, current language shown with `--color-accent` + underline; **functionally inert until Phase 4** (I18N-01…05) — do not build switching logic now, this phase only renders the correct visual state for `locale="en"`); right = Accessibility `IconButton` (`icon={<Accessibility/>}`, `label="Accessibility statement"`, `href="/accessibility"`) + Emergency `Link` (`icon={<Phone/>}` + "Emergency: 100", `href="tel:100"`) |
 | **Header** (HOME-02) | State emblem + Telangana Rising logo (fixed, untouched) + wordmark, official placement | `<Section variant="transparent" paddingBlock={6}>` → `HStack gap={4} align="center"`: `next/image` of `public/logos/image 11-1.png` (state emblem) at **64px height** desktop / **56px min** mobile (guideline E: never shrink below where the ring text becomes a gray smudge — 56px is the floor, tested at that literal size, not assumed), then `next/image` of `public/logos/image 11.png` (Telangana Rising logo) at matching **~56–64px height** (own aspect ratio, circular mark), then a `VStack gap={0}`: "Telangana State Portal" (Heading, 28/600) + "Government of Telangana" (Body, 16/400) as wordmark. Emblem and logo sit side-by-side ("alongside, not behind" per guideline E), never overlapping, `spacing-4` (16px) gap between each mark |
 | **Hero** (HOME-03) | One static headline + 3–4 outcome tiles + real search, no carousel | `<Section variant="section" paddingBlock={{mobile:96, desktop:120}}>` two-column on desktop (headline block ~60% width, ≤900px max-width) / stacked on mobile, **left-aligned, not centered** (a centered hero is exactly the generic-SaaS-template look the guideline's aesthetic direction explicitly rejects). Stack order top-to-bottom: (1) Display headline (48/600, see Typography), (2) `SearchInput` atom directly below (proximity = "act on this immediately"), max-width 560px, (3) outcome tiles as supporting evidence below the fold-line of the headline+search block. Optional 🧪 backstop: a single low-opacity (6%) Kakatiya-arch/Charminar silhouette SVG, `aria-hidden`, positioned background-right, max-width 480px — **no such asset exists in `/public` yet**; guideline E calls this "usable," not required, so treat as cut-if-time-runs-out, not blocking |
 | **Outcome tiles** (HOME-03, part of MOL-04 forward-reference) | 3–4 numbers-backed tiles | `<Grid columns={{minWidth: 220, max: 4}} gap={4}>` of `Card` atoms (`padding={4}`, `elevation="none"`, inherits Phase 1's flat 1px border) — each tile: number (Heading, 28/600, `color="accent"` via Astryx `Text` color prop — the ONE place outcome-tile numbers get accent color, not the whole tile) + one-line label (Body, 16/400). Content is **representative POC data** (REQUIREMENTS.md: "POC uses representative content"), 4 tiles: "2.3 Cr+ Aadhaar-linked services delivered digitally", "₹4.8L Cr Gross State Domestic Product (FY24)", "1.4 Cr+ tourist footfall (FY24)", "180+ citizen services online" — placeholder figures, flagged for real-data swap before any non-POC use |
@@ -121,7 +122,7 @@ All pathway-card icons render in `--color-accent` (green) — same color across 
 |---------|------|
 | Hero headline | "Telangana enables opportunity — for every citizen, every business, every visitor." (one static sentence naming the capability, per guideline C row 3 — "not a history line"; representative copy, confirm final wording with content owner before pitch if time allows, but do not block build on it) |
 | Hero search | Reuses Phase 1's locked placeholder verbatim: "Find a service, department, or scheme" — no new copy |
-| Primary CTA (utility bar) | "Search" (icon + label, scrolls to hero search) |
+| Primary CTA (utility bar) | "Find Services" (icon + label, scrolls to hero search) — aligns with Phase 1's verb+noun pattern ("Find a service"), fixed post-checker-flag from a bare "Search" |
 | Pathway card: Citizens | Title "Citizens" · descriptor "Services, schemes, and support for residents" |
 | Pathway card: Business & Investment | Title "Business & Investment" · descriptor "Start, register, and grow a business in Telangana" |
 | Pathway card: Visiting Telangana | Title "Visiting Telangana" · descriptor "Plan a visit — heritage, culture, and travel information" |
@@ -170,11 +171,11 @@ No third-party Astryx template/block registries declared. This project does not 
 
 ## Checker Sign-Off
 
-- [ ] Dimension 1 Copywriting: PASS
-- [ ] Dimension 2 Visuals: PASS
-- [ ] Dimension 3 Color: PASS
-- [ ] Dimension 4 Typography: PASS
-- [ ] Dimension 5 Spacing: PASS
-- [ ] Dimension 6 Registry Safety: PASS
+- [x] Dimension 1 Copywriting: PASS (non-blocking FLAG on utility-bar CTA, fixed post-review — "Search" → "Find Services")
+- [x] Dimension 2 Visuals: PASS
+- [x] Dimension 3 Color: PASS
+- [x] Dimension 4 Typography: PASS
+- [x] Dimension 5 Spacing: PASS
+- [x] Dimension 6 Registry Safety: PASS
 
-**Approval:** pending
+**Approval:** approved 2026-08-03
