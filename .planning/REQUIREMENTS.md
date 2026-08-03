@@ -38,17 +38,23 @@
 
 ### Molecules
 
-- [ ] **MOL-01**: Nav item molecule (utility bar + primary nav entries) built on Link/Icon atoms
+- [ ] **MOL-01**: Nav item molecule (primary nav row + ticker item entries) built on Link/Icon atoms — supersedes earlier "utility bar" framing, retired in favor of the ticker + hamburger + centered header structure below
 - [ ] **MOL-02**: Audience pathway card — 4 equal-weight cards (Citizens / Business & Investment / Visiting Telangana / Government) built on the Card atom
 - [ ] **MOL-03**: News/feed item card — one unified format regardless of source (press release, event photo, video) built on the Card atom
 - [ ] **MOL-04**: Stat tile (numbers band: budget outlay, industrial policy figures, tourism footfall, digitized-services count) built on the Card atom
+- [ ] **MOL-05**: Hamburger off-canvas menu — Legislature, Judiciary, Departments, RTI, About Telangana, plus language switcher and accessibility tools; keyboard-operable (Tab/Enter open, Escape close, focus trapped while open); each destination routes to a real minimal stub page (same established pattern as the pathway/leadership stubs — not a re-opening of the landing-page/subpage exclusion)
 
 ### Homepage Assembly
 
-- [ ] **HOME-01**: Utility bar — search, language switcher, accessibility tools, emergency numbers — persistent across every page, not just homepage
-- [ ] **HOME-02**: Header — state emblem + "Telangana Rising" logo (fixed assets, untouched) + wordmark, per official placement rules
-- [ ] **HOME-03**: Hero — one static headline naming what Telangana enables + 3–4 numbers-backed outcome tiles + real search field, no carousel
+**Superseded (2026-08-03):** the original utility-bar-based header (search/language/accessibility/emergency in one persistent bar, no primary nav row) is retired in favor of a whitehouse.gov-structurally-modeled navbar system: ticker strip → centered header (hamburger/emblem+logo/search) → full primary nav row, with civic content and the locked green/gold tokens (no red, no new colors). HOME-01/02/03 below reflect the new decision; HOME-04/05 are unchanged.
+
+- [ ] **HOME-01**: Ticker/announcement strip — persistent above the header on every page; rotates real civic announcements (service/scheme deadlines, status-tracking, emergency helpline), sentence case; ink/surface tokens for background, primary green for accent text/separators (no red); auto-rotates or auto-scrolls but is pausable/dismissible (WCAG 2.2.2 — no unstoppable motion); 44×44px pause control
+- [ ] **HOME-02**: Header — centered lockup: hamburger/menu trigger (left) + state emblem + "Telangana Rising" logo + wordmark (center, fixed assets, untouched, per guideline Section E clear-space rules) + search icon (right, expands inline into the TextInput/SearchInput atom, focus moves into field, Escape collapses); persistent every page
+- [ ] **HOME-03**: Hero — homepage only. Full-bleed video background (muted, autoplay, loop, poster-frame fallback for slow/blocked autoplay, freezes on poster under `prefers-reduced-motion` per WCAG 2.3.3, poster-only on constrained/mobile connections) with a scrim gradient (dark, strongest near top, fading toward the CTA pills) guaranteeing WCAG AA contrast for all overlaid text/icons regardless of video content; static headline + real search field over the scrim; no carousel. Floating CTA pills lower in the hero (green/gold fills only, gold always paired with dark ink text, never white-on-gold); ticker/header/primary-nav render transparent-over-video on the homepage only, transitioning to solid background on scroll past the hero (sticky). Inner pages (no video) render ticker/header/nav solid from the start — the transparent treatment and CTA pills never appear off the homepage.
 - [ ] **HOME-04**: Audience pathways section — 4 equal-weight routing cards to Citizens/Business/Visiting/Government
+- [ ] **HOME-10**: Primary nav row — Citizens / Business & Investment / Visiting Telangana / Government, full-width row directly below the header, persistent every page (not homepage-only); Government is a plain nav item routing to its own stub page (no mega-menu — Legislature/Judiciary/Departments/RTI/About Telangana live in the hamburger's secondary menu instead, per MOL-05, to avoid two paths to the same content)
+- [ ] **HOME-11**: Hero CTA pills — "Apply for a Service" / "Track Application Status" / "Report an Issue", floating over the hero video+scrim, homepage only, 44×44px minimum touch target
+- [ ] **HOME-12**: Sticky scroll behavior — header + primary nav row stay sticky on scroll and transition from transparent-over-video (homepage hero only) to solid background once scrolled past the hero; ticker is not sticky, scrolls away with the page
 - [ ] **HOME-05**: Leadership strip — Governor + CM, one compact row (not two large stacked cards)
 - [ ] **HOME-06**: "What's happening now" feed — 4–6 items, one unified card format
 - [ ] **HOME-07**: Numbers band — compact stat band, one visual treatment across all stats
@@ -59,7 +65,7 @@
 
 - [ ] **I18N-01**: Language switcher — `EN · TE · HI · UR` text toggle (not flag icons), persistent in the utility bar, visible on every page
 - [ ] **I18N-02**: Selection persists across session (no forced re-selection on navigation)
-- [ ] **I18N-03**: Full RTL layout mirroring for Urdu — nav order, icon direction (chevrons/back arrows), text alignment, image/text card layouts flipped — using CSS logical properties (`margin-inline-start`, not `margin-left`) from the start
+- [ ] **I18N-03**: Full RTL layout mirroring for Urdu — nav order, icon direction (chevrons/back arrows), text alignment, image/text card layouts flipped — using CSS logical properties (`margin-inline-start`, not `margin-left`) from the start. Extends to the navbar system: hamburger/search swap sides, ticker scroll direction mirrors, primary nav row order mirrors, hero CTA pills reposition consistently (not just text-flip). The hero video and its scrim gradient are not mirrored, only the UI layered on top.
 - [ ] **I18N-04**: Numbers and embedded English/Telugu terms stay LTR within Urdu's RTL flow (bidi correctness verified, not assumed)
 - [ ] **I18N-05**: Phase-1 translation coverage — navigation, service names, hero copy, and critical citizen-facing info (emergency contacts, how to access a service) fully translated in all four languages, and demonstrated working live for the pitch
 
@@ -90,7 +96,8 @@ Explicitly excluded. Documented to prevent scope creep.
 | Feature | Reason |
 |---------|--------|
 | State emblem redesign or simplification | Fixed government-identity input, several approval levels above a portal redesign (guideline Section E) |
-| Any subpages beyond the homepage | Confirmed homepage-POC-only scope; landing pages/RTI portal are separate future work |
+| Any subpages beyond the homepage | Confirmed homepage-POC-only scope; landing pages/RTI portal are separate future work. Exception, consistent with the pathway/leadership stub pattern: hamburger destinations (Legislature/Judiciary/Departments/RTI/About Telangana) and the primary-nav Government item get minimal one-screen "coming soon" stubs so the live pitch demo never 404s — not full landing pages. |
+| Full mega-menu for Government (submenu of Legislature/Judiciary/Departments/RTI/About Telangana within the primary nav row) | Decided: those five destinations live in the hamburger's secondary menu instead (MOL-05) — avoids two navigation paths to the same content |
 | Full four-language content parity for news/press | Content-operations commitment deferred to Phase 2 per guideline F.3 |
 | Real backend/CMS/search integration | POC uses representative content; live pitch demo doesn't require production data plumbing |
 | Decorative Telangana-map graphic, duplicate "About Telangana" pill module | Guideline explicitly cuts these — no IA value, or merged into audience pathways |
@@ -124,11 +131,15 @@ Explicitly excluded. Documented to prevent scope creep.
 | ATOM-10 | Phase 1 | Pending |
 | MOL-01 | Phase 2 | Pending |
 | MOL-02 | Phase 2 | Pending |
+| MOL-05 | Phase 2 | Pending |
 | HOME-01 | Phase 2 | Pending |
 | HOME-02 | Phase 2 | Pending |
 | HOME-03 | Phase 2 | Pending |
 | HOME-04 | Phase 2 | Pending |
 | HOME-05 | Phase 2 | Pending |
+| HOME-10 | Phase 2 | Pending |
+| HOME-11 | Phase 2 | Pending |
+| HOME-12 | Phase 2 | Pending |
 | MOL-03 | Phase 3 | Pending |
 | MOL-04 | Phase 3 | Pending |
 | HOME-06 | Phase 3 | Pending |
@@ -142,10 +153,10 @@ Explicitly excluded. Documented to prevent scope creep.
 | I18N-05 | Phase 4 | Pending |
 
 **Coverage:**
-- v1 requirements: 40 total (corrected — original draft of this section undercounted at 30; recount against the checklist above confirms 40: THEME×6, FONT×6, ATOM×10, MOL×4, HOME×9, I18N×5)
-- Mapped to phases: 40/40 ✓
+- v1 requirements: 44 total (THEME×6, FONT×6, ATOM×10, MOL×5, HOME×12, I18N×5) — up from 40 after the navbar-system supersession added MOL-05, HOME-10, HOME-11, HOME-12 (2026-08-03)
+- Mapped to phases: 44/44 ✓
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-08-03*
-*Last updated: 2026-08-03 after roadmap creation (traceability populated, requirement count corrected from 30 to 40)*
+*Last updated: 2026-08-03 after Phase 2 navbar-system supersession (whitehouse.gov-modeled ticker/header/nav/hero-video structure; utility-bar/no-nav-row/static-hero decisions retired; MOL-05, HOME-10, HOME-11, HOME-12 added; count corrected from 40 to 44)*
