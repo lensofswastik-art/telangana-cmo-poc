@@ -1,26 +1,986 @@
-@import "tailwindcss";
+@layer reset, theme, base, astryx-base, astryx-theme, components, utilities;
 
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "@astryxdesign/core/reset.css";
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/core/tailwind-theme.css";
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/*
+ * Restrained tactile-depth tokens — same-hue tint/shade (HSL lightness only, ±9%, same
+ * hue+saturation as the base), NOT translucent white/black overlays. New custom properties
+ * (not overrides of an existing Astryx token), so they live here rather than in
+ * defineTheme's `tokens` block (that field's type is closed to Astryx's known token names).
+ * Computed once as literal hex, not a runtime filter — see the implementation report for the
+ * exact HSL deltas and contrast ratios. Referenced by lib/theme.ts's `components` overrides.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Not currently applied to Button — every Astryx Button variant renders 0px
+     border width (confirmed via computed-style inspection; "secondary" is a
+     tinted fill, not a real outline), so a border-color override there would
+     be inert. Kept declared for potential reuse (e.g. a future filled state
+     or a component that does render a real border). */
+  --color-primary-tint: #258253;
+  /* #1B5E3C, L 23.7% -> 32.7% */
+  --color-primary-shade: #113a25;
+  /* #1B5E3C, L 23.7% -> 14.7% */
+  /* Gold tint/shade — fill/ink use only if ever needed; never a border or text color on a
+     light surface (locked constraint, gold-on-white fails AA). Not yet consumed anywhere. */
+  --color-secondary-tint: #d69f4c;
+  /* #C68A2E, L 47.8% -> 56.8% */
+  --color-secondary-shade: #a17025;
+  /* #C68A2E, L 47.8% -> 38.8% */
+  /* Derived from the warm off-white surface anchor (#F7F6F3), not pure white — white has no
+     lightness headroom to tint upward. Used as a single-tone border on Card/TextInput (see
+     lib/theme.ts) — the tint half of the pair is currently unused; an earlier two-tone
+     (tint+shade split per side) version was dropped after visual QA showed the 1px
+     multi-color corner join reading as a rendering artifact, not depth. */
+  --color-surface-tint: #ffffff;
+  /* #F7F6F3, L 96.1% -> clamped 100% */
+  --color-surface-shade: #e5e1d7;
+  /* #F7F6F3, L 96.1% -> 87.1% */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/*
+ * Per-script font-family & line-height overrides — FONT-03/04/05.
+ * Astryx's `defineTheme` typography config is a single global scale (verified via
+ * `astryx docs theme`/`astryx docs typography` — no native per-locale theme-variant slot),
+ * so EN/HI/TE ride the theme's single font stack via ordinary CSS glyph-fallback (Hind has
+ * no Telugu glyphs, so the browser naturally falls through to Hind Guntur; Devanagari ships
+ * directly in Hind). Urdu needs an explicit override layered outside the Theme component,
+ * scoped by the `lang` attribute the app sets alongside `dir`.
+ */
+:lang(hi) {
+  --text-body-leading: 1.6;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:lang(te) {
+  --text-body-leading: 1.65;
+}
+
+:lang(ur) {
+  --font-family-body: "Noto Nastaliq Urdu", "Noto Sans Arabic", "Noto Sans",
+    sans-serif;
+  --font-family-heading: "Noto Nastaliq Urdu", "Noto Sans Arabic",
+    "Noto Sans", sans-serif;
+  --text-body-leading: 1.95;
+  --text-heading-1-leading: 1.95;
+  --text-heading-2-leading: 1.95;
+  --text-display-1-leading: 1.95;
+}
+
+/*
+ * Compact UI chrome (nav labels, Button/Link text) drops Nastaliq — it needs ~1.6-2x the
+ * line-height of Latin/Devanagari and doesn't stay crisp at small sizes. CLI-verified
+ * correction vs. the UI-SPEC's assumed `[data-astryx-component="button"]` selector: the real
+ * selector surface (per `astryx docs styling`) is the stable component class, `.astryx-button`
+ * / `.astryx-link` — flagged in the implementation report.
+ */
+:lang(ur) .ui-compact,
+:lang(ur) .astryx-button,
+:lang(ur) .astryx-link {
+  font-family: "Noto Sans Arabic", "Noto Sans", sans-serif;
+  --text-body-leading: 1.6;
+}
+
+/*
+ * Bug fix — Button label wasn't visually centered. Astryx's Button always renders a hidden
+ * `role="status"` live region (for loading announcements) as a second flex child alongside the
+ * label, even when idle/empty. It still takes up width (~1px) and participates in the
+ * container's `gap` (8px), so the visible label sits ~4.5px left of the button's true center
+ * with nothing to balance it on the right. Collapsing the region from layout when it has no
+ * content removes that phantom offset; when Astryx populates it during isLoading, `:empty` no
+ * longer matches and it reappears normally, so the loading spinner/announcement is unaffected.
+ */
+.astryx-button [role="status"]:empty {
+  display: none;
+}
+
+/* ==========================================================================
+   Phase 2 navbar system v3 — Figma-exact revamp (node 142:84)
+   ========================================================================== */
+
+/* --- Hamburger trigger (Figma 164:184) — icon + visible "Menu" text --- */
+.hamburger-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  min-height: 44px;
+  color: #e5e1d7;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  font-weight: 500;
+}
+
+.site-chrome-past-hero .hamburger-trigger,
+.site-chrome:not(.site-chrome-hero-page) .hamburger-trigger,
+.site-header:hover .hamburger-trigger,
+.site-chrome-overlay-open .hamburger-trigger {
+  color: #113a25;
+}
+
+/* --- Site chrome shell --- */
+.site-chrome-hero-page {
+  position: relative;
+}
+
+/* --- Marquee (HOME-01) --- always solid #E5E1D7, normal document flow (not
+   an overlay — the video sits behind/below it, matching the Figma where the
+   marquee's own opaque background simply covers the video's top 40px).
+   Collapses via max-height/opacity on scroll rather than display:none so the
+   transition is animated, not an instant cut. */
+.marquee {
+  background: #e5e1d7;
+  overflow: hidden;
+  max-height: 40px;
+  opacity: 1;
+  transition:
+    max-height 280ms ease,
+    opacity 200ms ease;
+}
+
+.marquee-hidden {
+  max-height: 0;
+  opacity: 0;
+}
+
+.marquee-viewport {
+  overflow: hidden;
+  height: 40px;
+}
+
+.marquee-row {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding-block: 10px;
+  height: 40px;
+  width: max-content;
+  /* Duration scaled up with the item REPEAT count in Marquee.tsx (2 -> 8, a
+     4x increase) so the px/s scroll speed stays the same as before, despite
+     the row now being much wider (to guarantee no gap on wide screens). */
+  animation: marquee-scroll 88s linear infinite;
+}
+
+/* Pause on hover/focus (WCAG 2.2.2 — no unstoppable motion the user can't
+   pause) — same pattern as Phase 1's Ticker component. */
+.marquee:hover .marquee-row,
+.marquee:focus-within .marquee-row {
+  animation-play-state: paused;
+}
+
+[dir="rtl"] .marquee-row {
+  animation-direction: reverse;
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  flex-shrink: 0;
+}
+
+.marquee-text {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.24px;
+  text-transform: uppercase;
+  color: #113a25;
+  white-space: nowrap;
+}
+
+.marquee-motif {
+  flex-shrink: 0;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    transition: none;
+  }
+
+  .marquee-row {
+    animation: none;
+  }
+}
+
+/* --- Header shell (HOME-02) ---
+   Homepage at rest (not scrolled): position:absolute, sitting right at the
+   bottom edge of the marquee (top:40px), relative to .site-chrome-hero-page
+   — this is what makes it visually overlay the hero video underneath it.
+   Once scrolled (any page): position:fixed, top:0 (marquee has collapsed),
+   tracking the viewport from then on — "fixed position on top throughout
+   the page" per the brief. Inner pages start directly in the fixed/solid
+   state (SiteChrome forces isScrolled=true immediately for non-homepage). */
+.site-header {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background: transparent;
+  transition: background-color 300ms ease;
+}
+
+.site-chrome-scrolled .site-header {
+  position: fixed;
+  top: 0;
+}
+
+.site-chrome-past-hero .site-header,
+.site-chrome:not(.site-chrome-hero-page) .site-header,
+.site-header:hover,
+.site-chrome-overlay-open .site-header {
+  background: #e5e1d7;
+}
+
+.site-header-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: var(--spacing-4);
+  padding-inline: var(--spacing-6);
+  padding-block: var(--spacing-6);
+}
+
+.site-chrome-scrolled .site-header-row {
+  padding-block: var(--spacing-4);
+}
+
+.site-header-slot {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+}
+
+.site-header-start {
+  justify-content: flex-start;
+}
+
+.site-header-center {
+  justify-content: center;
+}
+
+.site-header-end {
+  justify-content: flex-end;
+}
+
+/* Emblem scales down slightly once scrolled, per the brief. */
+.header-emblem {
+  border-radius: 100px;
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+  transition: height 250ms ease, width 250ms ease;
+}
+
+.site-chrome-scrolled .header-emblem {
+  height: 56px;
+  width: 56px;
+}
+
+/* --- Header/nav divider line ---
+   Light/transparent at rest (over video), #113A25 once scrolled past the
+   hero entirely, per the brief. */
+.site-header-divider {
+  height: 1px;
+  margin-inline: var(--spacing-6);
+  background: rgba(229, 225, 215, 0.4);
+  transition: background-color 300ms ease;
+}
+
+.site-chrome-past-hero .site-header-divider,
+.site-chrome:not(.site-chrome-hero-page) .site-header-divider,
+.site-header:hover .site-header-divider,
+.site-chrome-overlay-open .site-header-divider {
+  background: #113a25;
+}
+
+/* --- Search trigger, idle (borderless, typing effect) --- */
+.search-trigger-idle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  min-height: 44px;
+  color: #e5e1d7;
+}
+
+.site-chrome-past-hero .search-trigger-idle,
+.site-chrome:not(.site-chrome-hero-page) .search-trigger-idle,
+.site-header:hover .search-trigger-idle,
+.site-chrome-overlay-open .search-trigger-idle {
+  color: #113a25;
+}
+
+.search-trigger-text {
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  color: rgba(229, 225, 215, 0.8);
+  white-space: nowrap;
+}
+
+.site-chrome-past-hero .search-trigger-text,
+.site-chrome:not(.site-chrome-hero-page) .search-trigger-text,
+.site-header:hover .search-trigger-text,
+.site-chrome-overlay-open .search-trigger-text {
+  color: rgba(17, 58, 37, 0.8);
+}
+
+.search-trigger-cursor {
+  animation: search-cursor-blink 1s step-end infinite;
+}
+
+@keyframes search-cursor-blink {
+
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .search-trigger-cursor {
+    animation: none;
+  }
+}
+
+/* --- Search trigger, active (Figma 182:555/182:800) — same borderless
+   look as idle, just with a real editable field swapped in for the typing
+   placeholder. No outline/border on any side, by explicit spec. */
+.search-trigger-active {
+  width: min(320px, 60vw);
+}
+
+.search-trigger-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  color: inherit;
+}
+
+.search-trigger-input::placeholder {
+  color: currentColor;
+  opacity: 0.8;
+}
+
+/* --- Language pill --- */
+.language-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid #e5e1d7;
+  background: #e5e1d7;
+  backdrop-filter: blur(10px);
+  color: #113a25;
+  border-radius: var(--radius-element);
+  padding: 6px 12px;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  cursor: pointer;
+  min-height: 44px;
+  transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease;
+}
+
+/* Inverted once the header itself goes solid (Figma 182:554) — pill flips
+   from light-bg/dark-text to dark-bg/light-text so it still reads against
+   the now-solid #e5e1d7 header. */
+.site-chrome-past-hero .language-pill,
+.site-chrome:not(.site-chrome-hero-page) .language-pill,
+.site-header:hover .language-pill,
+.site-chrome-overlay-open .language-pill {
+  background: #113a25;
+  border-color: #e5e1d7;
+  color: #e5e1d7;
+}
+
+/* --- Primary nav row (HOME-10) — 10 flat items --- */
+.primary-nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+  flex-wrap: wrap;
+  padding-inline: var(--spacing-6);
+  padding-block: var(--spacing-4);
+  font-size: 16px;
+  letter-spacing: -0.32px;
+}
+
+/* The visible text isn't a direct child of .astryx-link — Astryx's Link
+   wraps its children in an internal <span class="astryx-text ... accent">
+   with its own explicit color (data-color="accent", renders the brand
+   green) that overrides anything set only on the outer <a>. Both the link
+   itself and that inner span need the color set directly — confirmed via
+   computed-style inspection that the outer element alone was insufficient
+   (this is what was actually rendering green, not #E5E1D7, despite the
+   outer wrapper's color being correct all along). */
+.primary-nav-row .astryx-link,
+.primary-nav-row .astryx-link .astryx-text {
+  color: #e5e1d7;
+  white-space: nowrap;
+}
+
+.site-chrome-past-hero .primary-nav-row .astryx-link,
+.site-chrome-past-hero .primary-nav-row .astryx-link .astryx-text,
+.site-chrome:not(.site-chrome-hero-page) .primary-nav-row .astryx-link,
+.site-chrome:not(.site-chrome-hero-page) .primary-nav-row .astryx-link .astryx-text,
+.site-header:hover .primary-nav-row .astryx-link,
+.site-header:hover .primary-nav-row .astryx-link .astryx-text,
+.site-chrome-overlay-open .primary-nav-row .astryx-link,
+.site-chrome-overlay-open .primary-nav-row .astryx-link .astryx-text {
+  color: #113a25;
+}
+
+/* --- Search results overlay (Figma 182:555/182:800) --- everything below
+   the navbar goes 80%-black, 30px-blurred, with a static dummy result list
+   (no real search backend for the POC). Positioned via topOffset (measured
+   real navbar height, not a hardcoded Figma px value) so it always starts
+   exactly under the navbar regardless of scroll/solid state or viewport
+   width. Backdrop click closes it; clicks inside the results list don't
+   (stopPropagation), so only pressing "outside the results area" dismisses
+   it, per spec. */
+.search-overlay {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 25;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(30px);
+  overflow-y: auto;
+  cursor: default;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 320ms ease, visibility 0s linear 320ms;
+}
+
+.search-overlay-open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 320ms ease, visibility 0s linear 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .search-overlay {
+    transition: none;
+  }
+}
+
+.search-overlay-results {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 1360px;
+  margin-inline: auto;
+  padding: var(--spacing-8);
+}
+
+.search-result-divider {
+  height: 1px;
+  background: rgba(229, 225, 215, 0.2);
+}
+
+/* Hover highlight is a ::before pseudo-element inset *outward* from the
+   row (not real padding on the row itself), so toggling it on hover never
+   changes the row's box size or the 30px gap the results list keeps
+   between rows/dividers — only paints a rounded highlight behind it,
+   matching Figma's hover state without any layout shift. */
+.search-result-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+  text-decoration: none;
+}
+
+.search-result-row::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  border-radius: 8px;
+  background: transparent;
+  transition: background-color 200ms ease;
+  z-index: -1;
+}
+
+.search-result-row:hover::before,
+.search-result-row:focus-visible::before {
+  background: rgba(229, 225, 215, 0.1);
+}
+
+.search-result-info {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  min-width: 0;
+}
+
+.search-result-icon,
+.search-result-arrow {
+  flex-shrink: 0;
+  display: flex;
+  color: #e5e1d7;
+}
+
+.search-result-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.search-result-title {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(28px, 3.4vw, 48px);
+  letter-spacing: -0.96px;
+  color: #e5e1d7;
+  margin: 0;
+}
+
+.search-result-desc {
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  color: rgba(229, 225, 215, 0.6);
+  margin: 0;
+}
+
+/* --- Hero (HOME-03) --- */
+.hero {
+  position: relative;
+  /* The marquee (40px) sits above this in normal document flow — without
+     subtracting it here, marquee + 100dvh hero together exceed one
+     viewport, pushing the hero's own bottom-anchored content (badges/CTA)
+     just past the fold. */
+  min-height: calc(100dvh - 40px);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+  padding: var(--spacing-8);
+  padding-bottom: 64px;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero-headline-block {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 620px;
+  color: #e5e1d7;
+}
+
+.hero-headline {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(48px, 8vw, 100px);
+  letter-spacing: -2px;
+  line-height: 1;
+  margin: 0;
+  /* Explicit, not inherited from .hero-headline-block: a more specific base
+     h1/p color rule (Tailwind preflight / Astryx reset) wins over an
+     inherited value regardless of the parent selector's specificity —
+     confirmed via computed style showing #1A1F1C (ink) instead of this. */
+  color: #e5e1d7;
+}
+
+.hero-subtext {
+  font-size: 18px;
+  letter-spacing: -0.32px;
+  margin: 0;
+  color: #e5e1d7;
+}
+
+/* --- Rotating ring logo (bottom-center) --- */
+.ring-logo {
+  position: absolute;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  width: 125px;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-logo-text {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: ring-rotate 20s linear infinite;
+}
+
+.ring-logo-text text {
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  fill: #e5e1d7;
+  text-transform: uppercase;
+}
+
+.ring-logo-mark {
+  position: relative;
+  border-radius: 100px;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+@keyframes ring-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring-logo-text {
+    animation: none;
+  }
+}
+
+/* --- Hero side column (leader badges + CTA), bottom-right --- */
+.hero-side-column {
+  position: absolute;
+  right: var(--spacing-8);
+  bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 52px;
+  width: min(280px, 60vw);
+}
+
+/* --- Leader badges — bounce in from the right on load --- */
+.leader-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.leader-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-2);
+  width: 100%;
+  padding: 6px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px);
+  text-decoration: none;
+  opacity: 0;
+  animation: leader-badge-in 600ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes leader-badge-in {
+  0% {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leader-badge {
+    animation: leader-badge-in-reduced 300ms ease forwards;
+  }
+}
+
+@keyframes leader-badge-in-reduced {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.leader-badge-info {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  min-width: 0;
+}
+
+.leader-badge-photo {
+  border-radius: 4px;
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.leader-badge-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #e5e1d7;
+  min-width: 0;
+}
+
+.leader-badge-title {
+  font-size: 14px;
+  letter-spacing: -0.24px;
+}
+
+.leader-badge-name {
+  font-size: 12px;
+  opacity: 0.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.leader-badge-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  background: #e5e1d7;
+  color: #113a25;
+}
+
+/* --- Single CTA pill (HOME-11) --- */
+.cta-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  background: #e5e1d7;
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 4px 18px 4px 4px;
+  min-height: 44px;
+  text-decoration: none;
+  color: #113a25;
+}
+
+.cta-pill-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 4px;
+  background: #258253;
+  border: 0.5px solid #113a25;
+}
+
+.cta-pill-icon img {
+  width: 24px;
+  height: 22px;
+}
+
+.cta-pill-label {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.32px;
+  white-space: nowrap;
+}
+
+/* --- Language toggle (off-canvas menu) --- */
+.language-toggle-active {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+/* Caret flips to point up while the language overlay is open (Figma
+   185:190's CaretUp is the same glyph rotated, not a separate icon). */
+.language-pill-caret-open {
+  transform: rotate(180deg);
+}
+
+/* --- Language picker overlay (Figma 185:139) --- same 80%-black,
+   30px-blurred backdrop as the search overlay, but reveals with a
+   top-to-bottom wipe (clip-path) rather than a plain fade, per spec —
+   "move in transition smoothly from top to bottom under the navbar".
+   Positioned via topOffset (measured real navbar height), same pattern as
+   .search-overlay. Selecting a chip closes the overlay; so does clicking
+   the backdrop outside the chip grid, or Escape. */
+.language-overlay {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(30px);
+  overflow-y: auto;
+  cursor: default;
+  opacity: 0;
+  visibility: hidden;
+  clip-path: inset(0 0 100% 0);
+  transition:
+    opacity 380ms ease,
+    clip-path 380ms ease,
+    visibility 0s linear 380ms;
+}
+
+.language-overlay-open {
+  opacity: 1;
+  visibility: visible;
+  clip-path: inset(0 0 0% 0);
+  transition:
+    opacity 380ms ease,
+    clip-path 380ms ease,
+    visibility 0s linear 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-overlay {
+    transition: none;
+  }
+}
+
+.language-overlay-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 25px;
+  max-width: 734px;
+  padding: var(--spacing-8);
+}
+
+.language-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-2);
+  width: 228px;
+  border: none;
+  border-radius: 10px;
+  padding: 6px;
+  backdrop-filter: blur(20px);
+  background: rgba(229, 225, 215, 0.1);
+  cursor: pointer;
+  transition: background-color 200ms ease;
+}
+
+.language-chip:hover,
+.language-chip:focus-visible {
+  background: rgba(229, 225, 215, 0.18);
+}
+
+.language-chip-selected,
+.language-chip-selected:hover,
+.language-chip-selected:focus-visible {
+  background: rgba(229, 225, 215, 0.2);
+  padding-right: 16px;
+}
+
+.language-chip-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.language-chip-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  background: #e5e1d7;
+  color: #113a25;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.32px;
+}
+
+.language-chip-selected .language-chip-badge {
+  background: #258253;
+  color: #e5e1d7;
+}
+
+.language-chip-label {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+  color: #e5e1d7;
+  white-space: nowrap;
+}
+
+.language-chip-current {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: -0.24px;
+  color: #20ae68;
+  white-space: nowrap;
+}
+
+/* --- Stub pages --- */
+.stub-page {
+  max-width: 720px;
+  margin-inline: auto;
+  padding-inline: var(--spacing-6);
 }
