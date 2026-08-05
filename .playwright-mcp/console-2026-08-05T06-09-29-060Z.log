@@ -1,0 +1,18 @@
+[     437ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     782ms] [LOG] [Fast Refresh] done in 447ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1167ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1229ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1391ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1513ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    2496ms] [LOG] [Fast Refresh] done in 1222ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3268ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    4198ms] [LOG] [Fast Refresh] done in 1031ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    9697ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    9704ms] [LOG] [Fast Refresh] done in 108ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   31794ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   31801ms] [LOG] [Fast Refresh] done in 108ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

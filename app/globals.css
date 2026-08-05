@@ -399,6 +399,131 @@
   opacity: 0.8;
 }
 
+/* --- Accessibility toolbar (contrast + text-size toggles), Figma
+   245:1615, hover-inverted 244:1340 --- */
+.a11y-toggles {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.a11y-toggle-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid #e5e1d7;
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 4px;
+  height: 33px;
+  transition: border-color 300ms ease;
+}
+
+.a11y-toggle-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  color: #e5e1d7;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.a11y-toggle-option-active {
+  background: #e5e1d7;
+  color: #113a25;
+}
+
+.site-chrome-past-hero .a11y-toggle-group,
+.site-chrome:not(.site-chrome-hero-page) .a11y-toggle-group,
+.site-header:hover .a11y-toggle-group,
+.site-chrome-overlay-open .a11y-toggle-group {
+  border-color: #113a25;
+}
+
+.site-chrome-past-hero .a11y-toggle-option,
+.site-chrome:not(.site-chrome-hero-page) .a11y-toggle-option,
+.site-header:hover .a11y-toggle-option,
+.site-chrome-overlay-open .a11y-toggle-option {
+  color: #113a25;
+}
+
+.site-chrome-past-hero .a11y-toggle-option-active,
+.site-chrome:not(.site-chrome-hero-page) .a11y-toggle-option-active,
+.site-header:hover .a11y-toggle-option-active,
+.site-chrome-overlay-open .a11y-toggle-option-active {
+  background: #113a25;
+  color: #e5e1d7;
+}
+
+/* --- Site-wide accessibility effects (lib/AccessibilityContext.tsx) ---
+   Applied per-layer (marquee/header/main's own children/footer/overlays)
+   rather than on <html>, .site-chrome, or main itself. Two independent
+   reasons `filter` can't go on a shared ancestor here:
+   1) `filter` on an element becomes the containing block for its
+      position:fixed DESCENDANTS — html/body have no explicit height, so
+      they auto-size to the full document (not just one viewport), and a
+      fixed element re-anchored to that tall box would scroll away with
+      the page instead of staying pinned, breaking the fixed header.
+   2) `filter` also always creates a new STACKING CONTEXT for the element
+      it's on. Putting it on <main> was tried first and broke the CM
+      Relief Fund -> Footer reveal: .cm-relief-section's z-index:2 (set
+      precisely so it paints over .site-footer's fixed z-index:1 sibling)
+      got trapped inside main's new stacking context instead of competing
+      with .site-footer directly at their shared ancestor — main itself
+      has no explicit z-index, so with that boundary in place the footer
+      (explicit z-index:1) painted over main's entire content
+      unconditionally, regardless of scroll position ("glitching" over
+      CMReliefFund at the wrong times).
+   filter on an element never touches its OWN containing block or its own
+   z-index relationship to ITS siblings — only its descendants' — so
+   filtering each fixed layer, and each of main's direct children
+   individually (main > *, not main), sidesteps both problems at once. */
+html.a11y-grayscale .marquee,
+html.a11y-grayscale .site-header,
+html.a11y-grayscale main > *,
+html.a11y-grayscale .site-footer,
+html.a11y-grayscale .search-overlay,
+html.a11y-grayscale .language-overlay {
+  filter: grayscale(100%);
+}
+
+html.a11y-large-text {
+  zoom: 1.15;
+}
+
+/* Hero is deliberately sized to fit exactly one screen (min-height:
+   calc(100dvh - 40px), see .hero below) — its leader badges + CTA column
+   is position:absolute (out of flow, so it doesn't push .hero taller on
+   its own) anchored bottom:40px. `zoom` scales that column's content
+   (badges, gaps, CTA) up ~15% along with everything else, but does NOT
+   scale dvh (viewport units stay tied to the true viewport regardless of
+   an ancestor's zoom) — so the already content-critical fit breaks and
+   the taller column's top edge pushes past .hero's own top, clipped by
+   its overflow:hidden. Giving .hero real extra height only in this mode
+   (rather than trying to counter-scale the column's own content back
+   down) keeps every element's proportions matching the rest of the
+   zoomed page. */
+/* `zoom` doesn't just scale px-based content — it scales EVERY length
+   resolved within the zoomed subtree, dvh included, by the zoom factor
+   itself (confirmed empirically: .hero's min-height, calc(100dvh-40px),
+   rendered ~1.15x taller than the true viewport under this same 1.15
+   zoom, matching the zoom factor exactly). A "100dvh" element is there-
+   fore, by construction, 1.15x the true viewport under this zoom — no
+   amount of internal spacing/gap tightening changes that, since the box
+   itself is already oversized before its content is even considered.
+   Pre-dividing the formula by the same 1.15 here cancels the zoom's own
+   multiplication back out, landing on the same true-viewport-relative
+   size hero renders at normally. */
+html.a11y-large-text .hero {
+  min-height: calc((100dvh - 40px) / 1.15);
+}
+
 /* --- Language pill --- */
 .language-pill {
   display: inline-flex;
@@ -2023,5 +2148,547 @@
 @media (max-width: 640px) {
   .growth-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Homepage — Partner/integration logo marquee (Figma 219:2184), between
+   AudiencePathways and GrowthHighlights. Same infinite-loop technique as
+   the top ticker (.marquee/.marquee-row above) — reuses the same
+   marquee-scroll keyframe — bordered logo cells instead of plain text.
+   ========================================================================== */
+.partner-marquee {
+  position: relative;
+  z-index: 2;
+  background: #e5e1d7;
+  overflow: hidden;
+}
+
+.partner-marquee-heading {
+  padding: 48px 40px;
+}
+
+.partner-marquee-title {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(28px, 4vw, 48px);
+  letter-spacing: -0.96px;
+  line-height: 1;
+  color: #113a25;
+  margin: 0;
+}
+
+.partner-marquee-viewport {
+  border-block: 1px solid #113a25;
+  overflow: hidden;
+}
+
+.partner-marquee-row {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  animation: marquee-scroll 44s linear infinite;
+}
+
+.partner-marquee:hover .partner-marquee-row,
+.partner-marquee:focus-within .partner-marquee-row {
+  animation-play-state: paused;
+}
+
+.partner-marquee-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-inline: 48px;
+  padding-block: 28px;
+  border-right: 1px solid #113a25;
+}
+
+.partner-marquee-logo {
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee-row {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Homepage — Chief Minister Relief Fund (Figma 240:917). Follows
+   GrowthHighlights, back on the cream canvas.
+   ========================================================================== */
+.cm-relief-section {
+  position: relative;
+  z-index: 2;
+  background: #e5e1d7;
+  padding-block: 96px;
+}
+
+.cm-relief-inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: var(--spacing-8);
+  display: flex;
+  align-items: center;
+  gap: clamp(32px, 6vw, 86px);
+}
+
+.cm-relief-media {
+  flex: 1 1 55%;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.cm-relief-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.cm-relief-content {
+  flex: 1 1 40%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.cm-relief-title {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -1.28px;
+  line-height: 1;
+  color: #113a25;
+  margin: 0;
+}
+
+.cm-relief-subtitle {
+  font-weight: 500;
+  font-size: clamp(18px, 2vw, 24px);
+  letter-spacing: -0.48px;
+  line-height: 1.4;
+  color: #565656;
+  margin: 0;
+}
+
+.cm-relief-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 45px;
+  padding-inline: 13px;
+  border-radius: 3px;
+  border: 0.5px solid #113a25;
+  background: #258253;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.cm-relief-cta:hover {
+  background: #113a25;
+}
+
+@media (max-width: 800px) {
+  .cm-relief-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cm-relief-content {
+    align-items: flex-start;
+  }
+}
+
+/* The reveal effect (CMReliefFund → Footer): two pure-CSS approaches were
+   tried and both proved mathematically broken for a footer that's the
+   LAST element in the document, with nothing after it to draw runway
+   from:
+   - position:sticky (bottom:0) on the footer: the "stuck" duration a
+     sticky element gets is always exactly zero for a last-in-document
+     element, no matter how much spacer room precedes it — the scroll
+     position where it would start sticking and the document's true max
+     scroll are provably always the same value.
+   - negative margin-bottom on CMReliefFund (pulling the footer up to
+     overlap CMReliefFund's tail, revealed via z-index as the tail
+     scrolls away): any scroll distance "borrowed" this way is also
+     removed from total document height, so the borrowed amount is
+     permanently unreachable — confirmed empirically, a fixed band at
+     the top of the footer never became visible even at true max scroll.
+   Both failures reduce to the same root cause: native scroll-linked
+   CSS positioning needs real, uncounted extra distance to hold an
+   element in place, and a last-in-flow element can't manufacture that
+   from nothing. So this is JS-driven instead (see the onScroll handler
+   in SiteChrome.tsx): the footer is always position:fixed, starting
+   invisible (so it never bleeds through Hero or any earlier section —
+   fixed elements paint regardless of scroll position, hidden ones
+   don't), and .footer-reveal-spacer (a plain, height:var(--footer-
+   height) div right after <CMReliefFund /> in app/(site)/page.tsx)
+   keeps total document height/scroll range exactly as if the footer
+   were still in flow there, so toggling visibility never jumps the
+   scrollbar. SiteChrome flips .site-chrome-footer-revealed on at the
+   scroll position where CMReliefFund's bottom edge would otherwise
+   start exposing that spacer — from that point on the footer is fully
+   visible and genuinely motionless (position:fixed, not scroll-math
+   dependent), while CMReliefFund keeps scrolling up and off normally. */
+.footer-reveal-spacer {
+  height: var(--footer-height, 700px);
+  background: #12241c;
+}
+
+/* ==========================================================================
+   Site-wide footer (Figma 238:866) — persistent chrome, not homepage-only.
+   ========================================================================== */
+.site-footer {
+  position: relative;
+  z-index: 1;
+  background: #12241c;
+  overflow: hidden;
+}
+
+/* Homepage only: fixed and invisible by default, so it never paints over
+   Hero or any earlier section; SiteChrome's scroll handler adds
+   .site-chrome-footer-revealed at the right scroll position to reveal
+   it (see the big comment above for why this can't be pure CSS). */
+.site-chrome-hero-page .site-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.site-chrome-hero-page.site-chrome-footer-revealed .site-footer {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.site-footer-inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding: 52px 40px 0;
+}
+
+.site-footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+  flex-wrap: wrap;
+}
+
+.site-footer-marks {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.site-footer-mark {
+  display: block;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.site-footer-mark-emblem {
+  border-radius: 100px;
+}
+
+.site-footer-mark-rising {
+  border-radius: 40px;
+}
+
+.site-footer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 18px 4px 4px;
+  border-radius: 8px;
+  background: #e5e1d7;
+  backdrop-filter: blur(10px);
+  text-decoration: none;
+}
+
+.site-footer-cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 4px;
+  background: #258253;
+  border: 0.5px solid #113a25;
+  flex-shrink: 0;
+}
+
+.site-footer-cta-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.site-footer-cta-label {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  color: #113a25;
+  white-space: nowrap;
+}
+
+.site-footer-cta-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: #113a25;
+  flex-shrink: 0;
+}
+
+.site-footer-middle {
+  display: flex;
+  justify-content: space-between;
+  gap: clamp(32px, 6vw, 88px);
+  margin-top: 76px;
+  flex-wrap: wrap;
+}
+
+.site-footer-columns {
+  display: flex;
+  gap: 32px;
+  flex: 1 1 480px;
+  flex-wrap: wrap;
+}
+
+.site-footer-column {
+  flex: 1 1 160px;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.site-footer-column-title {
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -0.48px;
+  color: #e5e1d7;
+  margin: 0;
+}
+
+.site-footer-column-links {
+  list-style: none;
+  margin: 0;
+  padding: 2px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.site-footer-column-links a {
+  font-size: 16px;
+  color: #e5e1d7;
+  opacity: 0.75;
+  text-decoration: none;
+}
+
+.site-footer-column-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.site-footer-leaders {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.site-footer-leader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px);
+  text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.site-footer-leader:hover {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.site-footer-leader-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.site-footer-leader-photo {
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.site-footer-leader-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.site-footer-leader-title {
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: -0.24px;
+  color: #e5e1d7;
+}
+
+.site-footer-leader-name {
+  font-size: 10px;
+  color: #e5e1d7;
+  opacity: 0.5;
+}
+
+.site-footer-leader-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  background: #e5e1d7;
+  color: #113a25;
+  flex-shrink: 0;
+}
+
+.site-footer-bottom {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.site-footer-bottom-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+  flex-wrap: wrap;
+}
+
+.site-footer-social {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+}
+
+.site-footer-social-link {
+  color: #e5e1d7;
+  display: flex;
+  transition: opacity 200ms ease;
+}
+
+.site-footer-social-link:hover {
+  opacity: 0.7;
+}
+
+.site-footer-copyright {
+  font-weight: 300;
+  font-size: 16px;
+  letter-spacing: -0.4px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.site-footer-divider {
+  height: 1px;
+  background: rgba(229, 225, 215, 0.2);
+}
+
+.site-footer-back-to-top-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.site-footer-back-to-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  background: #258253;
+  border: 0.5px solid #113a25;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 200ms ease;
+}
+
+.site-footer-back-to-top:hover {
+  background: #113a25;
+}
+
+/* margin-top pulled way in (was 40px) so more of the wordmark clears the
+   fold and reads clearly instead of sitting right at the footer's edge. */
+.site-footer-ghost-wrap {
+  position: relative;
+  height: clamp(90px, 12vw, 160px);
+  overflow: hidden;
+  margin-top: -8px;
+}
+
+.site-footer-ghost {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(120px, 18vw, 300px);
+  letter-spacing: -6px;
+  line-height: 1;
+  color: rgba(229, 225, 215, 0.14);
+  margin: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .site-footer-middle {
+    flex-direction: column;
+  }
+
+  .site-footer-leaders {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .site-footer-leader {
+    flex: 1 1 260px;
   }
 }

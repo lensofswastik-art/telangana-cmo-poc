@@ -3,18 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Search } from "lucide-react";
 import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
-
-const PHRASES_EN = [
-  "Search about Govt. schemes",
-  "Search about RTIs",
-  "Search for a department",
-  "Search about citizen services",
-];
-
-const PHRASES_UR = [
-  "سرکاری اسکیموں کے بارے میں تلاش کریں",
-  "آر ٹی آئی کے بارے میں تلاش کریں",
-];
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { SEARCH_PLACEHOLDERS, NAV } from "@/lib/i18n/translations";
 
 const TYPE_MS = 55;
 const DELETE_MS = 30;
@@ -70,24 +60,20 @@ function useTypingEffect(phrases: string[], prefersReducedMotion: boolean) {
 // results overlay (rendered by SiteChrome, which owns the shared open
 // state). Escape or blur collapses back to the idle animated state.
 export function SearchTrigger({
-  locale = "en",
   isOpen,
   onOpen,
   onClose,
 }: {
-  locale?: "en" | "ur";
   isOpen: boolean;
   onOpen: () => void;
   onClose: () => void;
 }) {
+  const { locale } = useLocale();
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const prefersReducedMotion = usePrefersReducedMotion();
-  const typedText = useTypingEffect(
-    locale === "ur" ? PHRASES_UR : PHRASES_EN,
-    prefersReducedMotion,
-  );
+  const typedText = useTypingEffect(SEARCH_PLACEHOLDERS[locale], prefersReducedMotion);
 
   function expand() {
     onOpen();
@@ -108,7 +94,7 @@ export function SearchTrigger({
         type="button"
         className="search-trigger-idle"
         onClick={expand}
-        aria-label="Search"
+        aria-label={NAV.search[locale]}
       >
         <Search size={20} aria-hidden />
         <span className="search-trigger-text">
@@ -128,13 +114,13 @@ export function SearchTrigger({
         ref={inputRef}
         type="text"
         className="search-trigger-input"
-        placeholder="Search about Govt. schemes"
+        placeholder={SEARCH_PLACEHOLDERS[locale][0]}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         onKeyDown={(e) => {
           if (e.key === "Escape") collapse();
         }}
-        aria-label="Search"
+        aria-label={NAV.search[locale]}
       />
     </div>
   );

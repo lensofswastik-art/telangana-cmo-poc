@@ -25,72 +25,90 @@ export interface PathwayPanelData {
 }
 
 // HOME-04 (Figma 194:1137 + per-tab variants 194:1270, 207:1419/1424/1429/
-// 1434/1439/1510) — copy is verbatim from the design, including "Explore
-// tourism" as the Visiting/Learning CTA label (kept as-authored rather than
-// "corrected" to "Explore learning" for Learning — not ours to invent).
-export const PATHWAY_PANELS: PathwayPanelData[] = [
-  {
-    id: "about",
-    navLabel: "About Telangana",
-    ghostWord: "Telangana",
-    body: "as a geographical and political entity was born on June 2, 2014 as the 29th and the youngest state in Union of India. As an economic, social, cultural and historical entity it has a glorious history of at least two thousand five hundred years or more.",
-    ctaLabel: "Read more",
-    gallery: true,
-  },
-  {
-    id: "citizen-services",
-    navLabel: "Citizen Services",
-    ghostWord: "Services",
-    body: "Explore all the citizen benefits through administrations",
-    services: [
-      { label: "Get Citizen Services", icon: "meeseva" },
-      { label: "Get State Services", icon: "state" },
-      { label: "Get Central Services", icon: "central" },
-      { label: "Public Utility Forms", icon: "users" },
-    ],
-  },
-  {
-    id: "invest",
-    navLabel: "Invest in Telangana",
-    ghostWord: "Investment",
-    body: "Invest in the fastest growing State in India. Telangana has been at the forefront of development with innovative policy initiatives to encourage the establishment of business ventures and investment.",
-    stats: [
-      { value: "TOP 3", valueLine2: "STATES", label: "for ", labelAccent: "‘Ease of Doing Business.’" },
-      { value: "14.9%", valueLine2: "GSDP Growth", label: "(2018-19)" },
-    ],
-    ctaLabel: "Read more",
-  },
-  {
-    id: "working",
-    navLabel: "Working in Telangana",
-    ghostWord: "Work",
-    body: "With the employment rate being on the surge and unemployment on a declining trajectory, the state with its promising work culture, affordable travel and connectivity is haven to people looking for work opportunities.",
-    stats: [
-      { value: "22.5L+", label: "Jobs created" },
-      { value: "14", label: "Priority sectors" },
-      { value: ">52.43%", label: "Labour Participation Rate" },
-    ],
-    ctaLabel: "Read more",
-  },
-  {
-    id: "living",
-    navLabel: "Living in Telangana",
-    ghostWord: "Living",
-    body: "Telangana is a rapidly developing state and economy. It ranks first in the country in terms of per capita income which is 3.08 lakhs that is 1.8 times higher than the national average. With quality infrastructure in Transportation, Energy, Communications, Water supply, and Sanitation, affordable living, increasing green cover (7.7% increase in 5 years), pleasant climate, and ever-expanding work opportunities, Telangana is rapidly becoming the most accessible and sought after state to live in.",
-    ctaLabel: "Read more",
-  },
-  {
-    id: "visiting",
-    navLabel: "Visiting Telangana",
-    ghostWord: "Visiting",
-    body: "Telangana's rich cultural heritage, history and topography have endowed the state with a variety of tourist destinations, from waterfalls and hills to temples and forts. With affordable travel and stay, a unique albeit delicious blend of South-indian and Nizami cuisines, amusement and adventure parks, hospitality, lakes, historical attractions and medical tourism, Telangana has a little something for every visitor.",
-    ctaLabel: "Explore tourism",
-  },
-  {
-    id: "learning",
-    navLabel: "Learning in Telangana",
-    ghostWord: "Learning",
-    body: "Telangana has world class educational institutions that provide quality education in a variety of disciplines and has opportunities in different sectors that one can enter after their education. Students after receiving quality education, are equipped with all the skills required to get into any field of their choice. Telangana has seen an exponential increase in the number of students from the state receiving admissions in numerous reputed institutions across the globe and various other international opportunities is indicative of the quality of education in Telangana.",
-    ctaLabel: "Explore tourism",
-  },
-];
+// 1434/1439/1510). Text lives in lib/i18n/translations.ts (PATHWAYS) keyed
+// per-locale — this resolver just merges that text with the structural
+// shape (icons, gallery flag, stat pairing) that doesn't vary by locale.
+import type { Locale } from "@/lib/i18n/translations";
+import { PATHWAYS } from "@/lib/i18n/translations";
+
+export function getPathwayPanels(locale: Locale): PathwayPanelData[] {
+  const p = PATHWAYS.panels;
+  const readMore = PATHWAYS.readMore[locale];
+  const exploreTourism = PATHWAYS.exploreTourism[locale];
+
+  return [
+    {
+      id: "about",
+      navLabel: p.about.navLabel[locale],
+      ghostWord: p.about.ghostWord[locale],
+      body: p.about.body[locale],
+      ctaLabel: readMore,
+      gallery: true,
+    },
+    {
+      id: "citizen-services",
+      navLabel: p.citizenServices.navLabel[locale],
+      ghostWord: p.citizenServices.ghostWord[locale],
+      body: p.citizenServices.body[locale],
+      services: [
+        { label: p.citizenServices.serviceGetCitizen[locale], icon: "meeseva" },
+        { label: p.citizenServices.serviceGetState[locale], icon: "state" },
+        { label: p.citizenServices.serviceGetCentral[locale], icon: "central" },
+        { label: p.citizenServices.servicePublicUtility[locale], icon: "users" },
+      ],
+    },
+    {
+      id: "invest",
+      navLabel: p.invest.navLabel[locale],
+      ghostWord: p.invest.ghostWord[locale],
+      body: p.invest.body[locale],
+      stats: [
+        {
+          value: p.invest.statTop3[locale],
+          valueLine2: p.invest.statTop3Line2[locale],
+          label: p.invest.statTop3Label[locale],
+          labelAccent: p.invest.statTop3Accent[locale],
+        },
+        {
+          value: p.invest.statGsdp[locale],
+          valueLine2: p.invest.statGsdpLine2[locale],
+          label: p.invest.statGsdpLabel[locale],
+        },
+      ],
+      ctaLabel: readMore,
+    },
+    {
+      id: "working",
+      navLabel: p.working.navLabel[locale],
+      ghostWord: p.working.ghostWord[locale],
+      body: p.working.body[locale],
+      stats: [
+        { value: p.working.statJobs[locale], label: p.working.statJobsLabel[locale] },
+        { value: p.working.statSectors[locale], label: p.working.statSectorsLabel[locale] },
+        { value: p.working.statParticipation[locale], label: p.working.statParticipationLabel[locale] },
+      ],
+      ctaLabel: readMore,
+    },
+    {
+      id: "living",
+      navLabel: p.living.navLabel[locale],
+      ghostWord: p.living.ghostWord[locale],
+      body: p.living.body[locale],
+      ctaLabel: readMore,
+    },
+    {
+      id: "visiting",
+      navLabel: p.visiting.navLabel[locale],
+      ghostWord: p.visiting.ghostWord[locale],
+      body: p.visiting.body[locale],
+      ctaLabel: exploreTourism,
+    },
+    {
+      id: "learning",
+      navLabel: p.learning.navLabel[locale],
+      ghostWord: p.learning.ghostWord[locale],
+      body: p.learning.body[locale],
+      ctaLabel: exploreTourism,
+    },
+  ];
+}

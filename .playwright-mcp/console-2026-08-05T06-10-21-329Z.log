@@ -1,0 +1,91 @@
+[     308ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     368ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     470ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     871ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     945ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1079ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1163ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1198ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1736ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    2064ms] [LOG] [Fast Refresh] done in 432ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   17284ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   17351ms] [LOG] [Fast Refresh] done in 169ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   28552ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   28554ms] [LOG] [Fast Refresh] done in 103ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   54144ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   54319ms] [LOG] [Fast Refresh] done in 276ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   55101ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   55108ms] [LOG] [Fast Refresh] done in 109ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   68774ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   68795ms] [LOG] [Fast Refresh] done in 122ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  491655ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  494453ms] [LOG] [Fast Refresh] done in 2535ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  513736ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  514289ms] [LOG] [Fast Refresh] done in 515ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  523254ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  523849ms] [LOG] [Fast Refresh] done in 647ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  530863ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  531320ms] [LOG] [Fast Refresh] done in 500ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  547379ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  548539ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:103:1
+Expected ',', got '<eof>'
+  101 |   );
+  102 | }
+> 103 |
+      | ^
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[  561284ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  561811ms] [LOG] [Fast Refresh] done in 589ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  562028ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  565362ms] [LOG] [Fast Refresh] done in 3434ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  566579ms] TypeError: Component is not a function
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9061:186)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at processRootScheduleInMicrotask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10200:106)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10274:158
+[  566717ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  567867ms] [LOG] [Fast Refresh] done in 1253ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  577044ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  577553ms] [LOG] [Fast Refresh] done in 592ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  577808ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  578266ms] [LOG] [Fast Refresh] done in 559ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  579930ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  580124ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  580327ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  580597ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  580836ms] [LOG] [Fast Refresh] done in 340ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  612122ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  613796ms] [LOG] [Fast Refresh] done in 1755ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

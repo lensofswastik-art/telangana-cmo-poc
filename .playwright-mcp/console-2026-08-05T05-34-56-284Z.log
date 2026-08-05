@@ -1,0 +1,432 @@
+[     813ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     872ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1022ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1036ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1450ms] [LOG] [Fast Refresh] done in 539ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   57176ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   57232ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   57334ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   60058ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   60777ms] [LOG] [Fast Refresh] done in 819ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  188185ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  189302ms] [LOG] [Fast Refresh] done in 1150ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  225017ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  225481ms] [LOG] [Fast Refresh] done in 538ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  253714ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  253767ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  253893ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  323832ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  324444ms] [LOG] [Fast Refresh] done in 624ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  378337ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  379070ms] [LOG] [Fast Refresh] done in 740ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  394121ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  394970ms] [LOG] [Fast Refresh] done in 927ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  451161ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  453145ms] ReferenceError: footerHeight is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_110ocyb._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FSiteChrome.tsx+%255Bapp-client%255D+%2528ecmascript%2529:167:35)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[  452632ms] [LOG] [Fast Refresh] done in 1461ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  452885ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  453442ms] [LOG] [Fast Refresh] done in 659ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  466560ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  466985ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  467269ms] ReferenceError: footerHeight is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_110ocyb._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FSiteChrome.tsx+%255Bapp-client%255D+%2528ecmascript%2529:143:35)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[  467153ms] [LOG] [Fast Refresh] done in 513ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  467269ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  467270ms] [LOG] [Fast Refresh] done in 104ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  467592ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  467757ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  467889ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  468378ms] ReferenceError: footerHeight is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_110ocyb._.js:2274:35)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[  468457ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  468586ms] [LOG] [Fast Refresh] done in 229ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  471559ms] [WARNING] The resource http://localhost:3000/figma-assets/cm-relief-fund.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[  482586ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  482910ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  483032ms] [LOG] [Fast Refresh] done in 402ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  483297ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  483358ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  483395ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  483611ms] ReferenceError: footerRef is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_110ocyb._.js:2397:22)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[  483616ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  483805ms] [LOG] [Fast Refresh] done in 290ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  486779ms] [WARNING] The resource http://localhost:3000/figma-assets/cm-relief-fund.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[  498177ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  498419ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  498466ms] [LOG] [Fast Refresh] done in 344ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  498605ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  498678ms] [LOG] [Fast Refresh] done in 173ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  499050ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  499095ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  499486ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  499547ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  499669ms] [LOG] [Fast Refresh] done in 303ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  500471ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  500564ms] [LOG] [Fast Refresh] done in 194ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  530799ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  532870ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[  533093ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  533489ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[  533497ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[  533613ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  533743ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[  533745ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[  533894ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  533906ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[  533980ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[  534078ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  534359ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__react-dom_15k-m24._.js:15305
+[  534438ms] Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2)
+    at Object.getCompilationErrors (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/base-server.js:1753:26)
+[  534451ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[  534491ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[  534575ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[  534633ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:95:2
+Expression expected
+  93 |     </footer>
+  94 |   );
+> 95 | });
+     |  ^
+  96 |
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[  543232ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[  544918ms] [LOG] [Fast Refresh] done in 951ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[  545764ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[  545938ms] [LOG] [Fast Refresh] done in 274ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[  546633ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  546805ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  547578ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  547614ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  548276ms] [LOG] [Fast Refresh] done in 812ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  588103ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  588140ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  588257ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  950398ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  950943ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:104:1
+Expected ',', got '<eof>'
+  102 |   );
+  103 | }
+> 104 |
+      | ^
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1205901ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1209037ms] [LOG] [Fast Refresh] done in 3152ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1209163ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1209415ms] [LOG] [Fast Refresh] done in 353ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1209784ms] TypeError: Component is not a function
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9061:186)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at processRootScheduleInMicrotask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10200:106)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10274:158
+[ 1209997ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1210588ms] [LOG] [Fast Refresh] done in 692ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1238160ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1240271ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1243066ms] [LOG] [Fast Refresh] done in 2167ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1243394ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1244372ms] [LOG] [Fast Refresh] done in 1082ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1246471ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1246581ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1246804ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1246838ms] [LOG] [Fast Refresh] done in 149ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1246881ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1253368ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1253935ms] [LOG] [Fast Refresh] done in 463ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1295596ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1296008ms] [LOG] [Fast Refresh] done in 463ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1477972ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1478321ms] [LOG] [Fast Refresh] done in 401ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1514338ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1514931ms] [LOG] [Fast Refresh] done in 684ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1523780ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1524353ms] [LOG] [Fast Refresh] done in 615ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1524497ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1524633ms] [LOG] [Fast Refresh] done in 237ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1598573ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1598853ms] [LOG] [Fast Refresh] done in 382ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

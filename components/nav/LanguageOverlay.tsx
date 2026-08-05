@@ -1,14 +1,16 @@
 "use client";
 
 import { useEffect } from "react";
+import type { Locale } from "@/lib/i18n/translations";
 
 // HOME-02 (Figma 185:139) — language picker overlay. Dummy set scoped to
-// the project's actual four locales (EN/TE/HI/UR), not the 9 placeholder
-// "English" chips Figma ships — each chip's own script for the "Current"
-// indicator (not just the English word) so the badge itself demonstrates
-// the switcher actually changing language, not just re-labeling English.
+// the project's selectable locales (EN/TE/HI — Urdu removed from the
+// selector per direct request), not the 9 placeholder "English" chips
+// Figma ships — each chip's own script for the "Current" indicator (not
+// just the English word) so the badge itself demonstrates the switcher
+// actually changing language, not just re-labeling English.
 export interface LanguageOption {
-  code: "en" | "te" | "hi" | "ur";
+  code: "en" | "te" | "hi";
   badge: string;
   label: string;
   currentLabel: string;
@@ -18,7 +20,6 @@ export const LANGUAGES: LanguageOption[] = [
   { code: "en", badge: "EN", label: "English", currentLabel: "Current" },
   { code: "te", badge: "TE", label: "తెలుగు", currentLabel: "ప్రస్తుతం" },
   { code: "hi", badge: "HI", label: "हिन्दी", currentLabel: "वर्तमान" },
-  { code: "ur", badge: "UR", label: "اردو", currentLabel: "موجودہ" },
 ];
 
 export function LanguageOverlay({
@@ -31,8 +32,8 @@ export function LanguageOverlay({
   isOpen: boolean;
   onClose: () => void;
   topOffset: number;
-  selected: LanguageOption["code"];
-  onSelect: (code: LanguageOption["code"]) => void;
+  selected: Locale;
+  onSelect: (code: Locale) => void;
 }) {
   useEffect(() => {
     if (!isOpen) return;

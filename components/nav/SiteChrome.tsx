@@ -4,14 +4,18 @@ import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { MobileNav } from "@astryxdesign/core/MobileNav";
 import { Marquee } from "@/components/nav/Marquee";
+import { AccessibilityToggles } from "@/components/nav/AccessibilityToggles";
 import { HeaderLockup } from "@/components/nav/HeaderLockup";
 import { SearchTrigger } from "@/components/nav/SearchTrigger";
 import { SearchResultsOverlay } from "@/components/nav/SearchResultsOverlay";
 import { LanguagePill } from "@/components/nav/LanguagePill";
-import { LanguageOverlay, LANGUAGES, type LanguageOption } from "@/components/nav/LanguageOverlay";
+import { LanguageOverlay, LANGUAGES } from "@/components/nav/LanguageOverlay";
 import { HamburgerTrigger } from "@/components/nav/HamburgerTrigger";
 import { PrimaryNavRow } from "@/components/nav/PrimaryNavRow";
 import { SecondaryMenu } from "@/components/nav/SecondaryMenu";
+import { Footer } from "@/components/nav/Footer";
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { NAV } from "@/lib/i18n/translations";
 
 // "Global chrome" — persistent on every page. Figma-revamp rewrite: dropped
 // Astryx's AppShell (its `mobileNav`/`height="auto"` sticky mechanisms
@@ -32,9 +36,12 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const [isPastHero, setIsPastHero] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [isLangOpen, setIsLangOpen] = useState(false);
-  const [selectedLanguage, setSelectedLanguage] = useState<LanguageOption["code"]>("en");
+  const { locale, setLocale } = useLocale();
   const [navbarHeight, setNavbarHeight] = useState(0);
+  const [footerHeight, setFooterHeight] = useState(0);
+  const [isFooterRevealed, setIsFooterRevealed] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const footerRef = useRef<HTMLElement>(null);
   const langTriggerRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
   const isHomepage = pathname === "/";
@@ -59,6 +66,28 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
     };
   }, [isScrolled]);
 
+  // Measures the footer's real rendered height the same way navbarHeight
+  // is measured above. Needed for two things: sizing .footer-reveal-spacer
+  // (app/(site)/page.tsx, right after <CMReliefFund />) so the fixed
+  // footer's reveal doesn't change total scrollable height, and computing
+  // the reveal trigger point in the scroll handler below. The footer stays
+  // measurable via getBoundingClientRect even while visibility:hidden
+  // (see .site-chrome-hero-page .site-footer in globals.css) — hidden
+  // elements keep their layout box, only paint is suppressed.
+  useEffect(() => {
+    const el = footerRef.current;
+    if (!el) return;
+    const update = () => setFooterHeight(el.getBoundingClientRect().height);
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    window.addEventListener("resize", update);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
   useEffect(() => {
     // Deferred via setTimeout(0) rather than called synchronously here, so
     // the first setState happens inside a timer callback, not directly in
@@ -67,6 +96,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       const id = setTimeout(() => {
         setIsScrolled(true);
         setIsPastHero(true);
+        setIsFooterRevealed(true);
       }, 0);
       return () => clearTimeout(id);
     }
@@ -74,6 +104,26 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       const y = window.scrollY;
       setIsScrolled(y > 10);
       setIsPastHero(y > window.innerHeight * 0.85);
+      // CM Relief Fund → Footer reveal (see .footer-reveal-spacer and
+      // .site-chrome-hero-page .site-footer in globals.css). The footer is
+      // position:fixed but starts invisible (visibility/opacity hidden),
+      // so at every scroll position before this it simply isn't painted —
+      // no bleed-through of earlier sections (Hero included). It's flipped
+      // visible, and stays that way, from the exact scroll position where
+      // CMReliefFund's own bottom edge would otherwise start leaving a gap
+      // at the bottom of the viewport (i.e. the transparent
+      // .footer-reveal-spacer that follows it would start showing) — a
+      // pure sticky/negative-margin approach was tried first (matching
+      // the earlier hero/stats-news technique) but proved mathematically
+      // incapable of a full reveal for a last-in-document element: any
+      // scroll room "borrowed" via negative margin is also removed from
+      // total document height, so the borrowed amount is permanently
+      // unreachable no matter its size. Since document height here is
+      // exactly CMReliefFund's-end + footerHeight (the spacer), that
+      // trigger point is scrollHeight - footerHeight - viewportHeight.
+      const doc = document.documentElement;
+      const triggerY = doc.scrollHeight - footerHeight - window.innerHeight;
+      setIsFooterRevealed(footerHeight > 0 && y >= triggerY);
     }
     const id = setTimeout(onScroll, 0);
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -81,13 +131,14 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       clearTimeout(id);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [isHomepage]);
+  }, [isHomepage, footerHeight]);
 
   const chromeClass = [
     "site-chrome",
     isHomepage && "site-chrome-hero-page",
     isScrolled && "site-chrome-scrolled",
     isPastHero && "site-chrome-past-hero",
+    isFooterRevealed && "site-chrome-footer-revealed",
     (isSearchOpen || isLangOpen) && "site-chrome-overlay-open",
   ]
     .filter(Boolean)
@@ -114,18 +165,23 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
     langTriggerRef.current?.focus();
   }
 
-  const selectedLanguageLabel =
-    LANGUAGES.find((lang) => lang.code === selectedLanguage)?.label ?? "English";
+  const selectedLanguageLabel = LANGUAGES.find((lang) => lang.code === locale)?.label ?? "English";
 
   return (
     <div
       className={chromeClass}
-      style={{ "--navbar-height": `${navbarHeight}px` } as React.CSSProperties}
+      style={
+        {
+          "--navbar-height": `${navbarHeight}px`,
+          "--footer-height": `${footerHeight}px`,
+        } as React.CSSProperties
+      }
     >
       <Marquee isHidden={isHomepage && isScrolled} />
       <header className="site-header" ref={headerRef}>
         <div className="site-header-row">
           <div className="site-header-slot site-header-start">
+            <AccessibilityToggles />
             <SearchTrigger
               isOpen={isSearchOpen}
               onOpen={openSearch}
@@ -157,11 +213,12 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
         isOpen={isLangOpen}
         onClose={closeLang}
         topOffset={navbarHeight}
-        selected={selectedLanguage}
-        onSelect={setSelectedLanguage}
+        selected={locale}
+        onSelect={setLocale}
       />
       <main>{children}</main>
-      <MobileNav isOpen={isMenuOpen} onOpenChange={setIsMenuOpen} side="end" header="Menu">
+      <Footer ref={footerRef} />
+      <MobileNav isOpen={isMenuOpen} onOpenChange={setIsMenuOpen} side="end" header={NAV.menu[locale]}>
         <SecondaryMenu />
       </MobileNav>
     </div>

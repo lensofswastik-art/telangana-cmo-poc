@@ -2,16 +2,20 @@
 
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { HERO } from "@/lib/i18n/translations";
 
+// Names are proper nouns and stay as-authored across locales; only the
+// title (Governor / Chief Minister) is translated.
 const LEADERS = [
   {
-    title: "Hon'ble Governor",
+    title: HERO.governorTitle,
     name: "Shri Shiv Pratap Shukla",
     photo: "/figma-assets/governor.png",
     href: "/governor",
   },
   {
-    title: "Hon'ble Chief Minister",
+    title: HERO.cmTitle,
     name: "Shri Anumula Revanth Reddy",
     photo: "/figma-assets/cm.png",
     href: "/chief-minister",
@@ -22,6 +26,7 @@ const LEADERS = [
 // every load — CSS animation, staggered per card, respects
 // prefers-reduced-motion (no translate, just fades in).
 export function LeaderBadges() {
+  const { locale } = useLocale();
   return (
     <div className="leader-badges">
       {LEADERS.map((leader, i) => (
@@ -40,7 +45,7 @@ export function LeaderBadges() {
               className="leader-badge-photo"
             />
             <span className="leader-badge-text">
-              <span className="leader-badge-title">{leader.title}</span>
+              <span className="leader-badge-title">{leader.title[locale]}</span>
               <span className="leader-badge-name">{leader.name}</span>
             </span>
           </div>

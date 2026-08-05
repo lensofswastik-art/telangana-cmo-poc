@@ -1,3 +1,5 @@
+"use client";
+
 import {
   CurrencyInrIcon,
   FactoryIcon,
@@ -7,7 +9,9 @@ import {
   StudentIcon,
   NewsArrowIcon,
 } from "@/components/nav/icons";
-import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+import { getGrowthCards, type GrowthCard } from "@/components/home/growthData";
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { GROWTH } from "@/lib/i18n/translations";
 
 const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
   budget: CurrencyInrIcon,
@@ -22,17 +26,17 @@ const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
 // following AudiencePathways, each card corner-ornamented like the
 // pathway panels.
 export function GrowthHighlights() {
+  const { locale } = useLocale();
+  const cards = getGrowthCards(locale);
   return (
     <section className="growth-section" aria-label="Where Telangana is growing">
       <div className="growth-inner">
         <div className="growth-heading">
-          <h2 className="growth-title">Where Telangana is growing</h2>
-          <p className="growth-subtitle">
-            Jobs, industry, healthcare, education, and tourism — see what&rsquo;s driving the state forward.
-          </p>
+          <h2 className="growth-title">{GROWTH.title[locale]}</h2>
+          <p className="growth-subtitle">{GROWTH.subtitle[locale]}</p>
         </div>
         <div className="growth-grid">
-          {GROWTH_CARDS.map((card) => {
+          {cards.map((card) => {
             const Icon = ICONS[card.icon];
             return (
               <div className="growth-card" key={card.title}>

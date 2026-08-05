@@ -1,0 +1,1928 @@
+[     516ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     616ms] [LOG] [Fast Refresh] done in 201ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1276ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3389ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3488ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3744ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3877ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    4358ms] [LOG] [Fast Refresh] done in 729ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    4672ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    5618ms] [LOG] [Fast Refresh] done in 1046ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   25620ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   25695ms] [LOG] [Fast Refresh] done in 176ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1115985ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1117706ms] [LOG] [Fast Refresh] done in 1753ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1137633ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1137922ms] [LOG] [Fast Refresh] done in 391ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1148680ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1151400ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1151657ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1151686ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1151687ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1151792ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1152049ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1152084ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1152153ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1152157ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1152181ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1152223ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1152247ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1152358ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1152464ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1152620ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1152688ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1152922ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1153024ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__react-dom_15k-m24._.js:15305
+[ 1153149ms] Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/base-server.js:1753:26)
+[ 1153077ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1153082ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1153170ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1153218ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1153285ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1165705ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1166243ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1169674ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1169689ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1169928ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1169982ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1173773ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1174541ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1174641ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1174678ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1174852ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1175146ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__react-dom_15k-m24._.js:15305
+[ 1175556ms] Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/base-server.js:1753:26)
+[ 1175403ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1175441ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1175491ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1175535ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1175633ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1175633ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1202549ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1203282ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1203481ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1203596ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1203623ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1204117ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1204153ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1204541ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1204606ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__react-dom_15k-m24._.js:15305
+[ 1204628ms] Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/base-server.js:1753:26)
+[ 1204621ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1204622ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1204698ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1204726ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1384419ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1384970ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1414729ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1414738ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1414954ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1415013ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1559699ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1559749ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1559803ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1560115ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1560164ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1777928ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1778480ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1796579ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1796709ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx:9:1
+Module not found: Can't resolve '@/lib/i18n/LocaleContext'
+   7 | import { telanganaTheme } from "@/lib/theme";
+   8 | import { AccessibilityProvider } from "@/lib/AccessibilityContext";
+>  9 | import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 |
+  11 | export function Providers({ children }: { children: React.ReactNode }) {
+  12 |   return (
+
+Import map: aliased to relative './lib/i18n/LocaleContext' inside of [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/providers.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1819021ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1820519ms] [LOG] [Fast Refresh] done in 1581ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1820869ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1822090ms] [LOG] [Fast Refresh] done in 1323ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1823537ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1823585ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1823783ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1823791ms] [LOG] [Fast Refresh] done in 114ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1823932ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1912883ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1913654ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913654ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913783ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913784ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913858ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913859ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913960ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1913972ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1913972ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914046ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1914152ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914153ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914155ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 1914157ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1914273ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1914349ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914350ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914354ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914354ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1914511ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1915052ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1915359ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__react-dom_15k-m24._.js:15305
+[ 1915869ms] Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx
+
+
+    at <unknown> (Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1)
+    at Object.getCompilationErrors (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/base-server.js:1753:26)
+[ 1916065ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1916100ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1916100ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1916181ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1916181ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1916221ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-client] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1916222ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx:4:1
+Export PATHWAY_PANELS doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { PATHWAY_PANELS } from "@/components/home/pathwayData";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import { PathwayNavList } from "@/components/home/PathwayNavList";
+  6 | import { PathwayPanel } from "@/components/home/PathwayPanel";
+  7 | import { usePrefersReducedMotion } from "@/lib/hooks/usePrefersReducedMotion";
+
+The export PATHWAY_PANELS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/pathwayData.ts [app-ssr] (ecmascript).
+Did you mean to import getPathwayPanels?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/AudiencePathways.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 1916266ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1928974ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1929322ms] [LOG] [Fast Refresh] done in 421ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1929538ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1929911ms] [LOG] [Fast Refresh] done in 474ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1930958ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1930960ms] [LOG] [Fast Refresh] done in 103ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 1931130ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1931214ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1931258ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1931594ms] ReferenceError: PATHWAY_PANELS is not defined
+    at AudiencePathways (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_0mh2hkr._.js:1544:33)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 1931708ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1931969ms] [LOG] [Fast Refresh] done in 362ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1932447ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1932650ms] [LOG] [Fast Refresh] done in 304ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1934950ms] [WARNING] The resource http://localhost:3000/figma-assets/cm-relief-fund.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[ 1940747ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1941131ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1941136ms] [LOG] [Fast Refresh] done in 473ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1941334ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1941469ms] [LOG] [Fast Refresh] done in 237ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1942343ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1942438ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1942469ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1943010ms] ReferenceError: PATHWAY_PANELS is not defined
+    at AudiencePathways (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_0w-1j7m._.js:1911:33)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 1942874ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1943025ms] [LOG] [Fast Refresh] done in 252ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1946066ms] [WARNING] The resource http://localhost:3000/figma-assets/cm-relief-fund.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[ 1952377ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1952592ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1952643ms] [LOG] [Fast Refresh] done in 309ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1953250ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1953313ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1953449ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1954900ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1954960ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2018681ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2019447ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2019505ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2019584ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2019590ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 2019688ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2019693ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 2019699ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2019846ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=oLVJ2v3B4xdxs_K-:0
+[ 2019848ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2019865ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2019984ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2020399ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__react-dom_15k-m24._.js:15305
+[ 2020427ms] Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx
+
+
+    at <unknown> (Error: ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1)
+    at Object.getCompilationErrors (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/swastikbose/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/node_modules/next/dist/server/base-server.js:1753:26)
+[ 2020444ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2020499ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 2020534ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 2020573ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2020809ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx:10:1
+Export GROWTH_CARDS doesn't exist in target module
+   8 |   NewsArrowIcon,
+   9 | } from "@/components/nav/icons";
+> 10 | import { GROWTH_CARDS, type GrowthCard } from "@/components/home/growthData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 |
+  12 | const ICONS: Record<GrowthCard["icon"], () => React.JSX.Element> = {
+  13 |   budget: CurrencyInrIcon,
+
+The export GROWTH_CARDS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/growthData.ts [app-rsc] (ecmascript).
+Did you mean to import getGrowthCards?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/GrowthHighlights.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1945
+[ 2020871ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2030800ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2031386ms] [LOG] [Fast Refresh] done in 686ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2031639ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2032400ms] [LOG] [Fast Refresh] done in 862ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_1c-0to_._.js:1226
+[ 2032865ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2032972ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2033008ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2033462ms] ReferenceError: GROWTH_CARDS is not defined
+    at GrowthHighlights (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_05n_ryp._.js:2138:31)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 2033546ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2033588ms] [LOG] [Fast Refresh] done in 147ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2036829ms] [WARNING] The resource http://localhost:3000/figma-assets/cm-relief-fund.jpg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
+[ 2044602ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2044886ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2044924ms] [LOG] [Fast Refresh] done in 383ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2045027ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2045493ms] [LOG] [Fast Refresh] done in 568ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2046924ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2046972ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2047247ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2047289ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2047383ms] [LOG] [Fast Refresh] done in 251ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2059837ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2060333ms] [LOG] [Fast Refresh] done in 551ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2069076ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2069595ms] [LOG] [Fast Refresh] done in 515ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2074223ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2074267ms] [LOG] [Fast Refresh] done in 145ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2079359ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2079924ms] [LOG] [Fast Refresh] done in 651ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2080030ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2080348ms] [LOG] [Fast Refresh] done in 418ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2097607ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2098080ms] Error: Objects are not valid as a React child (found: object with keys {en, te, hi, ur}). If you meant to render a collection of children, use an array instead.
+    at throwOnInvalidObjectTypeImpl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:3922:15)
+    at throwOnInvalidObjectType (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:3926:110)
+    at reconcileChildFibersImpl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4249:17)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4261:39
+    at reconcileChildren (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:5898:51)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6758:1573)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9061:186)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[ 2098112ms] [LOG] [Fast Refresh] done in 604ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2098213ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2098676ms] [LOG] [Fast Refresh] done in 564ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2098842ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2102209ms] [LOG] [Fast Refresh] done in 3468ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2102558ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2102614ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2102668ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2103411ms] Error: Objects are not valid as a React child (found: object with keys {en, te, hi, ur}). If you meant to render a collection of children, use an array instead.
+    at throwOnInvalidObjectTypeImpl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:3922:15)
+    at throwOnInvalidObjectType (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:3926:110)
+    at reconcileChildFibersImpl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4249:17)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4261:39
+    at reconcileChildren (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:5898:51)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6758:1573)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 2103826ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2104165ms] [LOG] [Fast Refresh] done in 440ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2114397ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2114556ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2114602ms] [LOG] [Fast Refresh] done in 253ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2114785ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2114840ms] [LOG] [Fast Refresh] done in 155ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2115511ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2115606ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2116110ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2127717ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2128268ms] [LOG] [Fast Refresh] done in 631ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2170647ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2170978ms] [LOG] [Fast Refresh] done in 393ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2183910ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2186392ms] [LOG] [Fast Refresh] done in 1887ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2186402ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2186484ms] [LOG] [Fast Refresh] done in 84ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2187063ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2187097ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2187343ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2187393ms] [LOG] [Fast Refresh] done in 150ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2187496ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2187539ms] [LOG] [Fast Refresh] done in 144ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2192432ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2192722ms] [LOG] [Fast Refresh] done in 382ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2200897ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2201130ms] [LOG] [Fast Refresh] done in 292ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2209645ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2210172ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/NewsCarousel.tsx:20:7
+the name `NEWS` is defined multiple times
+  18 | // the rest extend the feed with the same voice so the slider has more than
+  19 | // one page of cards to demonstrate.
+> 20 | const NEWS: NewsItem[] = [
+     |       ^^^^
+  21 |   {
+  22 |     title:
+  23 |       "Hon’ble CM Sri A. Revanth Reddy Participated in Sri Ujjaini Mahankali Bonalu Jathar...
+
+Ecmascript file had an error
+
+Import trace:
+  Server Component:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/NewsCarousel.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/home/StatsNewsSection.tsx
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/page.tsx @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2225853ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2226034ms] [LOG] [Fast Refresh] done in 259ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2234587ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2234960ms] [LOG] [Fast Refresh] done in 395ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2246846ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2247090ms] [LOG] [Fast Refresh] done in 322ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2263630ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2263766ms] [LOG] [Fast Refresh] done in 210ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2277839ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2278214ms] ReferenceError: ANNOUNCEMENTS_EN is not defined
+    at Marquee (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_0mpq26v._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FMarquee.tsx+%255Bapp-client%255D+%2528ecmascript%2529:53:56)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[ 2278255ms] [LOG] [Fast Refresh] done in 387ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2278480ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2278486ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2296089ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2296974ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2297364ms] [LOG] [Fast Refresh] done in 959ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2299163ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2299231ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2299409ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2299803ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2300029ms] [LOG] [Fast Refresh] done in 328ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2308721ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2309214ms] ReferenceError: PHRASES_EN is not defined
+    at SearchTrigger (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_093br0i._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FSearchTrigger.tsx+%255Bapp-client%255D+%2528ecmascript%2529:79:70)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[ 2309143ms] [LOG] [Fast Refresh] done in 441ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2324723ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2324966ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2325301ms] [LOG] [Fast Refresh] done in 341ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2325401ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2325490ms] [LOG] [Fast Refresh] done in 190ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2326007ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2326081ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2326273ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2326576ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2327187ms] [LOG] [Fast Refresh] done in 762ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2341260ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2341988ms] [LOG] [Fast Refresh] done in 806ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2354086ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2354319ms] [LOG] [Fast Refresh] done in 320ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2397141ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2397895ms] [LOG] [Fast Refresh] done in 833ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2407748ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2408282ms] [LOG] [Fast Refresh] done in 611ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2432252ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2432828ms] [LOG] [Fast Refresh] done in 652ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2451682ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2452093ms] [LOG] [Fast Refresh] done in 450ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2465041ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2465518ms] ReferenceError: selectedLanguage is not defined
+    at eval (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_093br0i._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FSiteChrome.tsx+%255Bapp-client%255D+%2528ecmascript%2529:195:335)
+    at Array.find (<anonymous>)
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_093br0i._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FSiteChrome.tsx+%255Bapp-client%255D+%2528ecmascript%2529:195:308)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6691:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[ 2465423ms] [LOG] [Fast Refresh] done in 393ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2465650ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2465755ms] [LOG] [Fast Refresh] done in 206ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2477546ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2477788ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2478244ms] ReferenceError: selectedLanguage is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_093br0i._.js?id=%255Bproject%255D%252FClaude+%2528Happening%2529%252Foutput%252FTelangana+Govt+website%252Ftelangana-gov-poc%252Ftelangana-cmo-website%252Fcomponents%252Fnav%252FSiteChrome.tsx+%255Bapp-client%255D+%2528ecmascript%2529:316:27)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10179:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9230:86)
+    at Object.scheduleRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:299:13)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:391:33
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:384:38)
+    at applyUpdate (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:878:31)
+    at http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:886:13
+[ 2477996ms] [LOG] [Fast Refresh] done in 332ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2478227ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2478489ms] [LOG] [Fast Refresh] done in 362ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2478762ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2478998ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2479042ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2479239ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2479702ms] ReferenceError: selectedLanguage is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_093br0i._.js:3256:27)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 2479437ms] [LOG] [Fast Refresh] done in 299ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2479812ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2479980ms] [LOG] [Fast Refresh] done in 269ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2486546ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2486736ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2486818ms] [LOG] [Fast Refresh] done in 276ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2487440ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2487564ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2487805ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2487852ms] [LOG] [Fast Refresh] done in 162ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2487859ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2488859ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2488887ms] [LOG] [Fast Refresh] done in 129ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2496668ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2496986ms] [LOG] [Fast Refresh] done in 358ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2506238ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2506705ms] [LOG] [Fast Refresh] done in 495ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2534701ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2535647ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:13:1
+Export FOOTER_COLUMNS doesn't exist in target module
+  11 |   ArrowUpIcon,
+  12 | } from "@/components/nav/icons";
+> 13 | import { FOOTER_COLUMNS, FOOTER_LEADERS } from "@/components/nav/footerData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 |
+  15 | function scrollToTop() {
+  16 |   window.scrollTo({ top: 0, behavior: "smooth" });
+
+The export FOOTER_COLUMNS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/footerData.ts [app-client] (ecmascript).
+Did you mean to import getFooterLeaders?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2535648ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:13:1
+Export FOOTER_COLUMNS doesn't exist in target module
+  11 |   ArrowUpIcon,
+  12 | } from "@/components/nav/icons";
+> 13 | import { FOOTER_COLUMNS, FOOTER_LEADERS } from "@/components/nav/footerData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 |
+  15 | function scrollToTop() {
+  16 |   window.scrollTo({ top: 0, behavior: "smooth" });
+
+The export FOOTER_COLUMNS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/footerData.ts [app-ssr] (ecmascript).
+Did you mean to import getFooterLeaders?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2535648ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:13:1
+Export FOOTER_LEADERS doesn't exist in target module
+  11 |   ArrowUpIcon,
+  12 | } from "@/components/nav/icons";
+> 13 | import { FOOTER_COLUMNS, FOOTER_LEADERS } from "@/components/nav/footerData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 |
+  15 | function scrollToTop() {
+  16 |   window.scrollTo({ top: 0, behavior: "smooth" });
+
+The export FOOTER_LEADERS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/footerData.ts [app-client] (ecmascript).
+Did you mean to import getFooterLeaders?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2535648ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx:13:1
+Export FOOTER_LEADERS doesn't exist in target module
+  11 |   ArrowUpIcon,
+  12 | } from "@/components/nav/icons";
+> 13 | import { FOOTER_COLUMNS, FOOTER_LEADERS } from "@/components/nav/footerData";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 |
+  15 | function scrollToTop() {
+  16 |   window.scrollTo({ top: 0, behavior: "smooth" });
+
+The export FOOTER_LEADERS was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/footerData.ts [app-ssr] (ecmascript).
+Did you mean to import getFooterLeaders?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/Footer.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 2550195ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2551062ms] [LOG] [Fast Refresh] done in 921ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2551409ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2552526ms] [LOG] [Fast Refresh] done in 1218ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2552659ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2553710ms] [LOG] [Fast Refresh] done in 1152ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2553946ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2554057ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2554123ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2554484ms] ReferenceError: FOOTER_COLUMNS is not defined
+    at Footer (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_0pau-wa._.js:2649:39)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateForwardRef (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:5908:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6766:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 2554502ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2554590ms] [LOG] [Fast Refresh] done in 188ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2577294ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2577859ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2577913ms] [LOG] [Fast Refresh] done in 663ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2578048ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2578214ms] [LOG] [Fast Refresh] done in 267ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2579357ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 2579502ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2579535ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2580076ms] ReferenceError: HERO_GHOST is not defined
+    at Footer (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_093br0i._.js:2910:35)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateForwardRef (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:5908:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6766:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 2579771ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2580684ms] [LOG] [Fast Refresh] done in 1070ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2587121ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2587290ms] [LOG] [Fast Refresh] done in 273ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2600428ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2600932ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2601049ms] [LOG] [Fast Refresh] done in 595ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2601786ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2601868ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2602130ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2647917ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=wNXET2RHkkv45beg5Qnq5' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/1tg__next_dist_client_15qdk9v._.js:13422
+[ 2650876ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2652302ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2652375ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 2652527ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

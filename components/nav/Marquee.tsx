@@ -1,5 +1,8 @@
 "use client";
 
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { MARQUEE } from "@/lib/i18n/translations";
+
 // Figma-exact ticker ("Marquee"): solid #113A25 background, cream uppercase
 // text, the provided sun/mandala motif as the item separator (Figma
 // 164:91 — inverted from the original cream-bg/ink-text pairing). Hides
@@ -7,16 +10,6 @@
 // distinct from Phase 1's Ticker component (kept for the /design-system
 // preview), this one has no pause control since it no longer moves/rotates
 // on its own — it's a static repeating row, motion isn't the concern here.
-const ANNOUNCEMENTS_EN = [
-  "Emergency contact: 2134096745",
-  "Apply for the Aasara pension scheme before 30 September",
-];
-
-const ANNOUNCEMENTS_UR = [
-  "ایمرجنسی رابطہ: 2134096745",
-  "آسرا پنشن اسکیم کے لیے 30 ستمبر سے پہلے درخواست دیں",
-];
-
 function Motif() {
   return (
     <svg
@@ -40,14 +33,9 @@ function Motif() {
   );
 }
 
-export function Marquee({
-  locale = "en",
-  isHidden = false,
-}: {
-  locale?: "en" | "ur";
-  isHidden?: boolean;
-}) {
-  const items = locale === "ur" ? ANNOUNCEMENTS_UR : ANNOUNCEMENTS_EN;
+export function Marquee({ isHidden = false }: { isHidden?: boolean }) {
+  const { locale } = useLocale();
+  const items = MARQUEE.map((item) => item[locale]);
   // Repeated enough times that the row is comfortably wider than any real
   // viewport (so there's no visible gap before the loop repeats on wide
   // screens) — REPEAT must stay even so translateX(-50%) still lands

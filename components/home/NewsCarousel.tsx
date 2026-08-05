@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCarouselVisibleCount } from "@/lib/hooks/useCarouselVisibleCount";
 import { NewsCalendarIcon, NewsArrowIcon } from "@/components/nav/icons";
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { NEWS as NEWS_TEXT } from "@/lib/i18n/translations";
 
 interface NewsItem {
   title: string;
@@ -64,6 +66,7 @@ const NEWS: NewsItem[] = [
 ];
 
 export function NewsCarousel() {
+  const { locale } = useLocale();
   const visibleCount = useCarouselVisibleCount();
   const maxIndex = Math.max(NEWS.length - visibleCount, 0);
   const [index, setIndex] = useState(0);
@@ -81,14 +84,14 @@ export function NewsCarousel() {
   return (
     <div className="news-carousel">
       <div className="news-carousel-header">
-        <h2 className="news-carousel-heading">News &amp; Press Releases</h2>
+        <h2 className="news-carousel-heading">{NEWS_TEXT.heading[locale]}</h2>
         <div className="news-carousel-controls">
           <button
             type="button"
             className="news-carousel-arrow"
             onClick={() => setIndex((i) => Math.max(i - 1, 0))}
             disabled={!canGoPrev}
-            aria-label="Previous news"
+            aria-label={NEWS_TEXT.prevAria[locale]}
           >
             <ChevronLeft size={22} aria-hidden />
           </button>
@@ -97,7 +100,7 @@ export function NewsCarousel() {
             className="news-carousel-arrow"
             onClick={() => setIndex((i) => Math.min(i + 1, maxIndex))}
             disabled={!canGoNext}
-            aria-label="Next news"
+            aria-label={NEWS_TEXT.nextAria[locale]}
           >
             <ChevronRight size={22} aria-hidden />
           </button>
@@ -134,7 +137,7 @@ export function NewsCarousel() {
                       {item.date}
                     </span>
                     <a href="#" className="news-card-cta">
-                      Read More
+                      {NEWS_TEXT.readMore[locale]}
                       <span className="news-card-cta-arrow">
                         <NewsArrowIcon />
                       </span>
