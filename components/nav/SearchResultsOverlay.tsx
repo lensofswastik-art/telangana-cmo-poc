@@ -1,7 +1,10 @@
 "use client";
 
-import { Fragment } from "react";
+import { Fragment, useRef } from "react";
+import { Search } from "lucide-react";
 import { SearchResultIcon, SearchResultArrowIcon } from "@/components/nav/icons";
+import { useLocale } from "@/lib/i18n/LocaleContext";
+import { SEARCH_PLACEHOLDERS, NAV } from "@/lib/i18n/translations";
 
 // Dummy result set matching the Figma reference (182:780) — no real search
 // backend for the POC, so results are static placeholder scheme listings.
@@ -19,11 +22,18 @@ export function SearchResultsOverlay({
   isOpen,
   onClose,
   topOffset,
+  query,
+  onQueryChange,
 }: {
   isOpen: boolean;
   onClose: () => void;
   topOffset: number;
+  query: string;
+  onQueryChange: (value: string) => void;
 }) {
+  const { locale } = useLocale();
+  const mobileInputRef = useRef<HTMLInputElement>(null);
+
   return (
     <div
       className={`search-overlay${isOpen ? " search-overlay-open" : ""}`}
@@ -59,6 +69,32 @@ export function SearchResultsOverlay({
             </a>
           </Fragment>
         ))}
+      </div>
+
+      {/* Mobile-only (see .search-overlay-mobile-input-row in globals.css,
+          hidden by default) — the header's own input has no room to show
+          on a phone-width trigger (icon-only there), so typing happens
+          here instead, pinned to the bottom of the screen: within thumb
+          reach and clear of the on-screen keyboard's usual coverage area
+          once it opens, rather than up near the (now hidden) header.
+          Bordered/blurred pill styling matches Figma 164:293. */}
+      <div className="search-overlay-mobile-input-row" onClick={(e) => e.stopPropagation()}>
+        <div className="search-overlay-mobile-input-pill">
+          <Search size={20} aria-hidden />
+          <input
+            ref={mobileInputRef}
+            type="text"
+            className="search-trigger-input search-overlay-mobile-input"
+            placeholder={SEARCH_PLACEHOLDERS[locale][0]}
+            value={query}
+            onChange={(e) => onQueryChange(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Escape") onClose();
+            }}
+            aria-label={NAV.search[locale]}
+            tabIndex={isOpen ? 0 : -1}
+          />
+        </div>
       </div>
     </div>
   );

@@ -45,11 +45,14 @@ export function Hero() {
         <p className="hero-subtext">{HERO.subtext[locale]}</p>
       </div>
 
-      <RotatingRingLogo />
+      <RotatingRingLogo className="ring-logo-primary" />
 
       <div className="hero-side-column">
         <LeaderBadges />
-        <CtaPills />
+        <div className="hero-cta-row">
+          <CtaPills />
+          <RotatingRingLogo className="ring-logo-inline" />
+        </div>
       </div>
     </section>
   );

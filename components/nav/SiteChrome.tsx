@@ -33,6 +33,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isPastHero, setIsPastHero] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
   const [isLangOpen, setIsLangOpen] = useState(false);
   const { locale, setLocale } = useLocale();
   const [navbarHeight, setNavbarHeight] = useState(0);
@@ -194,6 +195,8 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
               isOpen={isSearchOpen}
               onOpen={openSearch}
               onClose={() => setIsSearchOpen(false)}
+              query={searchQuery}
+              onQueryChange={setSearchQuery}
             />
           </div>
           <div className="site-header-slot site-header-center">
@@ -216,6 +219,8 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
         isOpen={isSearchOpen}
         onClose={() => setIsSearchOpen(false)}
         topOffset={navbarHeight}
+        query={searchQuery}
+        onQueryChange={setSearchQuery}
       />
       <LanguageOverlay
         isOpen={isLangOpen}

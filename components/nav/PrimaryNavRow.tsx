@@ -1,6 +1,8 @@
 "use client";
 
+import { useRef } from "react";
 import { usePathname } from "next/navigation";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "@/components/atoms/Link";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { NAV } from "@/lib/i18n/translations";
@@ -25,20 +27,48 @@ const ITEMS = [
 export function PrimaryNavRow() {
   const pathname = usePathname();
   const { locale } = useLocale();
+  const scrollRef = useRef<HTMLElement>(null);
+
+  // Arrows are only shown on mobile (CSS — see .primary-nav-arrow), where
+  // the row switches from flex-wrap to horizontal scroll (10 items don't
+  // fit a phone-width row, and wrapping to 3-4 short rows ate a lot of
+  // vertical space). Desktop keeps the original wrapping row untouched.
+  function scrollByAmount(direction: 1 | -1) {
+    scrollRef.current?.scrollBy({ left: direction * 220, behavior: "smooth" });
+  }
+
   return (
     <div className="primary-nav-collapse">
-      <nav className="primary-nav-row" aria-label="Primary">
-        {ITEMS.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            variant="nav"
-            aria-current={pathname === item.href ? "page" : undefined}
-          >
-            {item.label[locale]}
-          </Link>
-        ))}
-      </nav>
+      <div className="primary-nav-scroll-wrap">
+        <button
+          type="button"
+          className="primary-nav-arrow primary-nav-arrow-prev"
+          onClick={() => scrollByAmount(-1)}
+          aria-label="Scroll navigation left"
+        >
+          <ChevronLeft size={18} aria-hidden />
+        </button>
+        <nav className="primary-nav-row" aria-label="Primary" ref={scrollRef}>
+          {ITEMS.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              variant="nav"
+              aria-current={pathname === item.href ? "page" : undefined}
+            >
+              {item.label[locale]}
+            </Link>
+          ))}
+        </nav>
+        <button
+          type="button"
+          className="primary-nav-arrow primary-nav-arrow-next"
+          onClick={() => scrollByAmount(1)}
+          aria-label="Scroll navigation right"
+        >
+          <ChevronRight size={18} aria-hidden />
+        </button>
+      </div>
     </div>
   );
 }

@@ -4,6 +4,7 @@ import {
   Noto_Nastaliq_Urdu,
   Noto_Sans_Arabic,
   Fraunces,
+  Instrument_Sans,
 } from "next/font/google";
 
 // EN (Latin) + HI (Devanagari) — same family, per UI-SPEC FONT-01/02 (Hind
@@ -47,5 +48,14 @@ export const fraunces = Fraunces({
   axes: ["SOFT", "WONK", "opsz"],
   subsets: ["latin"],
   variable: "--font-fraunces",
+  display: "swap",
+});
+
+// Footer "Handcrafted by Happening" watermark only (Figma 245:1965) —
+// Medium for "Handcrafted by", Bold for "Happening".
+export const instrumentSans = Instrument_Sans({
+  weight: ["500", "700"],
+  subsets: ["latin"],
+  variable: "--font-instrument-sans",
   display: "swap",
 });

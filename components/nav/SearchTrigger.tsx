@@ -59,17 +59,28 @@ function useTypingEffect(phrases: string[], prefersReducedMotion: boolean) {
 // never shows a boxed field, just editable text — and opens the full-screen
 // results overlay (rendered by SiteChrome, which owns the shared open
 // state). Escape or blur collapses back to the idle animated state.
+//
+// query/onQueryChange are lifted to SiteChrome (not local state) because
+// on mobile this component's own inline input has no room to actually
+// show (icon-only trigger, see .site-header-start's mobile CSS) — the
+// real typing happens in a second input rendered by SearchResultsOverlay,
+// pinned to the bottom of the screen instead. Both inputs share one query
+// value; only one is ever visible at a time (CSS, by breakpoint), so
+// there's nothing to keep in sync between them beyond the shared state.
 export function SearchTrigger({
   isOpen,
   onOpen,
   onClose,
+  query,
+  onQueryChange,
 }: {
   isOpen: boolean;
   onOpen: () => void;
   onClose: () => void;
+  query: string;
+  onQueryChange: (value: string) => void;
 }) {
   const { locale } = useLocale();
-  const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -110,13 +121,17 @@ export function SearchTrigger({
   return (
     <div className="search-trigger-idle search-trigger-active">
       <Search size={20} aria-hidden />
+      {/* Hidden on mobile via .site-header .search-trigger-input (no room
+          for it there) — the real input for that breakpoint lives in
+          SearchResultsOverlay instead, pinned to the bottom of the
+          screen. The icon above stays visible either way. */}
       <input
         ref={inputRef}
         type="text"
         className="search-trigger-input"
         placeholder={SEARCH_PLACEHOLDERS[locale][0]}
         value={query}
-        onChange={(e) => setQuery(e.target.value)}
+        onChange={(e) => onQueryChange(e.target.value)}
         onKeyDown={(e) => {
           if (e.key === "Escape") collapse();
         }}

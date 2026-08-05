@@ -776,6 +776,8 @@ html.a11y-large-text .hero {
   justify-content: space-between;
   gap: var(--spacing-4);
   flex-wrap: wrap;
+  flex: 1;
+  min-width: 0;
   padding-inline: var(--spacing-6);
   padding-block: var(--spacing-4);
   font-size: 16px;
@@ -816,20 +818,67 @@ html.a11y-large-text .hero {
    (this is what was actually rendering green, not #E5E1D7, despite the
    outer wrapper's color being correct all along). */
 .primary-nav-row .astryx-link,
-.primary-nav-row .astryx-link .astryx-text {
+.primary-nav-row .astryx-link .astryx-text,
+.primary-nav-arrow {
   color: #e5e1d7;
   white-space: nowrap;
 }
 
 .site-chrome-past-hero .primary-nav-row .astryx-link,
 .site-chrome-past-hero .primary-nav-row .astryx-link .astryx-text,
+.site-chrome-past-hero .primary-nav-arrow,
 .site-chrome:not(.site-chrome-hero-page) .primary-nav-row .astryx-link,
 .site-chrome:not(.site-chrome-hero-page) .primary-nav-row .astryx-link .astryx-text,
+.site-chrome:not(.site-chrome-hero-page) .primary-nav-arrow,
 .site-header:hover .primary-nav-row .astryx-link,
 .site-header:hover .primary-nav-row .astryx-link .astryx-text,
+.site-header:hover .primary-nav-arrow,
 .site-chrome-overlay-open .primary-nav-row .astryx-link,
-.site-chrome-overlay-open .primary-nav-row .astryx-link .astryx-text {
+.site-chrome-overlay-open .primary-nav-row .astryx-link .astryx-text,
+.site-chrome-overlay-open .primary-nav-arrow {
   color: #113a25;
+}
+
+.primary-nav-scroll-wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  /* .primary-nav-row must be allowed to shrink below its content's natural
+     width for overflow-x:auto to ever actually kick in — flex/grid items
+     default to min-width:auto (refuse to shrink below min-content), which
+     without this override would just push .primary-nav-scroll-wrap (and
+     its own grid parent, .primary-nav-collapse) out to the row's full
+     content width instead of scrolling internally. Harmless on desktop:
+     the row has enough real width there that it never needs to shrink. */
+  min-width: 0;
+  /* This wrapper is now the direct grid item inside .primary-nav-collapse
+     (the row used to be); grid-template-rows:0fr on the collapsed
+     (past-hero, unhovered) desktop state relies on its item being able to
+     shrink to zero — without overflow:hidden + min-height:0 here, this
+     wrapper's own content height becomes a floor the 0fr track can't
+     shrink past, leaving a visible gap under the header divider even
+     when the row is supposed to be fully collapsed. .primary-nav-row
+     already has both (that's how the collapse worked before this
+     wrapper existed), but they don't help from one level too deep. */
+  overflow: hidden;
+  min-height: 0;
+}
+
+.primary-nav-collapse {
+  min-width: 0;
+}
+
+.primary-nav-arrow {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
 }
 
 /* --- Search results overlay (Figma 182:555/182:800) --- everything below
@@ -874,6 +923,14 @@ html.a11y-large-text .hero {
   max-width: 1360px;
   margin-inline: auto;
   padding: var(--spacing-8);
+}
+
+/* Mobile-only input, pinned to the bottom of the overlay — see the
+   comment in SearchResultsOverlay.tsx. Hidden here (desktop keeps typing
+   in the header's own inline input); shown inside the mobile breakpoint
+   below. */
+.search-overlay-mobile-input-row {
+  display: none;
 }
 
 .search-result-divider {
@@ -1030,6 +1087,54 @@ html.a11y-large-text .hero {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+/* Second instance (Hero.tsx renders RotatingRingLogo twice — see the
+   comment in that component for why a single instance can't serve both
+   breakpoints): sits inline next to the CTA button instead of centered
+   across the full hero, so it can't share the desktop instance's
+   position:absolute/transform. Hidden by default (desktop uses the
+   primary instance above); shown and sized down inside the mobile
+   breakpoint below. */
+.ring-logo.ring-logo-inline {
+  display: none;
+  /* Not static: .ring-logo-text (the rotating SVG) is position:absolute;
+     inset:0, which needs ITS OWN parent to be a positioned containing
+     block to stay scoped to the ring's own box — static breaks that
+     containment and lets it escape to whatever ancestor further up
+     happens to be positioned instead (confirmed: it rendered at 375px,
+     the full mobile viewport width, instead of this container's 64px).
+     relative keeps normal in-flow flex-row layout (no offset applied)
+     while still being a valid containing block for the absolutely
+     positioned child. Also resets the base rule's left/bottom: those are
+     meant for the desktop instance's position:absolute (offsets from its
+     own containing block's edges) — left as-is, position:relative
+     reinterprets that same left:50% as a RELATIVE offset from this
+     element's own normal flex position instead, shifting it ~half the
+     row's width off to the right of where it belongs. */
+  position: relative;
+  inset: auto;
+  transform: none;
+  /* Ring (this container, which the rotating text SVG fills 100%) has to
+     stay meaningfully bigger than the mark image inside it — same ratio
+     as the desktop instance (125px ring / 80px mark) — or the text has
+     no annular gap to actually rotate around and just sits hidden behind
+     the (opaque-background) mark instead of ringing it. */
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.ring-logo.ring-logo-inline .ring-logo-mark {
+  width: 40px;
+  height: 40px;
+}
+
+.hero-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
 }
 
 .ring-logo-text {
@@ -2111,6 +2216,12 @@ html.a11y-large-text .hero {
   z-index: 1;
 }
 
+@media (min-width: 901px) {
+  .pathway-gate-motif {
+    top: 60%;
+  }
+}
+
 /* Cramming the full interactive nav+panel pair into one screen stops being
    workable once they have to stack instead of sit side by side — mobile
    falls back to the ordinary auto-height, scrollable layout instead. */
@@ -2143,6 +2254,14 @@ html.a11y-large-text .hero {
   .pathway-panel-content {
     height: auto;
     padding: 90px 24px 48px;
+  }
+
+  /* vh-based clamp overshoots on tall/narrow phones (same trap as
+     .pathway-gallery-item / .pathway-cta elsewhere in this file) — switch to
+     a vw-anchored formula tuned against the widest ghost word ("Investment")
+     so it never outgrows the panel's usable width down to a 300px viewport. */
+  .pathway-ghost-word {
+    font-size: clamp(46px, calc(22vw - 16px), 140px);
   }
 }
 
@@ -2573,6 +2692,34 @@ html.a11y-large-text .hero {
   pointer-events: auto;
 }
 
+/* The fixed+reveal trick above only works if the footer's own height fits
+   within one viewport once revealed — true on desktop, false on mobile
+   where the footer's content stacks (marks, columns, leaders, watermark,
+   ghost text) into something much taller than the screen. A fixed element
+   taller than the viewport has most of its box above the visible area,
+   and since the page's scroll range is already exhausted by that point
+   (the spacer only borrows exactly footerHeight), that overflow portion
+   is permanently unreachable — the reported "top of the footer is stuck
+   under CM Relief Fund" bug. Falls back to the footer's ordinary in-flow
+   behavior here (identical to how it already renders on every non-
+   homepage page, which never gets .site-chrome-hero-page at all), and
+   collapses the now-redundant spacer to 0. */
+@media (max-width: 640px) {
+  .site-chrome-hero-page .site-footer {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    right: auto;
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .footer-reveal-spacer {
+    height: 0;
+  }
+}
+
 .site-footer-inner {
   max-width: 1360px;
   margin-inline: auto;
@@ -2793,6 +2940,13 @@ html.a11y-large-text .hero {
   flex-wrap: wrap;
 }
 
+.site-footer-social-group {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
 .site-footer-social {
   display: flex;
   align-items: center;
@@ -2807,6 +2961,38 @@ html.a11y-large-text .hero {
 
 .site-footer-social-link:hover {
   opacity: 0.7;
+}
+
+/* "Handcrafted by Happening" credit (Figma 245:1965). */
+.site-footer-watermark {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.site-footer-watermark-mascot {
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.site-footer-watermark-text {
+  font-family: var(--font-instrument-sans), sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #ffffff;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.site-footer-watermark-muted {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.site-footer-watermark-bold {
+  font-weight: 700;
 }
 
 .site-footer-copyright {
@@ -2883,5 +3069,498 @@ html.a11y-large-text .hero {
 
   .site-footer-leader {
     flex: 1 1 260px;
+  }
+}
+
+/* Registered custom property for the mobile pathway-chip circular
+   progress ring below — animating a conic-gradient's percentage stop
+   needs this (a plain custom property isn't interpolatable; @property
+   tells the browser it's a <percentage> so the browser can tween it
+   frame by frame instead of just snapping between the two keyframe
+   values). Registration is a no-op wherever it's not used, so this lives
+   at the top level rather than nested in the mobile media query below
+   (nesting @property inside @media isn't valid). */
+@property --pathway-ring-progress {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+/* ==========================================================================
+   Mobile responsive pass (<=640px). Desktop/tablet rules above are
+   untouched — everything here is additive, scoped inside this query, so
+   nothing above this point changes behavior at larger widths.
+   ========================================================================== */
+@media (max-width: 640px) {
+  /* --- Header: the 3-slot grid (toggles+search / logo / language+menu)
+     is tuned for desktop's much wider row and doesn't fit a phone screen
+     at any reasonable touch-target size — confirmed via direct
+     scrollWidth measurement (site-header alone accounted for the page's
+     entire horizontal overflow on a 375px viewport, before this fix).
+     Trims each slot down to its essential control, icon-only where the
+     label is decorative rather than the only way to reach the feature. */
+  .site-header-row {
+    padding-inline: var(--spacing-4);
+    gap: 8px;
+  }
+
+  .site-header-slot {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  /* Accessibility toolbar: kept visible (not hidden) — shrunk down so
+     the two 4-icon toggle groups still fit next to the now icon-only
+     search trigger. */
+  .a11y-toggles {
+    gap: 3px;
+  }
+
+  .a11y-toggle-group {
+    height: 28px;
+    padding: 3px;
+    gap: 1px;
+  }
+
+  .a11y-toggle-option {
+    width: 20px;
+    height: 20px;
+  }
+
+  .a11y-toggle-option svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  /* Search stays reachable (still opens the same full-screen results
+     overlay) but drops its animated placeholder text — that's what was
+     actually eating the width, since it's a full sentence with
+     white-space:nowrap by design (the typing effect needs a stable
+     baseline to type onto). Icon-only trigger; the overlay still shows
+     the real input once opened. */
+  .search-trigger-text {
+    display: none;
+  }
+
+  /* Hamburger keeps its icon (and aria-label="Open menu" for a11y) but
+     drops the visible "Menu" text label — same reasoning as search. */
+  .hamburger-trigger span {
+    display: none;
+  }
+
+  .language-pill {
+    padding-inline: 8px;
+    gap: 0;
+  }
+
+  .header-emblem {
+    height: 44px;
+    width: 44px;
+  }
+
+  /* --- Primary nav row: 10 items wrapping to 3-4 short rows ate a lot of
+     vertical space on a phone screen and pushed hero content down
+     unpredictably depending on locale (longer translated labels wrap
+     differently). Horizontal scroll keeps it to a single row at a fixed
+     height regardless of item count/label length, with arrow buttons for
+     anyone who'd rather tap than swipe. */
+  .primary-nav-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 20px;
+    padding-inline: var(--spacing-4);
+  }
+
+  .primary-nav-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .primary-nav-scroll-wrap {
+    padding-inline: 4px;
+  }
+
+  .primary-nav-arrow {
+    display: flex;
+  }
+
+  /* The collapse-until-hovered behavior (desktop: nav row hides once
+     scrolled past the hero, only reappearing while the pointer is over
+     the header) has no equivalent on a touchscreen — there's no hover to
+     reveal it, so past-hero it would just stay permanently hidden and
+     unreachable. Forcing the expanded state here keeps the row always
+     visible on mobile regardless of scroll position; the color inversion
+     (light text over the hero image -> dark text once the header goes
+     solid cream past-hero) already applies unconditionally rather than
+     being hover-gated, so it keeps working exactly the same. */
+  .site-chrome-hero-page.site-chrome-past-hero .primary-nav-collapse {
+    grid-template-rows: 1fr;
+  }
+
+  .site-chrome-hero-page.site-chrome-past-hero .primary-nav-row {
+    padding-block: var(--spacing-4);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* --- Hero: the leader-badge/CTA column is position:absolute and
+     anchored to a fixed 40px/var(--spacing-8) offset sized for desktop's
+     much taller hero — on a phone-height viewport it can run into the
+     headline text below it. Dropping it into normal flow (stacked below
+     the headline, centered) avoids that collision entirely regardless of
+     how tall the translated headline/subtext ends up being in any
+     locale. */
+  .hero {
+    padding: 24px;
+    padding-bottom: 32px;
+    align-items: stretch;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 24px;
+  }
+
+  .hero-side-column {
+    position: static;
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .ring-logo-primary {
+    display: none;
+  }
+
+  .ring-logo.ring-logo-inline {
+    display: flex;
+  }
+
+  /* The button drops its desktop width:100% so it can share the row
+     with the ring mark instead of forcing it onto its own line. */
+  .hero-cta-row .cta-pill {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+  }
+
+  .hero-headline-block {
+    max-width: none;
+  }
+
+  /* --- Audience pathways: the tablet breakpoint (900px, above) turns the
+     nav into a vertical stack of tall full-width rows — reasonable on a
+     tablet, but on a phone it pushes the actual panel content (the part
+     that changes) below a wall of tab labels the user has to scroll past
+     first. Filter chips — a single horizontally-scrollable row, tap to
+     switch — keep the switcher itself to a fixed, small height so the
+     panel content stays close to the top regardless of how many
+     pathways there are or how long their translated labels run. */
+  .pathway-nav {
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    border-right: none;
+    gap: 10px;
+    padding-inline: var(--spacing-4);
+    padding-block: 12px;
+  }
+
+  .pathway-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pathway-nav-item {
+    position: relative;
+    flex: none;
+    min-height: 0;
+    padding: 10px 18px;
+    border: 1px solid #113a25;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .pathway-nav-item-active,
+  .pathway-nav-item-active:hover {
+    background: #113a25;
+  }
+
+  .pathway-nav-item-active .pathway-nav-label {
+    color: #e5e1d7;
+  }
+
+  .pathway-nav-label {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  /* The auto-rotate progress indicator moves from a vertical bar on the
+     tab's left edge (desktop/tablet) to tracing the chip's OWN capsule
+     outline on mobile, rather than a separate element floating inside
+     it. Standard "animated gradient border" technique: an overlay sized
+     to sit exactly where the 1px border is (inset:-1px), same
+     border-radius as the chip, filled with a conic-gradient sweeping the
+     accent green around as time passes — then mask-composite:exclude
+     punches out everything except that ring (content-box vs the
+     overlay's own padding-box), so only a thin traced outline shows,
+     not a filled capsule. The unfilled portion of the gradient is
+     transparent, so the chip's normal #113a25 border shows through
+     underneath for whatever hasn't "traced" yet. */
+  .pathway-nav-progress {
+    position: absolute;
+    inset: -1px;
+    left: -1px;
+    right: -1px;
+    top: -1px;
+    bottom: -1px;
+    width: auto;
+    height: auto;
+    padding: 2px;
+    border-radius: 999px;
+    background: conic-gradient(#258253 var(--pathway-ring-progress), transparent 0%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    transform: none;
+    pointer-events: none;
+    animation-name: pathway-progress-ring-fill;
+  }
+
+  @keyframes pathway-progress-ring-fill {
+    from {
+      --pathway-ring-progress: 0%;
+    }
+
+    to {
+      --pathway-ring-progress: 100%;
+    }
+  }
+
+  /* The "About Telangana" tab's CTA row (Read more button + 3 gallery
+     thumbnails, side by side) was overflowing horizontally — confirmed
+     via direct scrollWidth measurement, 289px of content in a 272px box.
+     Root cause: .pathway-gallery-item and .pathway-cta both size via vh
+     clamps (e.g. clamp(36px, 5.5vh, 54px)), tuned for how much *height*
+     the desktop/tablet panel has to spend — but vh is tall on a phone
+     (compressed width, generous height), so the same clamp renders near
+     its max on both axes at once, and it's the WIDTH side that actually
+     causes horizontal overflow. Fixed pixel sizes here sidestep that
+     mismatch; flex-wrap is a safety net in case any locale's "Read more"
+     translation still doesn't leave enough room next to the thumbnails. */
+  .pathway-cta-row {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .pathway-gallery-item {
+    width: 40px;
+    height: 40px;
+  }
+
+  .pathway-cta {
+    height: 44px;
+  }
+
+  /* Arrow square still sized via the same vh clamp (up to 46px) as the rest
+     of this block's culprits — on a tall phone it renders taller than the
+     44px button that now contains it, eating the 4px top/bottom padding
+     entirely. Fixed to fit inside with the padding intact. */
+  .pathway-cta-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Citizen Services tab's 2-column services grid was overflowing hard
+     (measured: 572px of content trying to fit a 325px box). Two causes
+     stacking: grid-template-columns:1fr 1fr doesn't actually mean
+     "shrinkable to 0" — a bare 1fr track's implicit minimum is
+     minmax(auto,1fr), i.e. it still won't shrink below its content's
+     min-content width (the same class of bug as flex's min-width:auto
+     default, just grid's version of it) — and .pathway-service-label's
+     white-space:nowrap plus a vh-sized icon badge (up to 70px on a tall
+     phone) made that min-content width large to begin with. Single
+     column sidesteps the whole "which track wins" competition (nothing
+     to compete with at 1 column), and a fixed, smaller icon badge fixes
+     the proportions the same way the earlier vh-clamp fixes did. */
+  .pathway-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Base rules' border-right/border-bottom split is tuned for a 2-column
+     grid (odd = left column gets a right divider, row 2+ loses the
+     bottom divider since it's the last row). Single column has no
+     side-by-side column to divide, and every item except the true last
+     one needs the bottom divider back. The nth-child(n+3) override has
+     to be matched here (not just a plain .pathway-service-link rule) —
+     equal-specificity nth-child selectors beat a later plain-class rule
+     regardless of source order, confirmed via computed style: item 3
+     kept border-bottom:0 until this was selector-matched instead of
+     just re-declared. */
+  .pathway-service-link {
+    border-right: none;
+    border-bottom: 1px solid #e5e1d7;
+  }
+
+  .pathway-service-link:nth-child(n + 3) {
+    border-bottom: 1px solid #e5e1d7;
+  }
+
+  .pathway-service-link:last-child {
+    border-bottom: none;
+  }
+
+  .pathway-service-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .pathway-service-info {
+    gap: 14px;
+  }
+
+  .pathway-service-label {
+    font-size: 16px;
+  }
+
+  /* --- Stats + news: stat cards already wrap (flex:1 1 260px), but the
+     divider between adjacent cards is a border-left meant for a
+     side-by-side row — once cards stack it reads as a stray top rule
+     instead, so it's dropped in favor of the wrapped layout's own gap. */
+  .stat-card + .stat-card {
+    border-left: none;
+  }
+
+  /* clamp()'s floor (32px) is what actually renders at this width (4vw
+     stays well under it until much wider viewports) — bumped up so the
+     headline figures read with a bit more weight on a phone screen. */
+  .stat-card-value {
+    font-size: 40px;
+  }
+
+  .news-carousel-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Watermark's own row (mascot + "Handcrafted by Happening") sits at
+     20px/nowrap next to the 5 social icons — fine on desktop's wide row,
+     but the two groups' 40px gap plus a nowrap credit line don't both
+     fit a phone width, so it drops to its own line under the icons
+     (site-footer-social-group already wraps) and shrinks a little. */
+  .site-footer-social-group {
+    gap: 12px;
+  }
+
+  .site-footer-watermark-text {
+    font-size: 15px;
+  }
+
+  /* --- Footer: ghost wordmark's clamp() floor (120px) is sized for
+     desktop's much wider canvas — on a 375px screen 18vw alone would
+     never reach it, so it always renders at the 120px floor regardless
+     of viewport, reading oversized relative to everything else in the
+     footer. Lowering the floor here lets it scale down properly instead. */
+  .site-footer-ghost {
+    font-size: clamp(56px, 18vw, 300px);
+    letter-spacing: -2px;
+  }
+
+  .site-footer-cta-label {
+    white-space: normal;
+  }
+
+  /* --- Menu panel: same 35px side padding as desktop eats a much larger
+     share of a phone-width panel (it's width:90vw below ~514px), so it's
+     trimmed to keep the item list and CTA comfortably clear of the
+     edges. */
+  .menu-panel {
+    padding: 20px;
+  }
+
+  .menu-panel-title {
+    font-size: 32px;
+  }
+
+  .menu-panel-cta {
+    width: 100%;
+  }
+
+  /* --- Search/language overlays: both center their content around a
+     fixed max-width grid/list sized for desktop; letting them use the
+     full available width on mobile avoids empty side margins that make
+     the panel look broken rather than intentional. */
+  .search-overlay-results,
+  .language-overlay-grid {
+    width: 100%;
+    padding-inline: var(--spacing-4);
+  }
+
+  /* The header's inline input has nowhere to show once the trigger is
+     icon-only (see .search-trigger-text above) — hidden here, scoped to
+     the header specifically so the *other* .search-trigger-input (the
+     one rendered inside SearchResultsOverlay, below) isn't caught by the
+     same rule. The icon next to it stays visible either way. */
+  .site-header .search-trigger-input {
+    display: none;
+  }
+
+  /* Result cards were sized for desktop's much wider canvas (title's
+     clamp() floor alone is 28px) — three of them needed more scroll
+     height than the whole viewport on a phone. Sized down so more fits
+     without scrolling, and so what does scroll clears the fixed input
+     bar sooner. padding-bottom leaves room so the last row/divider isn't
+     hidden underneath that fixed bar. */
+  .search-overlay-results {
+    gap: 20px;
+    padding-bottom: 96px;
+  }
+
+  .search-result-title {
+    font-size: 18px;
+    letter-spacing: -0.36px;
+  }
+
+  .search-result-desc {
+    font-size: 14px;
+  }
+
+  /* Outer strip is just a transparent, edge-padded positioning shell —
+     position:fixed so it stays pinned to the true viewport bottom
+     regardless of the results list's own scroll position (confirmed via
+     direct measurement: without this, the pill would only be reachable
+     at the *top* of a tall, mostly-off-screen scroll container instead
+     of always being visible). The actual bordered/blurred pill look
+     (Figma 164:293) lives one level in, on .search-overlay-mobile-input-
+     pill, so it doesn't touch the screen edges. */
+  .search-overlay-mobile-input-row {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px var(--spacing-4);
+    padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .search-overlay-mobile-input-pill {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    padding: 15px 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(229, 225, 215, 0.3);
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(15px);
+    color: #565656;
+  }
+
+  .search-overlay-mobile-input {
+    flex: 1;
+    min-width: 0;
+    color: #e5e1d7;
+  }
+
+  .search-overlay-mobile-input::placeholder {
+    color: #565656;
+    opacity: 1;
   }
 }

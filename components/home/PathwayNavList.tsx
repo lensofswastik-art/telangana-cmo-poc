@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import type { PathwayPanelData } from "@/components/home/pathwayData";
 
 // The active row's progress bar is a plain CSS animation (scaleY 0->1,
@@ -27,6 +28,18 @@ export function PathwayNavList({
   autoRotate: boolean;
   isPaused: boolean;
 }) {
+  const activeRef = useRef<HTMLButtonElement>(null);
+
+  // On mobile .pathway-nav is horizontally scrollable (filter chips); the
+  // active tab can advance (auto-rotate or the user tapping ahead) to one
+  // that's scrolled out of view. inline:'nearest' only moves the
+  // scroller when the button isn't already fully visible, so this is a
+  // no-op on desktop (vertical list, everything visible at once) and
+  // doesn't fight a user who's mid-scroll browsing other chips.
+  useEffect(() => {
+    activeRef.current?.scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
+  }, [activeIndex]);
+
   return (
     <div
       className={`pathway-nav${isPaused ? " pathway-nav-offscreen" : ""}`}
@@ -38,6 +51,7 @@ export function PathwayNavList({
         return (
           <button
             key={panel.id}
+            ref={isActive ? activeRef : null}
             type="button"
             role="tab"
             aria-selected={isActive}

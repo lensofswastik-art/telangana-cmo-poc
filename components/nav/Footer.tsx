@@ -94,12 +94,25 @@ export const Footer = forwardRef<HTMLElement>(function Footer(_props, ref) {
 
         <div className="site-footer-bottom">
           <div className="site-footer-bottom-row">
-            <div className="site-footer-social">
-              {SOCIAL_LINKS.map(({ Icon, label }) => (
-                <a href="#" className="site-footer-social-link" aria-label={label} key={label}>
-                  <Icon />
-                </a>
-              ))}
+            <div className="site-footer-social-group">
+              <div className="site-footer-social">
+                {SOCIAL_LINKS.map(({ Icon, label }) => (
+                  <a href="#" className="site-footer-social-link" aria-label={label} key={label}>
+                    <Icon />
+                  </a>
+                ))}
+              </div>
+              {/* Handcrafted-by credit (Figma 245:1965) — intentionally not
+                  localized, same as elsewhere on this site a proper-name/
+                  attribution stays as-authored regardless of locale. */}
+              <div className="site-footer-watermark">
+                <img src="/videos/HD%20Mascot.gif" alt="" aria-hidden className="site-footer-watermark-mascot" />
+                <p className="site-footer-watermark-text">
+                  <span className="site-footer-watermark-muted">Handcrafted</span>
+                  <span> by </span>
+                  <span className="site-footer-watermark-bold">Happening</span>
+                </p>
+              </div>
             </div>
             <p className="site-footer-copyright">{FOOTER.copyright[locale]}</p>
           </div>
