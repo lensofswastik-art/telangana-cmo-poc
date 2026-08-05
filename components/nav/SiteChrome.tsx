@@ -42,6 +42,9 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   // Measures the real rendered navbar height (marquee + header + nav row)
   // rather than hardcoding Figma's px values, so the search overlay's top
   // offset stays correct across breakpoints and scroll/solid header states.
+  // Also exposed as --navbar-height below — full-viewport sections (e.g.
+  // AudiencePathways) need it to know how much of the screen the fixed
+  // header actually covers.
   useEffect(() => {
     const el = headerRef.current;
     if (!el) return;
@@ -115,7 +118,10 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
     LANGUAGES.find((lang) => lang.code === selectedLanguage)?.label ?? "English";
 
   return (
-    <div className={chromeClass}>
+    <div
+      className={chromeClass}
+      style={{ "--navbar-height": `${navbarHeight}px` } as React.CSSProperties}
+    >
       <Marquee isHidden={isHomepage && isScrolled} />
       <header className="site-header" ref={headerRef}>
         <div className="site-header-row">

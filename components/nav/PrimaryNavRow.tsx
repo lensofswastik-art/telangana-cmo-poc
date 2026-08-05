@@ -23,17 +23,19 @@ const ITEMS = [
 export function PrimaryNavRow() {
   const pathname = usePathname();
   return (
-    <nav className="primary-nav-row" aria-label="Primary">
-      {ITEMS.map((item) => (
-        <Link
-          key={item.href}
-          href={item.href}
-          variant="nav"
-          aria-current={pathname === item.href ? "page" : undefined}
-        >
-          {item.label}
-        </Link>
-      ))}
-    </nav>
+    <div className="primary-nav-collapse">
+      <nav className="primary-nav-row" aria-label="Primary">
+        {ITEMS.map((item) => (
+          <Link
+            key={item.href}
+            href={item.href}
+            variant="nav"
+            aria-current={pathname === item.href ? "page" : undefined}
+          >
+            {item.label}
+          </Link>
+        ))}
+      </nav>
+    </div>
   );
 }

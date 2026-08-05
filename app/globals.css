@@ -135,7 +135,11 @@
    Collapses via max-height/opacity on scroll rather than display:none so the
    transition is animated, not an instant cut. */
 .marquee {
-  background: #e5e1d7;
+  background: #113a25;
+  /* Figma inside stroke (1px, #FFFFFF 20%), bottom edge only — inset
+     box-shadow rather than border, so it doesn't add to the box's layout
+     size or shift content. */
+  box-shadow: inset 0 -1px 0 0 rgba(255, 255, 255, 0.2);
   overflow: hidden;
   max-height: 40px;
   opacity: 1;
@@ -190,12 +194,13 @@
   font-weight: 500;
   letter-spacing: -0.24px;
   text-transform: uppercase;
-  color: #113a25;
+  color: #e5e1d7;
   white-space: nowrap;
 }
 
 .marquee-motif {
   flex-shrink: 0;
+  color: #e5e1d7;
 }
 
 @keyframes marquee-scroll {
@@ -424,7 +429,29 @@
   color: #e5e1d7;
 }
 
-/* --- Primary nav row (HOME-10) — 10 flat items --- */
+/* --- Primary nav row (HOME-10) — 10 flat items ---
+   Once scrolled past the hero (homepage only — inner pages have no hero to
+   scroll past, so their nav row stays permanently expanded), the row
+   collapses to keep the pinned bar compact; hovering the header (any part
+   of it — same trigger as the other "force solid" rules above) reveals it
+   again.
+
+   Animated via the CSS grid-template-rows 0fr/1fr technique, not
+   max-height. A max-height transition needs a guessed cap well above the
+   real content height (to survive text wrapping on narrower widths /
+   longer-script languages) — but that guess is what made the motion feel
+   off: most of the transition duration was spent animating an invisible
+   height range above the row's actual size, so the real, visible collapse
+   was compressed into a small, unevenly-eased slice of the animation. The
+   grid track's `fr` unit resolves against the row's real intrinsic height
+   instead, so the eased curve maps 1:1 to what's actually visible — smooth
+   regardless of how tall the row's content ends up being. */
+.primary-nav-collapse {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 380ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
 .primary-nav-row {
   display: flex;
   align-items: center;
@@ -435,6 +462,31 @@
   padding-block: var(--spacing-4);
   font-size: 16px;
   letter-spacing: -0.32px;
+  min-height: 0;
+  overflow: hidden;
+  transition: opacity 250ms ease, padding-block 380ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.site-chrome-hero-page.site-chrome-past-hero .primary-nav-collapse {
+  grid-template-rows: 0fr;
+}
+
+.site-chrome-hero-page.site-chrome-past-hero .primary-nav-row {
+  padding-block: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.site-chrome-hero-page.site-chrome-past-hero .site-header:hover .primary-nav-collapse,
+.site-chrome-hero-page.site-chrome-past-hero.site-chrome-overlay-open .primary-nav-collapse {
+  grid-template-rows: 1fr;
+}
+
+.site-chrome-hero-page.site-chrome-past-hero .site-header:hover .primary-nav-row,
+.site-chrome-hero-page.site-chrome-past-hero.site-chrome-overlay-open .primary-nav-row {
+  padding-block: var(--spacing-4);
+  opacity: 1;
+  pointer-events: auto;
 }
 
 /* The visible text isn't a direct child of .astryx-link — Astryx's Link
@@ -578,9 +630,18 @@
   margin: 0;
 }
 
-/* --- Hero (HOME-03) --- */
+/* --- Hero (HOME-03) ---
+   position:sticky + top:0 pins the hero at the top of the viewport as the
+   page scrolls, instead of letting it scroll away. HOME-06 (Stats & News)
+   follows immediately after in normal flow with a higher z-index, so it
+   naturally slides up and covers the pinned hero from the bottom — no
+   scroll-jack wrapper or extra scroll distance needed, the hero's own
+   height IS the runway (per the brief: hero elements "stay put", the next
+   section "scrolls over" them). */
 .hero {
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 1;
   /* The marquee (40px) sits above this in normal document flow — without
      subtracting it here, marquee + 100dvh hero together exceed one
      viewport, pushing the hero's own bottom-anchored content (badges/CTA)
@@ -983,4 +1044,984 @@
   max-width: 720px;
   margin-inline: auto;
   padding-inline: var(--spacing-6);
+}
+
+/* ==========================================================================
+   Homepage — Stats & News band (HOME-06/07, Figma 189:615). Follows Hero in
+   normal document flow; its z-index (above .hero's) is what makes it slide
+   up and cover the pinned hero as the user scrolls — see the .hero comment
+   in the Hero block above for the other half of that mechanism.
+   ========================================================================== */
+.stats-news-section {
+  position: relative;
+  z-index: 2;
+  background: #e5e1d7;
+  padding-block: 64px 96px;
+}
+
+.stats-news-inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+/* --- Stat band ---
+   The Figma frame is built from slivers of a single ornate carved-stone
+   photo repeated around the edge (its own div structure crops/stretches
+   tiny crops of one source image for top/bottom/left/right). Reproduced
+   here the same way but simpler: two pre-cropped tileable strips (one
+   horizontal, one vertical — see public/figma-assets/stat-border-h.png/
+   stat-border-v.png) layered as 4 independent backgrounds, rather than
+   border-image (which single-sourced from the full uncropped photo and
+   rendered the palace doorway itself, not a repeating trim). */
+.stat-band-frame {
+  padding: 14px;
+  background-color: #e9d9b4;
+  background-image:
+    url("/figma-assets/stat-border-h.png"), url("/figma-assets/stat-border-h.png"),
+    url("/figma-assets/stat-border-v.png"), url("/figma-assets/stat-border-v.png");
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  background-position: top left, bottom left, top left, top right;
+  background-size: auto 14px, auto 14px, 14px auto, 14px auto;
+  box-shadow: 0 24px 48px rgba(17, 58, 37, 0.14);
+}
+
+.stat-band {
+  display: flex;
+  flex-wrap: wrap;
+  background: #ffffff;
+}
+
+.stat-card {
+  flex: 1 1 260px;
+  min-width: 0;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-card + .stat-card {
+  border-left: 1px solid rgba(17, 58, 37, 0.12);
+}
+
+.stat-card-value {
+  font-weight: 600;
+  font-size: clamp(32px, 4vw, 54px);
+  letter-spacing: -1.08px;
+  line-height: 1;
+  color: #113a25;
+  margin: 0;
+}
+
+.stat-card-desc {
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  line-height: 1.4;
+  color: #258253;
+  margin: 0;
+}
+
+/* --- News & Press Releases --- */
+.news-carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.news-carousel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+}
+
+.news-carousel-heading {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(26px, 3vw, 36px);
+  letter-spacing: -0.72px;
+  line-height: 1;
+  color: #113a25;
+  margin: 0;
+}
+
+.news-carousel-controls {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.news-carousel-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  border: 1px solid #113a25;
+  background: #e5e1d7;
+  color: #113a25;
+  cursor: pointer;
+  transition: background-color 200ms ease, opacity 200ms ease;
+}
+
+.news-carousel-arrow:hover:not(:disabled) {
+  background: #113a25;
+  color: #e5e1d7;
+}
+
+.news-carousel-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.news-carousel-viewport {
+  overflow: hidden;
+}
+
+.news-carousel-track {
+  display: flex;
+  transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.news-card {
+  flex-shrink: 0;
+  padding-right: 20px;
+  box-sizing: content-box;
+  display: flex;
+}
+
+.news-card-surface {
+  width: 100%;
+  background: rgba(214, 159, 76, 0.1);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 440 / 250;
+  flex-shrink: 0;
+}
+
+.news-card-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.news-card-scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  transition: background-color 250ms ease;
+}
+
+.news-card-surface:hover .news-card-scrim {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.news-card-ornament {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 27%;
+  height: auto;
+  pointer-events: none;
+}
+
+.news-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  flex: 1;
+}
+
+.news-card-title {
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  line-height: 1.2;
+  color: #1e1e1e;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.news-card-desc {
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  line-height: 1.4;
+  color: #7f7f7f;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.news-card-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 8px;
+  background: #e5e1d7;
+  padding: 5px 5px 5px 12px;
+}
+
+.news-card-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  color: #113a25;
+  white-space: nowrap;
+}
+
+.news-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 45px;
+  padding-inline: 13px;
+  border-radius: 3px;
+  border: 0.5px solid #113a25;
+  background: #258253;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 200ms ease;
+}
+
+.news-card-cta:hover {
+  background: #113a25;
+}
+
+.news-card-cta-arrow {
+  display: inline-flex;
+  transition: transform 200ms ease;
+}
+
+.news-card-cta:hover .news-card-cta-arrow {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-carousel-track {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Homepage — Audience Pathways (HOME-04, Figma 194:1137). Auto-rotating
+   two-column, full-bleed, one-viewport section: a nav list of 7 items on
+   the left, each row's content panel on the right. Follows StatsNewsSection
+   in normal flow — same z-index:2 treatment keeps it layered correctly
+   above the sticky hero (see the .hero / .stats-news-section comments
+   above).
+
+   Sized to exactly 100dvh (not min-height) so it reads as one full screen
+   — the nav rows use flex:1 instead of a fixed height so all 7 divide
+   whatever vertical space is actually available evenly, and everything
+   below (label size, panel padding, ghost-word size) is clamp()'d against
+   that same budget rather than fixed px, so it still holds together at
+   different viewport heights instead of just overflowing them. */
+.pathways-section {
+  position: relative;
+  z-index: 2;
+  background: #e5e1d7;
+  height: 100dvh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  /* The fixed header (SiteChrome) floats on top of whatever's scrolled
+     beneath it — by the time this section is in view it's always in its
+     collapsed/solid state, so --navbar-height (measured live, see
+     SiteChrome.tsx) is how much of the top of the screen it actually
+     covers. Without reserving that space, "fits in one viewport" would be
+     true of the section's box but not of what's actually visible — the
+     heading would render right under the header and get hidden behind it. */
+  padding-top: calc(var(--navbar-height, 80px) + clamp(16px, 3vh, 32px));
+  padding-bottom: 0;
+  transition: padding-top 300ms ease;
+  overflow: hidden;
+}
+
+.pathways-heading {
+  width: 100%;
+  flex-shrink: 0;
+  padding-inline: var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: clamp(12px, 2.5vh, 28px);
+}
+
+.pathways-title {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(24px, 3vw, 40px);
+  letter-spacing: -0.96px;
+  line-height: 1;
+  color: #113a25;
+  margin: 0;
+}
+
+.pathways-subtitle {
+  font-weight: 500;
+  font-size: clamp(14px, 1.4vw, 20px);
+  letter-spacing: -0.48px;
+  color: #258253;
+  margin: 0;
+}
+
+.pathways-body {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: stretch;
+  border-top: 1px solid #113a25;
+}
+
+/* --- Left nav list --- */
+.pathway-nav {
+  display: flex;
+  flex-direction: column;
+  width: clamp(320px, 28vw, 443px);
+  flex-shrink: 0;
+  border-right: 1px solid #113a25;
+}
+
+.pathway-nav-item {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  padding-inline: clamp(20px, 2.8vw, 40px);
+  border: none;
+  border-bottom: 1px solid #113a25;
+  background: #e5e1d7;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 250ms ease;
+}
+
+.pathway-nav-item:hover {
+  background: rgba(17, 58, 37, 0.06);
+}
+
+.pathway-nav-item-active,
+.pathway-nav-item-active:hover {
+  background:
+    linear-gradient(90deg, rgba(17, 58, 37, 0.15) 0%, rgba(17, 58, 37, 0.15) 100%),
+    #e5e1d7;
+}
+
+.pathway-nav-label {
+  font-weight: 600;
+  font-size: clamp(16px, 1.8vw, 28px);
+  letter-spacing: -0.64px;
+  color: #1e1e1e;
+}
+
+/* Vertical "story" progress bar — a CSS animation, not a JS timer; its
+   onAnimationEnd is what advances to the next tab (see PathwayNavList).
+   Pausing on hover/focus is animation-play-state, so "give the user
+   breathable reading time" falls out of hovering the section, no extra
+   logic needed. */
+.pathway-nav-progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  background: #113a25;
+  transform-origin: top;
+  transform: scaleY(0);
+  animation-name: pathway-progress-fill;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes pathway-progress-fill {
+  from {
+    transform: scaleY(0);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+/* .pathway-nav-offscreen (set via IntersectionObserver, see
+   useElementVisible/AudiencePathways) pauses the same way hover/focus do —
+   a CSS animation timeline keeps advancing in real time even while its
+   element is scrolled out of view, so without this the bar would look
+   frozen while off-screen (no repaint) and then jump to wherever the
+   real-time timeline had actually reached once scrolled back into view. */
+.pathway-nav:hover .pathway-nav-progress,
+.pathway-nav:focus-within .pathway-nav-progress,
+.pathway-nav-offscreen .pathway-nav-progress {
+  animation-play-state: paused;
+}
+
+/* --- Right content panel --- */
+.pathway-panel {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+  background: #113a25;
+}
+
+.pathway-corner {
+  position: absolute;
+  width: clamp(64px, 8vh, 110px);
+  aspect-ratio: 1101 / 1126;
+  background-image: url("/figma-assets/news-corner-ornament.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.pathway-corner-tl {
+  top: 0;
+  left: 0;
+}
+
+.pathway-corner-tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.pathway-corner-bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.pathway-corner-br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1, -1);
+}
+
+/* height:100% + overflow-y:auto is the fallback for the handful of panels
+   with long paragraphs (Living/Learning) on short viewports — the section
+   itself never grows past 100dvh, so if a panel's content genuinely can't
+   fit at this padding/font size, it scrolls internally rather than pushing
+   the whole section (and the "one viewport" guarantee) taller. */
+.pathway-panel-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: clamp(16px, 3vh, 40px);
+  padding: clamp(48px, 9vh, 110px) clamp(32px, 6vw, 90px) clamp(24px, 5vh, 60px);
+  box-sizing: border-box;
+}
+
+.pathway-panel-intro {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2.5vh, 32px);
+}
+
+/* "Always big and ratio-wise" — scales against panel height (vh) so it
+   reads as a proportionally large mark at any viewport size, not one
+   capped down small to fit the shorter panel. */
+.pathway-ghost-word {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(56px, 13vh, 200px);
+  letter-spacing: -4px;
+  line-height: 1;
+  color: rgba(229, 225, 215, 0.2);
+  margin: 0;
+}
+
+.pathway-body-text {
+  font-weight: 500;
+  font-size: clamp(15px, 1.8vh, 22px);
+  letter-spacing: -0.48px;
+  line-height: 1.4;
+  color: #e5e1d7;
+  margin: 0;
+  max-width: 780px;
+}
+
+/* --- Stat pairs (Invest / Working) --- */
+.pathway-stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(28px, 5vw, 64px);
+}
+
+.pathway-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Figma 212:1697/214:1740 — 64px first line, 51px second line, both full
+   opacity (not the earlier flattened single-size/dimmer treatment). */
+.pathway-stat-value {
+  font-weight: 500;
+  font-size: clamp(32px, 6.5vh, 64px);
+  letter-spacing: -1.28px;
+  line-height: 1;
+  color: #e5e1d7;
+  margin: 0;
+}
+
+.pathway-stat-value-line2 {
+  font-size: clamp(26px, 5.2vh, 51px);
+}
+
+.pathway-stat-label {
+  font-weight: 500;
+  font-size: clamp(15px, 2.4vh, 24px);
+  letter-spacing: -0.48px;
+  color: rgba(229, 225, 215, 0.5);
+  margin: 0;
+}
+
+/* The quoted phrase in "for 'Ease of Doing Business.'" is full opacity —
+   only the "for " prefix is the muted label color. */
+.pathway-stat-label-accent {
+  color: #e5e1d7;
+}
+
+/* --- Services grid (Citizen Services) --- */
+.pathway-services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #e5e1d7;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 835px;
+}
+
+.pathway-service-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(8px, 1.5vh, 15px) 16px;
+  border-right: 1px solid #e5e1d7;
+  border-bottom: 1px solid #e5e1d7;
+  text-decoration: none;
+  color: #e5e1d7;
+  transition: background-color 200ms ease;
+}
+
+.pathway-service-link:hover {
+  background: rgba(229, 225, 215, 0.08);
+}
+
+.pathway-service-link:nth-child(2n) {
+  border-right: none;
+}
+
+.pathway-service-link:nth-child(n + 3) {
+  border-bottom: none;
+}
+
+.pathway-service-info {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  min-width: 0;
+}
+
+.pathway-service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: clamp(44px, 7vh, 70px);
+  height: clamp(44px, 7vh, 70px);
+  border-radius: 6px;
+  background: #258253;
+  border: 1px solid #113a25;
+}
+
+.pathway-service-icon-img {
+  width: 55%;
+  height: 55%;
+  object-fit: contain;
+}
+
+.pathway-service-icon-round {
+  width: 62%;
+  height: 62%;
+  border-radius: 100px;
+  object-fit: cover;
+}
+
+.pathway-service-icon-glyph {
+  color: #e5e1d7;
+}
+
+.pathway-service-label {
+  font-weight: 500;
+  font-size: clamp(16px, 1.6vw, 24px);
+  letter-spacing: -0.48px;
+  color: #e5e1d7;
+  white-space: nowrap;
+}
+
+/* --- CTA row (Read more / Explore tourism [+ gallery, About tab]) ---
+   Figma 237:865 — the CTA and the 3 gallery thumbnails share one row (CTA
+   left, gallery right), so this wraps both instead of the CTA being a
+   lone flex-column item. On tabs without a gallery it still renders
+   correctly — a single child in a space-between row just sits left. */
+.pathway-cta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+}
+
+.pathway-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: clamp(40px, 6.5vh, 54px);
+  padding: 4px 4px 4px 18px;
+  border-radius: 8px;
+  background: #e5e1d7;
+  backdrop-filter: blur(10px);
+  color: #113a25;
+  font-weight: 600;
+  font-size: clamp(15px, 2.2vh, 22px);
+  letter-spacing: -0.48px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.pathway-cta-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(32px, 5.5vh, 46px);
+  height: clamp(32px, 5.5vh, 46px);
+  border-radius: 4px;
+  background: #258253;
+  border: 0.5px solid #113a25;
+  color: #ffffff;
+  transition: transform 200ms ease;
+}
+
+.pathway-cta:hover .pathway-cta-arrow {
+  transform: translateX(3px);
+}
+
+/* --- About Telangana gallery + gate motif ---
+   The gallery now sits inline in .pathway-cta-row (see above), in normal
+   flow, at the same size scale as Figma 237:865's 54px thumbnails. Only
+   the gate silhouette stays absolutely positioned as a percentage of the
+   panel box (matches Figma 194:1270's ratio: top:609.67/876=69.6%,
+   width:759.673/997=76%) — it scales with the panel and stays cropped by
+   the panel's own overflow:hidden, deliberately never fully visible at
+   any viewport size, only ever peeking. */
+.pathway-gallery {
+  display: flex;
+  align-items: center;
+  gap: clamp(6px, 1vw, 12px);
+  flex-shrink: 0;
+}
+
+.pathway-gallery-item {
+  display: block;
+  width: clamp(36px, 5.5vh, 54px);
+  height: clamp(36px, 5.5vh, 54px);
+  border-radius: 8px;
+  background: #ffffff;
+  border: 3px solid #e5e1d7;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.pathway-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pathway-gate-motif {
+  position: absolute;
+  left: 50%;
+  top: 69.6%;
+  transform: translateX(-50%);
+  width: 76%;
+  max-width: 640px;
+  height: auto;
+  opacity: 1;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Cramming the full interactive nav+panel pair into one screen stops being
+   workable once they have to stack instead of sit side by side — mobile
+   falls back to the ordinary auto-height, scrollable layout instead. */
+@media (max-width: 900px) {
+  .pathways-section {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .pathways-body {
+    flex-direction: column;
+  }
+
+  .pathway-nav {
+    width: 100%;
+    border-right: none;
+  }
+
+  .pathway-nav-item {
+    flex: none;
+    min-height: 64px;
+    padding-block: 16px;
+  }
+
+  .pathway-panel {
+    min-height: 70vh;
+  }
+
+  .pathway-panel-content {
+    height: auto;
+    padding: 90px 24px 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pathway-nav-item {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Homepage — "Where Telangana is growing" (Figma 219:1823). Dark-green 3x2
+   card grid following AudiencePathways in normal flow — same z-index:2
+   treatment keeps it layered correctly above the sticky hero.
+   ========================================================================== */
+.growth-section {
+  position: relative;
+  z-index: 2;
+  background: #113a25;
+  padding-block: 96px;
+}
+
+.growth-inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: var(--spacing-8);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.growth-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 700px;
+}
+
+.growth-title {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: clamp(30px, 4vw, 48px);
+  letter-spacing: -0.96px;
+  line-height: 1.1;
+  color: #e5e1d7;
+  margin: 0;
+}
+
+.growth-subtitle {
+  font-weight: 500;
+  font-size: clamp(16px, 1.8vw, 24px);
+  letter-spacing: -0.48px;
+  color: rgba(229, 225, 215, 0.5);
+  margin: 0;
+}
+
+.growth-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.growth-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(229, 225, 215, 0.07);
+  display: flex;
+}
+
+.growth-corner {
+  position: absolute;
+  width: 48px;
+  aspect-ratio: 1101 / 1126;
+  background-image: url("/figma-assets/news-corner-ornament.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.growth-corner-tl {
+  top: 0;
+  left: 0;
+}
+
+.growth-corner-tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.growth-corner-bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.growth-corner-br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1, -1);
+}
+
+.growth-card-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 43px 40px;
+}
+
+.growth-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.growth-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 4px;
+  background: #258253;
+  color: #e5e1d7;
+}
+
+.growth-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.growth-card-title {
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -0.48px;
+  line-height: 1.2;
+  color: #e5e1d7;
+  margin: 0;
+}
+
+.growth-card-desc {
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  line-height: 1.4;
+  color: rgba(229, 225, 215, 0.5);
+  margin: 0;
+}
+
+.growth-card-cta {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 4px 4px 4px 18px;
+  border-radius: 8px;
+  background: #e5e1d7;
+  backdrop-filter: blur(10px);
+  color: #113a25;
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  text-decoration: none;
+}
+
+.growth-card-cta-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  background: #258253;
+  border: 0.5px solid #113a25;
+  color: #ffffff;
+  transition: transform 200ms ease;
+}
+
+.growth-card-cta:hover .growth-card-cta-arrow {
+  transform: translateX(3px);
+}
+
+@media (max-width: 1024px) {
+  .growth-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .growth-grid {
+    grid-template-columns: 1fr;
+  }
 }
