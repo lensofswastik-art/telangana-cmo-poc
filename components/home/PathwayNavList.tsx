@@ -29,6 +29,7 @@ export function PathwayNavList({
   isPaused: boolean;
 }) {
   const activeRef = useRef<HTMLButtonElement>(null);
+  const isFirstRender = useRef(true);
 
   // On mobile .pathway-nav is horizontally scrollable (filter chips); the
   // active tab can advance (auto-rotate or the user tapping ahead) to one
@@ -36,7 +37,18 @@ export function PathwayNavList({
   // scroller when the button isn't already fully visible, so this is a
   // no-op on desktop (vertical list, everything visible at once) and
   // doesn't fight a user who's mid-scroll browsing other chips.
+  //
+  // Skipped on the very first run: block:'nearest' is only a true no-op
+  // once the section itself is already in view. On initial mount — before
+  // the user has scrolled this section into view at all — it isn't, so
+  // this was yanking the whole page's vertical scroll down to reveal the
+  // active chip on every load (confirmed live: this is what caused the
+  // "refresh lands on News & Press instead of Hero" bug).
   useEffect(() => {
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
     activeRef.current?.scrollIntoView({ behavior: "smooth", inline: "nearest", block: "nearest" });
   }, [activeIndex]);
 

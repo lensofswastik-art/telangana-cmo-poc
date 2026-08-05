@@ -1,0 +1,74 @@
+[     387ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     413ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     534ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     582ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     741ms] [LOG] [Fast Refresh] done in 269ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[     877ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1038ms] [LOG] [Fast Refresh] done in 273ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   46756ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   46919ms] [LOG] [Fast Refresh] done in 264ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   47040ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   47241ms] [LOG] [Fast Refresh] done in 302ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  219948ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  219983ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  220061ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  224773ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  224813ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  224912ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  243710ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  243744ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  243824ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  259854ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  260070ms] [LOG] [Fast Refresh] done in 240ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  265498ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  265700ms] [LOG] [Fast Refresh] done in 304ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  266053ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  266285ms] [LOG] [Fast Refresh] done in 332ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  324951ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  325173ms] [LOG] [Fast Refresh] done in 323ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  325425ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  325625ms] [LOG] [Fast Refresh] done in 304ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  348872ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  349100ms] [LOG] [Fast Refresh] done in 244ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  357401ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  357587ms] [LOG] [Fast Refresh] done in 286ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  357970ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  358394ms] [LOG] [Fast Refresh] done in 524ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  397541ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  397855ms] [LOG] [Fast Refresh] done in 393ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  409065ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  409187ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  421747ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  421902ms] [LOG] [Fast Refresh] done in 257ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  422013ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  422151ms] [LOG] [Fast Refresh] done in 240ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  440693ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  440712ms] [LOG] [Fast Refresh] done in 119ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  489040ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  489077ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  489159ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

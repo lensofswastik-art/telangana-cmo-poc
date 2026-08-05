@@ -1,0 +1,228 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e6]:
+      - generic [ref=f3e7]: "Emergency contact: 2134096745"
+      - generic [ref=f3e12]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e17]: "Emergency contact: 2134096745"
+      - generic [ref=f3e22]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e27]: "Emergency contact: 2134096745"
+      - generic [ref=f3e32]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e37]: "Emergency contact: 2134096745"
+      - generic [ref=f3e42]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e47]: "Emergency contact: 2134096745"
+      - generic [ref=f3e52]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e57]: "Emergency contact: 2134096745"
+      - generic [ref=f3e62]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e67]: "Emergency contact: 2134096745"
+      - generic [ref=f3e72]: Apply for the Aasara pension scheme before 30 September
+      - generic [ref=f3e77]: "Emergency contact: 2134096745"
+      - generic [ref=f3e82]: Apply for the Aasara pension scheme before 30 September
+    - banner [ref=f3e87]:
+      - generic [ref=f3e88]:
+        - generic [ref=f3e89]:
+          - generic [ref=f3e90]:
+            - group "Colour contrast" [ref=f3e91]:
+              - button "Normal colour" [pressed] [ref=f3e92] [cursor=pointer]
+              - button "Grayscale" [ref=f3e95] [cursor=pointer]
+            - group "Text size" [ref=f3e99]:
+              - button "Increase text size" [ref=f3e100] [cursor=pointer]
+              - button "Normal text size" [pressed] [ref=f3e104] [cursor=pointer]
+          - button "Search" [ref=f3e107] [cursor=pointer]:
+            - generic [ref=f3e111]: Se|
+        - img "State emblem of Telangana" [ref=f3e113]
+        - generic [ref=f3e114]:
+          - button "English" [ref=f3e115] [cursor=pointer]
+          - button "Open menu" [ref=f3e121] [cursor=pointer]:
+            - generic [ref=f3e123]: Menu
+      - navigation "Primary" [ref=f3e127]:
+        - link "Home" [ref=f3e128] [cursor=pointer]:
+          - /url: /
+        - link "About" [ref=f3e130] [cursor=pointer]:
+          - /url: /about
+        - link "Government" [ref=f3e132] [cursor=pointer]:
+          - /url: /government
+        - link "Citizens" [ref=f3e134] [cursor=pointer]:
+          - /url: /citizens
+        - link "Business & Investments" [ref=f3e136] [cursor=pointer]:
+          - /url: /business-investment
+        - link "Legislature" [ref=f3e138] [cursor=pointer]:
+          - /url: /legislature
+        - link "Judiciary" [ref=f3e140] [cursor=pointer]:
+          - /url: /judiciary
+        - link "Departments" [ref=f3e142] [cursor=pointer]:
+          - /url: /departments
+        - link "Contacts" [ref=f3e144] [cursor=pointer]:
+          - /url: /contacts
+        - link "RTI" [ref=f3e146] [cursor=pointer]:
+          - /url: /rti
+    - main [ref=f3e148]:
+      - region "Telangana enables opportunity" [ref=f3e149]:
+        - generic [ref=f3e152]:
+          - heading "Telangana" [level=1] [ref=f3e153]
+          - paragraph [ref=f3e154]: enables opportunity for every citizen, every business, every visitor.
+        - img [ref=f3e156]:
+          - generic [ref=f3e157]: TELANGANA RISING 2047 • CURE • PURE • RARE
+        - generic [ref=f3e159]:
+          - generic [ref=f3e160]:
+            - link "Shri Shiv Pratap Shukla Hon'ble Governor Shri Shiv Pratap Shukla" [ref=f3e161] [cursor=pointer]:
+              - /url: /governor
+              - generic [ref=f3e162]:
+                - img "Shri Shiv Pratap Shukla" [ref=f3e163]
+                - generic [ref=f3e164]:
+                  - generic [ref=f3e165]: Hon'ble Governor
+                  - generic [ref=f3e166]: Shri Shiv Pratap Shukla
+            - link "Shri Anumula Revanth Reddy Hon'ble Chief Minister Shri Anumula Revanth Reddy" [ref=f3e170] [cursor=pointer]:
+              - /url: /chief-minister
+              - generic [ref=f3e171]:
+                - img "Shri Anumula Revanth Reddy" [ref=f3e172]
+                - generic [ref=f3e173]:
+                  - generic [ref=f3e174]: Hon'ble Chief Minister
+                  - generic [ref=f3e175]: Shri Anumula Revanth Reddy
+          - link "Get Citizen Services" [ref=f3e180] [cursor=pointer]:
+            - /url: /citizens
+      - region "Telangana at a glance" [ref=f3e186]:
+        - generic [ref=f3e187]:
+          - generic [ref=f3e189]:
+            - generic [ref=f3e190]:
+              - paragraph [ref=f3e191]: 0.0 Cr+
+              - paragraph [ref=f3e192]: Aadhar linked services delivered digitally
+            - generic [ref=f3e193]:
+              - paragraph [ref=f3e194]: ₹0.0L Cr
+              - paragraph [ref=f3e195]: Gross state domestic product (FY24)
+            - generic [ref=f3e196]:
+              - paragraph [ref=f3e197]: 0+
+              - paragraph [ref=f3e198]: Citizen services online through MEE SEVA
+          - generic [ref=f3e199]:
+            - generic [ref=f3e200]:
+              - heading "News & Press Releases" [level=2] [ref=f3e201]
+              - generic [ref=f3e202]:
+                - button "Previous news" [disabled] [ref=f3e203]
+                - button "Next news" [ref=f3e206] [cursor=pointer]
+            - generic [ref=f3e210]:
+              - article [ref=f3e211]:
+                - generic [ref=f3e215]:
+                  - heading "Hon’ble CM Sri A. Revanth Reddy Participated in Sri Ujjaini Mahankali Bonalu Jathara at Secunderabad." [level=3] [ref=f3e216]
+                  - paragraph [ref=f3e217]: అంగరంగ వైభవంగా సాగుతున్న సికంద్రాబాద్ శ్రీ ఉజ్జయిని మహంకాళీ అమ్మవారి...
+                  - generic [ref=f3e218]:
+                    - generic [ref=f3e219]: 02/07/2026
+                    - link [ref=f3e222] [cursor=pointer]:
+                      - /url: "#"
+              - article [ref=f3e226]:
+                - generic [ref=f3e230]:
+                  - heading "సీఐఐ ఉత్తర భారత (CIINR) ప్రతినిధులు ఎంసీఆర్ హెచ్ఆర్డీలోని బోధి పెవిలియన్లో ముఖ్యమంత్రి గారితో సమావేశమయ్యారు." [level=3] [ref=f3e231]
+                  - paragraph [ref=f3e232]: వివిధ రంగాల్లో పెట్టుబడులకు తెలంగాణ సురక్షిత స్థానమని, తెలంగాణకు వచ్చి పెట్టుబడులు...
+                  - generic [ref=f3e233]:
+                    - generic [ref=f3e234]: 02/07/2026
+                    - link [ref=f3e237] [cursor=pointer]:
+                      - /url: "#"
+              - article [ref=f3e241]:
+                - generic [ref=f3e245]:
+                  - heading "రాష్ట్రంలోని తలసేమియా, సికిల్‌సెల్ అనీమియా బాధితులందరికీ పింఛన్లు మంజూరు చేయాలని ముఖ్యమంత్రి శ్రీ ఎ. రేవంత్ రెడ్డి గారు ఆదేశించారు." [level=3] [ref=f3e246]
+                  - paragraph [ref=f3e247]: పంచాయతీరాజ్, గ్రామీణాభివృద్ధి శాఖల్పై మంత్రి ధనసరి అనసూయ సీతక్క గారితో కలిసి ముఖ్యమంత్రి...
+                  - generic [ref=f3e248]:
+                    - generic [ref=f3e249]: 02/07/2026
+                    - link [ref=f3e252] [cursor=pointer]:
+                      - /url: "#"
+              - article [ref=f3e256]:
+                - generic [ref=f3e260]:
+                  - heading "Telangana Launches New Skill Development Mission for Youth Employment" [level=3] [ref=f3e261]
+                  - paragraph [ref=f3e262]: The mission aims to train youth annually across emerging sectors including AI, renewable energy, and advanced manufacturing...
+                  - generic [ref=f3e263]:
+                    - generic [ref=f3e264]: 28/06/2026
+                    - link [ref=f3e267] [cursor=pointer]:
+                      - /url: "#"
+              - article [ref=f3e271]:
+                - generic [ref=f3e275]:
+                  - heading "Cabinet Approves Irrigation Modernization Package for Farmers" [level=3] [ref=f3e276]
+                  - paragraph [ref=f3e277]: The package will upgrade canal networks across districts to improve water-use efficiency for the upcoming season...
+                  - generic [ref=f3e278]:
+                    - generic [ref=f3e279]: 24/06/2026
+                    - link [ref=f3e282] [cursor=pointer]:
+                      - /url: "#"
+              - article [ref=f3e286]:
+                - generic [ref=f3e290]:
+                  - heading "Telangana Signs MoU to Set Up New IT and Innovation Hub in Warangal" [level=3] [ref=f3e291]
+                  - paragraph [ref=f3e292]: The hub is expected to generate thousands of jobs and attract investment from leading technology companies...
+                  - generic [ref=f3e293]:
+                    - generic [ref=f3e294]: 19/06/2026
+                    - link [ref=f3e297] [cursor=pointer]:
+                      - /url: "#"
+      - region "Explore Telangana" [ref=f3e301]:
+        - generic [ref=f3e302]:
+          - heading "Telangana" [level=2] [ref=f3e303]
+          - paragraph [ref=f3e304]: Rooted in grit, rich in heart, and rising as one.
+        - generic [ref=f3e305]:
+          - tablist "Explore Telangana sections" [ref=f3e306]:
+            - tab "About Telangana" [selected] [ref=f3e307] [cursor=pointer]
+            - tab "Citizen Services" [ref=f3e309] [cursor=pointer]
+            - tab "Invest in Telangana" [ref=f3e311] [cursor=pointer]
+            - tab "Working in Telangana" [ref=f3e313] [cursor=pointer]
+            - tab "Living in Telangana" [ref=f3e315] [cursor=pointer]
+            - tab "Visiting Telangana" [ref=f3e317] [cursor=pointer]
+            - tab "Learning in Telangana" [ref=f3e319] [cursor=pointer]
+          - generic [ref=f3e322]:
+            - generic [ref=f3e323]:
+              - paragraph [ref=f3e324]: Telangana
+              - paragraph [ref=f3e325]: as a geographical and political entity was born on June 2, 2014 as the 29th and the youngest state in Union of India. As an economic, social, cultural and historical entity it has a glorious history of at least two thousand five hundred years or more.
+            - link "Read more" [ref=f3e327] [cursor=pointer]:
+              - /url: "#"
+      - generic "Integrated with" [ref=f3e336]:
+        - heading "Connected to India's digital infrastructure" [level=2] [ref=f3e338]
+        - generic [ref=f3e340]:
+          - img "DigiLocker" [ref=f3e342]
+          - img "Aadhaar" [ref=f3e344]
+          - img "Telangana Zarurtana" [ref=f3e346]
+          - img "Open Data Telangana" [ref=f3e348]
+          - img "India.gov.in" [ref=f3e350]
+      - region "Where Telangana is growing" [ref=f3e381]:
+        - generic [ref=f3e382]:
+          - generic [ref=f3e383]:
+            - heading "Where Telangana is growing" [level=2] [ref=f3e384]
+            - paragraph [ref=f3e385]: Jobs, industry, healthcare, education, and tourism — see what's driving the state forward.
+          - generic [ref=f3e386]:
+            - generic [ref=f3e388]:
+              - generic [ref=f3e393]:
+                - paragraph [ref=f3e394]: Telangana Budget 2026-27
+                - paragraph [ref=f3e395]: View the Annual budget documents for the financial year 2026-27 to the State Legislature.
+              - link "View documents" [ref=f3e396] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f3e402]:
+              - generic [ref=f3e407]:
+                - paragraph [ref=f3e408]: State Industrial Policy
+                - paragraph [ref=f3e409]: The policy framework intends to provide a business regulatory environment where doing business would be as easy as shaking hands.
+              - link "Read more" [ref=f3e410] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f3e416]:
+              - generic [ref=f3e421]:
+                - paragraph [ref=f3e422]: Telangana Tourism
+                - paragraph [ref=f3e423]: Telangana has a variety of tourist attractions including historical places, monuments, forts, waterfalls, forests and temples.
+              - link "Read more" [ref=f3e424] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f3e430]:
+              - generic [ref=f3e435]:
+                - paragraph [ref=f3e436]: Employment & Skilling
+                - paragraph [ref=f3e437]: Telangana added over 22.5 lakh jobs in the past 9 years across IT, Pharma, and public sector roles
+              - link "Explore Opportunities" [ref=f3e438] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f3e444]:
+              - generic [ref=f3e449]:
+                - paragraph [ref=f3e450]: Healthcare & Life Sciences
+                - paragraph [ref=f3e451]: Home to Genome Valley and one of India's fastest-growing pharma and life sciences ecosystems.
+              - link "Learn more" [ref=f3e452] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f3e458]:
+              - generic [ref=f3e463]:
+                - paragraph [ref=f3e464]: Education
+                - paragraph [ref=f3e465]: Universities, scholarships, and skilling programs building Telangana's future workforce
+              - link "Learn more" [ref=f3e466] [cursor=pointer]:
+                - /url: "#"
+      - region "Chief Minister Relief Fund" [ref=f3e471]:
+        - generic [ref=f3e472]:
+          - img "Hon'ble Chief Minister presenting a relief fund contribution" [ref=f3e474]
+          - generic [ref=f3e475]:
+            - heading "Chief Minister Relief Fund" [level=2] [ref=f3e476]: Chief MinisterRelief Fund
+            - paragraph [ref=f3e477]: Extending a helping hand to citizens facing hardship and distress..
+            - link "Donate Now" [ref=f3e478] [cursor=pointer]:
+              - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=f3e492] [cursor=pointer]
+  - alert [ref=f3e496]

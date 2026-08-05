@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Marquee } from "@/components/nav/Marquee";
 import { AccessibilityToggles } from "@/components/nav/AccessibilityToggles";
@@ -44,6 +44,21 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const langTriggerRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
   const isHomepage = pathname === "/";
+
+  // On a hard refresh, the browser's default scrollRestoration ("auto")
+  // snaps back to wherever the user had scrolled to before reloading —
+  // e.g. landing on News & Press instead of the Hero, which defeats the
+  // "always lands on Hero" pitch requirement. SiteChrome mounts once per
+  // full page load (it lives in the (site) layout, not per-route), so
+  // this runs exactly once per reload/first load, never on client-side
+  // route transitions. useLayoutEffect (not useEffect) so the corrective
+  // scrollTo happens before the browser paints the restored position.
+  useLayoutEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+    window.scrollTo(0, 0);
+  }, []);
 
   // Measures the real rendered navbar height (marquee + header + nav row)
   // rather than hardcoding Figma's px values, so the search overlay's top
