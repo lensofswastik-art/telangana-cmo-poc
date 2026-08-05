@@ -3,6 +3,16 @@
 // pill's hover-triggered inversion (light pill/dark icon <-> dark pill/light
 // icon, Figma 182:554) and the header's light/dark color transition.
 
+// Menu panel close button (Figma 186:562, "X").
+export function CloseIcon() {
+  return (
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+      <path d="M25 7L7 25" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M25 25L7 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 export function TranslateIcon() {
   return (
     <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>

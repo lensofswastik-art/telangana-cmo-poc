@@ -384,21 +384,18 @@ export const FOOTER = {
   backToTop: t("Back to top", "పైకి వెళ్ళు", "ऊपर जाएं", "اوپر جائیں"),
 };
 
-// Hamburger off-canvas secondary menu.
-export const SECONDARY_MENU = {
-  governmentStructureTitle: t(
-    "Government structure",
-    "ప్రభుత్వ నిర్మాణం",
-    "सरकारी संरचना",
-    "حکومتی ڈھانچہ",
-  ),
-  languageTitle: t("Language", "భాష", "भाषा", "زبان"),
-  accessibilityTitle: t("Accessibility", "ప్రాప్యత", "पहुंच-योग्यता", "رسائی"),
-  accessibilityStatement: t(
-    "Accessibility statement",
-    "ప్రాప్యత ప్రకటన",
-    "पहुंच-योग्यता विवरण",
-    "رسائی کا بیان",
-  ),
-  emergency: t("Emergency: 100", "అత్యవసరం: 100", "आपातकाल: 100", "ہنگامی صورتحال: 100"),
+// Hamburger off-canvas menu panel (Figma 186:467).
+export const MENU_PANEL = {
+  title: NAV.menu,
+  items: [
+    t("History", "చరిత్ర", "इतिहास", "تاریخ"),
+    t("Language & Culture", "భాష & సంస్కృతి", "भाषा और संस्कृति", "زبان اور ثقافت"),
+    t("Government Initiatives", "ప్రభుత్వ కార్యక్రమాలు", "सरकारी पहल", "حکومتی اقدامات"),
+    t("Calendar", "క్యాలెండర్", "कैलेंडर", "کیلنڈر"),
+    t("Budget & Finance", "బడ్జెట్ & ఆర్థిక వ్యవహారాలు", "बजट और वित्त", "بجٹ اور مالیات"),
+    t("Tenders", "టెండర్లు", "निविदाएं", "ٹینڈرز"),
+    t("Government Orders", "ప్రభుత్వ ఉత్తర్వులు", "सरकारी आदेश", "سرکاری احکامات"),
+    t("Gazette", "గెజిట్", "राजपत्र", "گزٹ"),
+  ],
+  cta: HERO.cta,
 };

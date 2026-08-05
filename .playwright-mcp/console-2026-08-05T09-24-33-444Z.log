@@ -1,0 +1,29 @@
+[     564ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1048ms] [LOG] [Fast Refresh] done in 584ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1150ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1253ms] [LOG] [Fast Refresh] done in 205ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1790ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    1823ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    2005ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    2149ms] [LOG] [Fast Refresh] done in 264ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    2219ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3177ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[    3378ms] [LOG] [Fast Refresh] done in 302ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   23296ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   23399ms] [LOG] [Fast Refresh] done in 205ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   55353ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[   55368ms] [LOG] [Fast Refresh] done in 116ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  137304ms] [WARNING] Blocked aria-hidden on an element because its descendant retained focus. The focus must not be hidden from assistive technology users. Avoid using aria-hidden on a focused element or its ancestor. Consider using the inert attribute instead, which will also prevent focus. For more details, see the aria-hidden section of the WAI-ARIA specification at https://w3c.github.io/aria/#aria-hidden.
+Element with focus: <button.menu-panel-close>
+Ancestor with aria-hidden: <div.menu-panel-backdrop> @ http://localhost:3000/:0
+[  196671ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  197641ms] [LOG] [Fast Refresh] done in 1014ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  218839ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  219268ms] [LOG] [Fast Refresh] done in 531ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  235188ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[  235594ms] [LOG] [Fast Refresh] done in 512ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

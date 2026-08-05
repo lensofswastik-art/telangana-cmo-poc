@@ -12,3 +12,255 @@ For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate th
 [    1082ms] [LOG] [Fast Refresh] done in 252ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
 [   60410ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
 [   60415ms] [LOG] [Fast Refresh] done in 108ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1251328ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1254350ms] [LOG] [Fast Refresh] done in 2879ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1295794ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1299102ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx:8:1
+Export SECONDARY_MENU doesn't exist in target module
+   6 | import { Link } from "@/components/atoms/Link";
+   7 | import { useLocale } from "@/lib/i18n/LocaleContext";
+>  8 | import { NAV, SECONDARY_MENU } from "@/lib/i18n/translations";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import type { Locale } from "@/lib/i18n/translations";
+  10 |
+  11 | // MOL-05 — hamburger off-canvas menu: everything that isn't one of the four
+
+The export SECONDARY_MENU was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/lib/i18n/translations.ts [app-client] (ecmascript).
+Did you mean to import NAV?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1299107ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx:8:1
+Export SECONDARY_MENU doesn't exist in target module
+   6 | import { Link } from "@/components/atoms/Link";
+   7 | import { useLocale } from "@/lib/i18n/LocaleContext";
+>  8 | import { NAV, SECONDARY_MENU } from "@/lib/i18n/translations";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import type { Locale } from "@/lib/i18n/translations";
+  10 |
+  11 | // MOL-05 — hamburger off-canvas menu: everything that isn't one of the four
+
+The export SECONDARY_MENU was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/lib/i18n/translations.ts [app-ssr] (ecmascript).
+Did you mean to import NAV?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1299448ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx:8:1
+Export SECONDARY_MENU doesn't exist in target module
+   6 | import { Link } from "@/components/atoms/Link";
+   7 | import { useLocale } from "@/lib/i18n/LocaleContext";
+>  8 | import { NAV, SECONDARY_MENU } from "@/lib/i18n/translations";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import type { Locale } from "@/lib/i18n/translations";
+  10 |
+  11 | // MOL-05 — hamburger off-canvas menu: everything that isn't one of the four
+
+The export SECONDARY_MENU was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/lib/i18n/translations.ts [app-client] (ecmascript).
+Did you mean to import NAV?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1299448ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx:8:1
+Export SECONDARY_MENU doesn't exist in target module
+   6 | import { Link } from "@/components/atoms/Link";
+   7 | import { useLocale } from "@/lib/i18n/LocaleContext";
+>  8 | import { NAV, SECONDARY_MENU } from "@/lib/i18n/translations";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import type { Locale } from "@/lib/i18n/translations";
+  10 |
+  11 | // MOL-05 — hamburger off-canvas menu: everything that isn't one of the four
+
+The export SECONDARY_MENU was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/lib/i18n/translations.ts [app-ssr] (ecmascript).
+Did you mean to import NAV?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1299495ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1323822ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1324311ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx:8:1
+Export SECONDARY_MENU doesn't exist in target module
+   6 | import { Link } from "@/components/atoms/Link";
+   7 | import { useLocale } from "@/lib/i18n/LocaleContext";
+>  8 | import { NAV, SECONDARY_MENU } from "@/lib/i18n/translations";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import type { Locale } from "@/lib/i18n/translations";
+  10 |
+  11 | // MOL-05 — hamburger off-canvas menu: everything that isn't one of the four
+
+The export SECONDARY_MENU was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/lib/i18n/translations.ts [app-client] (ecmascript).
+Did you mean to import NAV?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1324312ms] [ERROR] ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx:8:1
+Export SECONDARY_MENU doesn't exist in target module
+   6 | import { Link } from "@/components/atoms/Link";
+   7 | import { useLocale } from "@/lib/i18n/LocaleContext";
+>  8 | import { NAV, SECONDARY_MENU } from "@/lib/i18n/translations";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   9 | import type { Locale } from "@/lib/i18n/translations";
+  10 |
+  11 | // MOL-05 — hamburger off-canvas menu: everything that isn't one of the four
+
+The export SECONDARY_MENU was not found in module [project]/Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/lib/i18n/translations.ts [app-ssr] (ecmascript).
+Did you mean to import NAV?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component Browser]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SecondaryMenu.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Client Component SSR]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/components/nav/SiteChrome.tsx [Server Component]
+    ./Claude (Happening)/output/Telangana Govt website/telangana-gov-poc/telangana-cmo-website/app/(site)/layout.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:3330
+[ 1349283ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1357445ms] [LOG] [Fast Refresh] done in 8185ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1357640ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1358724ms] [LOG] [Fast Refresh] done in 1185ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1359682ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1359809ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1359855ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1360171ms] ReferenceError: MobileNav is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_071n13t._.js:3159:339)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 1360229ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1360234ms] [LOG] [Fast Refresh] done in 106ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1365906ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1366278ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1366307ms] [LOG] [Fast Refresh] done in 451ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1366556ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1366586ms] [LOG] [Fast Refresh] done in 131ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1367316ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1367534ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1367688ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1368316ms] ReferenceError: MobileNav is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_071n13t._.js:3168:339)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 1367972ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1368024ms] [LOG] [Fast Refresh] done in 153ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1368138ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1368576ms] [LOG] [Fast Refresh] done in 540ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1378828ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1379298ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1379417ms] [LOG] [Fast Refresh] done in 561ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1379590ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1379601ms] [LOG] [Fast Refresh] done in 113ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1379880ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[ 1380148ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1380305ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1380858ms] ReferenceError: MobileNav is not defined
+    at SiteChrome (http://localhost:3000/_next/static/chunks/1e3v_output_Telangana%20Govt%20website_telangana-gov-poc_telangana-cmo-website_071n13t._.js:3168:339)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:15037:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:4620:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6081:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:6665:639)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:965:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9555:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9449:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9433:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:9098:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_react-dom_0z7rtqt._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/1tg__next_dist_compiled_172kav9._.js:2647:64)
+[ 1380843ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1380861ms] [LOG] [Fast Refresh] done in 120ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1389756ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1390861ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1390864ms] [LOG] [Fast Refresh] done in 1186ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1391140ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1391864ms] [LOG] [Fast Refresh] done in 825ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1393137ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1393282ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1393476ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1393477ms] [LOG] [Fast Refresh] done in 112ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1393975ms] [WARNING] Theme: "telangana-default" is using runtime style injection. For better performance, use the pre-built theme:
+
+  import {telangana-defaultTheme} from '@astryxdesign/theme-telangana-default/built';
+  import '@astryxdesign/theme-telangana-default/theme.css';
+
+For custom themes, run `npx @astryxdesign/cli theme build <file>` to generate the built artifacts. @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1394892ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1394893ms] [LOG] [Fast Refresh] done in 103ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1415168ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 1415339ms] [LOG] [Fast Refresh] done in 273ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 5909356ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489
+[ 5911394ms] [LOG] [Fast Refresh] done in 2112ms @ http://localhost:3000/_next/static/chunks/1tg__next_dist_0fntyus._.js:2489

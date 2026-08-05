@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { MobileNav } from "@astryxdesign/core/MobileNav";
 import { Marquee } from "@/components/nav/Marquee";
 import { AccessibilityToggles } from "@/components/nav/AccessibilityToggles";
 import { HeaderLockup } from "@/components/nav/HeaderLockup";
@@ -12,10 +11,9 @@ import { LanguagePill } from "@/components/nav/LanguagePill";
 import { LanguageOverlay, LANGUAGES } from "@/components/nav/LanguageOverlay";
 import { HamburgerTrigger } from "@/components/nav/HamburgerTrigger";
 import { PrimaryNavRow } from "@/components/nav/PrimaryNavRow";
-import { SecondaryMenu } from "@/components/nav/SecondaryMenu";
+import { MenuPanel } from "@/components/nav/MenuPanel";
 import { Footer } from "@/components/nav/Footer";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import { NAV } from "@/lib/i18n/translations";
 
 // "Global chrome" — persistent on every page. Figma-revamp rewrite: dropped
 // Astryx's AppShell (its `mobileNav`/`height="auto"` sticky mechanisms
@@ -139,21 +137,31 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
     isScrolled && "site-chrome-scrolled",
     isPastHero && "site-chrome-past-hero",
     isFooterRevealed && "site-chrome-footer-revealed",
-    (isSearchOpen || isLangOpen) && "site-chrome-overlay-open",
+    (isSearchOpen || isLangOpen || isMenuOpen) && "site-chrome-overlay-open",
   ]
     .filter(Boolean)
     .join(" ");
 
-  // Only one overlay (search results / language picker) at a time — both
-  // are position:fixed over the same area below the navbar.
+  // Only one overlay (search results / language picker / menu panel) at a
+  // time — search and language are position:fixed over the same area
+  // below the navbar; the menu panel is full-height and would sit over
+  // both anyway.
   function openSearch() {
     setIsLangOpen(false);
+    setIsMenuOpen(false);
     setIsSearchOpen(true);
   }
 
   function openLang() {
     setIsSearchOpen(false);
+    setIsMenuOpen(false);
     setIsLangOpen((open) => !open);
+  }
+
+  function openMenu() {
+    setIsSearchOpen(false);
+    setIsLangOpen(false);
+    setIsMenuOpen(true);
   }
 
   // Returns focus to the trigger button before hiding the overlay — a chip
@@ -198,7 +206,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
               selectedLabel={selectedLanguageLabel}
               triggerRef={langTriggerRef}
             />
-            <HamburgerTrigger isOpen={isMenuOpen} onClick={() => setIsMenuOpen(true)} />
+            <HamburgerTrigger isOpen={isMenuOpen} onClick={openMenu} />
           </div>
         </div>
         <div className="site-header-divider" />
@@ -218,9 +226,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       />
       <main>{children}</main>
       <Footer ref={footerRef} />
-      <MobileNav isOpen={isMenuOpen} onOpenChange={setIsMenuOpen} side="end" header={NAV.menu[locale]}>
-        <SecondaryMenu />
-      </MobileNav>
+      <MenuPanel isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
     </div>
   );
 }

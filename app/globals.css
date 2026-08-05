@@ -124,6 +124,199 @@
   color: #113a25;
 }
 
+/* --- Menu panel (Figma 186:467) — hand-built off-canvas drawer, replaces
+   Astryx's MobileNav (see the comment atop MenuPanel.tsx for why). Slides
+   in from the RIGHT (matching the hamburger trigger's position), unlike
+   the search/language overlays which are
+   full-width panels dropping down from the navbar — this is a proper
+   side drawer, so it needs its own dimmed backdrop (covering the content
+   that's now NOT under the drawer) separate from the drawer's own
+   80%-black/30px-blur surface (matching the other two overlays' backdrop
+   treatment for visual consistency, just scoped to the drawer itself
+   here rather than the full viewport width). */
+.menu-panel-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 320ms ease, visibility 0s linear 320ms;
+}
+
+.menu-panel-backdrop-open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 320ms ease, visibility 0s linear 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-panel-backdrop {
+    transition: none;
+  }
+}
+
+.menu-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: min(463px, 90vw);
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(30px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26px 35px;
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform 320ms ease;
+}
+
+.menu-panel-backdrop-open .menu-panel {
+  transform: translateX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-panel {
+    transition: none;
+  }
+}
+
+.menu-panel-top {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.menu-panel-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+}
+
+.menu-panel-title {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  font-size: 40px;
+  letter-spacing: -0.8px;
+  line-height: 1;
+  color: #e5e1d7;
+  margin: 0;
+}
+
+.menu-panel-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #e5e1d7;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.menu-panel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.menu-panel-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-panel-item {
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  color: rgba(229, 225, 215, 0.6);
+  text-decoration: none;
+  transition: color 200ms ease, background-color 200ms ease;
+}
+
+.menu-panel-item:hover {
+  background: rgba(229, 225, 215, 0.12);
+  color: #e5e1d7;
+}
+
+.menu-panel-social {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 305px;
+  color: #e5e1d7;
+}
+
+.menu-panel-social-link {
+  display: flex;
+  transition: opacity 200ms ease;
+}
+
+.menu-panel-social-link:hover {
+  opacity: 0.7;
+}
+
+.menu-panel-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  width: 258px;
+  background: #e5e1d7;
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 4px 18px 4px 4px;
+  text-decoration: none;
+  color: #113a25;
+  flex-shrink: 0;
+}
+
+.menu-panel-cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 4px;
+  background: #258253;
+  border: 0.5px solid #113a25;
+  flex-shrink: 0;
+}
+
+.menu-panel-cta-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.menu-panel-cta-label {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.32px;
+  white-space: nowrap;
+}
+
+.menu-panel-cta-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+html.a11y-grayscale .menu-panel-backdrop {
+  filter: grayscale(100%);
+}
+
 /* --- Site chrome shell --- */
 .site-chrome-hero-page {
   position: relative;
