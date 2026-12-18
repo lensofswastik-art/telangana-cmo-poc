@@ -133,6 +133,17 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
               <p className="cms-user-role">Editor</p>
             </div>
           </div>
+          {/* Same "Handcrafted by Happening" credit as the public site footer
+              (Figma 245:1965) — attribution, intentionally not localized. */}
+          <div className="cms-credit">
+            {/* eslint-disable-next-line @next/next/no-img-element -- animated GIF, same asset as the site footer */}
+            <img src="/videos/HD%20Mascot.gif" alt="" aria-hidden className="cms-credit-mascot" />
+            <p className="cms-credit-text">
+              <span className="cms-credit-muted">Handcrafted</span>
+              <span> by </span>
+              <span className="cms-credit-bold">Happening</span>
+            </p>
+          </div>
         </div>
       </aside>
 
