@@ -1,74 +1,36 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCarouselVisibleCount } from "@/lib/hooks/useCarouselVisibleCount";
 import { NewsCalendarIcon, NewsArrowIcon } from "@/components/nav/icons";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { NEWS as NEWS_TEXT } from "@/lib/i18n/translations";
+import { useCmsState, todayIso } from "@/lib/cms/store";
+import { formatDate, selectHomepageNews } from "@/lib/cms/selectors";
 
-interface NewsItem {
-  title: string;
-  description: string;
-  date: string;
-  image: string;
-}
-
-// HOME-07 (Figma 189:615/182:800) — first three are the exact Figma copy;
-// the rest extend the feed with the same voice so the slider has more than
-// one page of cards to demonstrate.
-const NEWS: NewsItem[] = [
-  {
-    title:
-      "Hon’ble CM Sri A. Revanth Reddy Participated in Sri Ujjaini Mahankali Bonalu Jathara at Secunderabad.",
-    description:
-      "అంగరంగ వైభవంగా సాగుతున్న సికంద్రాబాద్ శ్రీ ఉజ్జయిని మహంకాళీ అమ్మవారి...",
-    date: "02/07/2026",
-    image: "/figma-assets/news-photo-1.png",
-  },
-  {
-    title:
-      "సీఐఐ ఉత్తర భారత (CIINR) ప్రతినిధులు ఎంసీఆర్ హెచ్ఆర్డీలోని బోధి పెవిలియన్లో ముఖ్యమంత్రి గారితో సమావేశమయ్యారు.",
-    description:
-      "వివిధ రంగాల్లో పెట్టుబడులకు తెలంగాణ సురక్షిత స్థానమని, తెలంగాణకు వచ్చి పెట్టుబడులు...",
-    date: "02/07/2026",
-    image: "/figma-assets/news-photo-2.png",
-  },
-  {
-    title:
-      "రాష్ట్రంలోని తలసేమియా, సికిల్‌సెల్ అనీమియా బాధితులందరికీ పింఛన్లు మంజూరు చేయాలని ముఖ్యమంత్రి శ్రీ ఎ. రేవంత్ రెడ్డి గారు ఆదేశించారు.",
-    description:
-      "పంచాయతీరాజ్, గ్రామీణాభివృద్ధి శాఖల్పై మంత్రి ధనసరి అనసూయ సీతక్క గారితో కలిసి ముఖ్యమంత్రి...",
-    date: "02/07/2026",
-    image: "/figma-assets/news-photo-3.png",
-  },
-  {
-    title: "Telangana Launches New Skill Development Mission for Youth Employment",
-    description:
-      "The mission aims to train youth annually across emerging sectors including AI, renewable energy, and advanced manufacturing...",
-    date: "28/06/2026",
-    image: "/figma-assets/news-photo-1.png",
-  },
-  {
-    title: "Cabinet Approves Irrigation Modernization Package for Farmers",
-    description:
-      "The package will upgrade canal networks across districts to improve water-use efficiency for the upcoming season...",
-    date: "24/06/2026",
-    image: "/figma-assets/news-photo-2.png",
-  },
-  {
-    title: "Telangana Signs MoU to Set Up New IT and Innovation Hub in Warangal",
-    description:
-      "The hub is expected to generate thousands of jobs and attract investment from leading technology companies...",
-    date: "19/06/2026",
-    image: "/figma-assets/news-photo-3.png",
-  },
-];
+// HOME-07 — the feed now comes from the dummy CMS (/admin). With no edits
+// saved in this browser it falls back to the seed, which is the exact copy
+// this carousel originally shipped with (see lib/cms/seed.ts).
+const FALLBACK_IMAGE = "/figma-assets/news-photo-1.png";
 
 export function NewsCarousel() {
   const { locale } = useLocale();
+  const cmsState = useCmsState();
+  const news = useMemo(
+    () =>
+      selectHomepageNews(cmsState, todayIso()).map((item) => ({
+        id: item.id,
+        language: item.language,
+        title: item.title,
+        description: item.excerpt,
+        date: formatDate(item.publishAt),
+        image: item.coverImage || FALLBACK_IMAGE,
+      })),
+    [cmsState],
+  );
   const visibleCount = useCarouselVisibleCount();
-  const maxIndex = Math.max(NEWS.length - visibleCount, 0);
+  const maxIndex = Math.max(news.length - visibleCount, 0);
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
@@ -76,8 +38,10 @@ export function NewsCarousel() {
     return () => clearTimeout(id);
   }, [maxIndex]);
 
-  const step = 100 / NEWS.length;
-  const trackWidth = (NEWS.length / visibleCount) * 100;
+  // Guard against an empty feed (everything unpublished in /admin).
+  const slots = Math.max(news.length, 1);
+  const step = 100 / slots;
+  const trackWidth = (slots / visibleCount) * 100;
   const canGoPrev = index > 0;
   const canGoNext = index < maxIndex;
 
@@ -115,8 +79,8 @@ export function NewsCarousel() {
             transform: `translateX(-${index * step}%)`,
           }}
         >
-          {NEWS.map((item) => (
-            <article key={item.title} className="news-card" style={{ width: `${100 / NEWS.length}%` }}>
+          {news.map((item) => (
+            <article key={item.id} lang={item.language} className="news-card" style={{ width: `${100 / slots}%` }}>
               <div className="news-card-surface">
                 <div className="news-card-media">
                   <img src={item.image} alt="" className="news-card-image" />
